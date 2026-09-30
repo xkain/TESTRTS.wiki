@@ -24,7 +24,7 @@ Ce projet est un fork du firmware créé par **[rstrouse](https://github.com/rst
     <tr>
       <td style="padding: 15px; border-style: hidden; vertical-align: top;">
         <ul>
-          <li><b><a href="Boîtiers-Officiels">Boîtiers Officiels</a></b> : Fiche technique et assistant d'auto-configuration pour votre boîtier prêt à l'emploi.</li>
+          <li><b><a href="Boîtiers-Officiels">Boîtiers Officiels</a></b> : Fiche technique de mes boîtiers pré-assemblés, livrés déjà entièrement préconfigurés.</li>
           <li><b><a href="/xkain/ESPSomfy-RTS/wiki/Composants">Composants</a></b> : Liste du matériel requis pour fabriquer un appareil ESPSomfy-RTS.</li>
           <li><b><a href="/xkain/ESPSomfy-RTS/wiki/Contrôle-des-moteurs-avec-GPIO">Contrôle via GPIO</a></b> : Raccordement de boutons et commandes physiques.</li>
           <li><b><a href="/xkain/ESPSomfy-RTS/wiki/Installateur-Web">Installateur Web</a></b> : Écrire le firmware sur la puce depuis le navigateur, sans rien installer.</li>

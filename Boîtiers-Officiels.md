@@ -1,9 +1,6 @@
 ## À qui s'adresse cette page ?
 
-**Utilisateurs ciblés :** Cette page d'aide et l'utilitaire associé s'adressent **exclusivement** aux personnes ayant acheté l'un de [mes boîtiers officiels](https://www.leboncoin.fr/profile/77a39e2a-ddb5-44c8-828a-954652c46ee7) pré-assemblés.
-
-> [!NOTE]
-> Les boîtiers étant exclusivement vendus en France, toutes les références à la vente du matériel et à l'utilitaire de préconfiguration ne sont visibles dans l'interface ESPSomfy-RTS que si celle-ci est configurée en **Français**. Si vous utilisez une autre langue, ces éléments n'apparaîtront pas afin de ne pas surcharger inutilement l'interface pour les personnes non concernées.
+**Utilisateurs ciblés :** Cette page d'aide s'adresse **exclusivement** aux personnes ayant acheté l'un de [mes boîtiers officiels](https://www.leboncoin.fr/profile/77a39e2a-ddb5-44c8-828a-954652c46ee7) pré-assemblés.
 
 ## 📦 Spécifications du Matériel
 
@@ -54,52 +51,27 @@
 > Vous pouvez également brancher sur n’importe quel appareil disposant d’un port USB (ex : Box / TV / PC).
 
 
-## 🛠️ L'Assistant de Configuration Automatique
+## ✅ Prêt à l'emploi
 
-### À quoi sert cet utilitaire ?
-Par défaut, le firmware d'origine prévoit des réglages universels. Les boîtiers que je vous envoie sont **déjà entièrement préconfigurés et testés** avant expédition. Vous n'avez donc strictement rien à faire lors du premier branchement.
+Les deux éditions sortent **entièrement préconfigurées et testées** avant expédition — il n'y a plus d'assistant de préconfiguration à lancer après coup, ni de réglage régional à corriger. Seul l'assistant de première connexion habituel (choix du réseau) reste à faire, comme pour n'importe quel appareil :
 
-Cependant, cet utilitaire devient indispensable dans deux situations :
-1. Après une mise à jour si, par hasard, certains paramètres système ont été réinitialisés.
-2. Après un [Factory Reset](Factory-Reset) (remise à zéro totale) de votre boîtier.
+- Interface déjà en **français**
+- Fuseau horaire déjà réglé sur **Europe/Paris**
+- Broches GPIO de la radio **déjà assignées** pour votre modèle exact
+- Édition Ethernet & Wi-Fi : le type de carte est **déjà pris en compte**, rien à sélectionner
+- Voyant LED d'état intégré, **fonctionnel** sur les deux éditions
 
-Dans le cas d'un Factory Reset complet, votre matériel repasse avec les configurations d'usine par défaut (interface en anglais, fuseau horaire Etc/UTC, broches GPIO de la radio non configurées). L'assistant applique alors tous les réglages régionaux (langue française, heure Europe/Paris), injecte la configuration matérielle exacte de votre boîtier (assignation des GPIO pour le module CC1101) et active le module radio.
+Vous pouvez directement passer à la [configuration de vos équipements](EQUIPEMENTS).
 
-### Comment l'utiliser ?
-L'opération est d'une simplicité enfantine : il vous suffit de sélectionner le bon modèl de boîtier et cliquer sur le bouton **DÉMARRER**. L'assistant valide chaque étape, enregistre les paramètres en tâche de fond, puis recharge automatiquement la page. ESPSomfy-RTS est maintenant préconfiguré pour votre boîtier !
+### 💡 Connexion réseau pour l'édition Ethernet & Wi-Fi
 
+Au premier démarrage, l'assistant de connexion propose un choix entre trois modes : **Wi-Fi**, **Ethernet**, ou **Ethernet + Secours Wi-Fi**.
 
-<img width="800px" alt="Capture d&#39;écran_20260528_112324" src="https://github.com/user-attachments/assets/a6c62b2f-a636-442f-8ce8-c953a80967ed" />
+Le dernier est recommandé : en cas de déconnexion ou de problème sur le câble Ethernet, le boîtier bascule automatiquement sur votre réseau Wi-Fi pour garantir la continuité du service. En le choisissant, l'assistant vous demande directement vos identifiants Wi-Fi en plus des réglages Ethernet — rien à activer séparément après coup.
 
+### En cas de besoin de remise à zéro
 
-## 📍 Où trouver l'assistant ?
-
-Pour vous faciliter l'accès, l'utilitaire est disponible à deux endroits différents dans l'interface :
-
-### 1. Directement sur la page d'accueil
-Tout en bas de la page d'accueil (uniquement visible lorsqu'aucune pièce, aucun équipement et aucun groupe n'ont encore été créés), un encadré vous invite à ouvrir l'utilitaire si vous possédez l'un de mes boîtiers.
-
-<img width="800" alt="Capture d’écran 2026-05-20 à 11 44 23" src="https://github.com/user-attachments/assets/7fe875d2-5952-4a57-96ab-08cc80ce68a7" />
-
-### 2. Dans l'onglet **Options**
-Si votre tableau de bord est déjà configuré, pas de panique : vous trouverez également un bouton dédié et très explicite dans l'onglet **Options** pour lancer l'utilitaire à tout moment.
-
-<img width="800" src="https://github.com/user-attachments/assets/d22776aa-5cfd-4e88-8bd1-9d20b7387819" />
-
-### 💡 Spécificités pour les boîtiers Ethernet & Wi-Fi
-
-Si vous possédez l'Édition Ethernet, l'assistant s'occupe de presque tout, mais deux étapes importantes restent à votre charge :
-
-1. **Configuration du Wi-Fi:** Pour que le Secours Wi-Fi fonctionne, il vous faut en amont configurer votre réseau Wi-Fi **Cette étape est très fortement conseillée !** 
-2. **Activation du Secours Wi-Fi :** Il est vivement conseillé d'activer l'option `Secours Wi-Fi`, en cas de déconnexion ou de problème avec votre câble Ethernet, le boîtier basculera automatiquement sur votre Wi-Fi pour garantir la continuité du service.
-3. **Sélection du type de carte :** Dans les paramètres réseau, vous devez impérativement sélectionner le type de carte **`WT32-ETH01 - Wireless Tag`** pour que la puce Ethernet soit correctement initialisée.
-
-<img width="800" src="https://github.com/user-attachments/assets/762e07f3-8b03-4b5f-b165-dd42670465e7" />
-
-> [!IMPORTANT]
-> **Attention au choix de la carte :** Veillez à sélectionner rigoureusement le modèle **`WT32-ETH01 - Wireless Tag`**. Choisir un autre type de carte appliquerait une mauvaise assignation des broches (GPIO). En raison des conflits électriques que cela peut engendrer sur les lignes de communication de la puce réseau, **un mauvais paramétrage risque d'endommager le matériel de façon permanente.**
-<br>
-<br>
+Le firmware dispose d'un véritable système de sauvegarde et de restauration — voir [Installateur Web](Installateur-Web#avant-dinstaller-sauvegardez). Après une restauration, vos réglages régionaux, GPIO et réseau reviennent tels quels : aucun assistant à relancer.
 
 ---
 
