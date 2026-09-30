@@ -53,21 +53,21 @@
 
 ## ✅ Prêt à l'emploi
 
-Les deux éditions sortent **entièrement préconfigurées et testées** avant expédition — il n'y a plus d'assistant de préconfiguration à lancer après coup, ni de réglage régional à corriger. Seul l'assistant de première connexion habituel (choix du réseau) reste à faire, comme pour n'importe quel appareil :
+Les deux éditions sortent **entièrement préconfigurées et testées** avant expédition — Depuis la v3.0.0 il n'y a plus d'assistant de préconfiguration à lancer après coup, ni de réglage régional à corriger. Tout est natif pour votre boîtier, l'interface est donc simplifié pour vous.
 
-- Interface déjà en **français**
-- Fuseau horaire déjà réglé sur **Europe/Paris**
-- Broches GPIO de la radio **déjà assignées** pour votre modèle exact
-- Édition Ethernet & Wi-Fi : le type de carte est **déjà pris en compte**, rien à sélectionner
-- Voyant LED d'état intégré, **fonctionnel** sur les deux éditions
+- Interface **français**
+- Fuseau horaire réglé sur **Europe/Paris**
+- Broches GPIO de la radio **déjà assignées** pour votre boîtier
+- Édition Ethernet & Wi-Fi : vous n'avez plus besoin de choisir le type de carte (GPIO) pour activer la connexion Ethernet.
+- Voyant LED d'état intégré : bleu pour l'édition Wi-Fi - vert pour l'édition Ethernet & Wi-Fi
 
 Vous pouvez directement passer à la [configuration de vos équipements](EQUIPEMENTS).
 
 ### 💡 Connexion réseau pour l'édition Ethernet & Wi-Fi
 
-Au premier démarrage, l'assistant de connexion propose un choix entre trois modes : **Wi-Fi**, **Ethernet**, ou **Ethernet + Secours Wi-Fi**.
+Au premier démarrage, l'assistant de connexion propose un choix entre deux modes : **Wi-Fi**, ou **Ethernet + Secours Wi-Fi**.
 
-Le dernier est recommandé : en cas de déconnexion ou de problème sur le câble Ethernet, le boîtier bascule automatiquement sur votre réseau Wi-Fi pour garantir la continuité du service. En le choisissant, l'assistant vous demande directement vos identifiants Wi-Fi en plus des réglages Ethernet — rien à activer séparément après coup.
+Le dernier est recommandé : en cas de déconnexion ou de problème sur le câble Ethernet, le boîtier bascule automatiquement après uncertain temps sur votre réseau Wi-Fi pour garantir la continuité du service. En le choisissant, l'assistant vous demande directement vos identifiants Wi-Fi..
 
 ### En cas de besoin de remise à zéro
 
@@ -79,4 +79,4 @@ Le firmware dispose d'un véritable système de sauvegarde et de restauration �
 
 Avant toute chose, je tenais à vous remercier d'avoir acheté l'un de mes boîtiers officiels. En faisant ce choix, **vous soutenez directement mon travail de développement**.
 
-C'est grâce à votre confiance et à votre contribution que je peux passer du temps à faire avancer ce projet open-source. **Merci à vous !**
+C'est grâce à votre confiance et à votre contribution que je peux passer du temps à faire avancer ce projet. **Merci à vous !**
