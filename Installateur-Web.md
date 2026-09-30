@@ -17,9 +17,10 @@ Dans tous les autres cas, la mise à jour par le réseau est plus simple et **ne
 
 ## Ce qu'il vous faut
 
-- **Chrome, Edge, Brave ou Opera**, sur ordinateur. Firefox et Safari ne savent pas parler
-  au port série et n'y arriveront pas ; la page vous en avertit et propose
-  [web.esphome.io](https://web.esphome.io) comme solution de repli.
+- **Chrome, Edge, Brave, Opera, ou Firefox (à partir de la version 151, mai 2026)**, sur
+  ordinateur. Safari ne sait pas parler au port série ; la page vous en avertit et propose
+  [web.esphome.io](https://web.esphome.io) comme solution de repli. Sur une version de
+  Firefox antérieure à 151, c'est le même avertissement qui s'affiche.
 - Un **câble USB de données**. Beaucoup de câbles ne portent que l'alimentation : ils
   chargent un téléphone mais ne transportent aucun signal. C'est la première cause d'échec.
 - Le **pilote du convertisseur USB-série** de votre carte, CP2102 ou CH340 selon le modèle.
