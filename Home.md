@@ -8,8 +8,7 @@
 ---
 
 ### À propos du projet
-Ce projet est un fork du firmware créé par **[rstrouse](https://github.com/rstrouse/ESPSomfy-RTS)**, qui en reste l'auteur d'origine. Cette version reprend l'intégralité de l'interface web et, depuis la **v3.0.0**, une refonte en profondeur du cœur du firmware.
-*Les versions jusqu'à la v2.5.7 incluse restaient publiées sous les mêmes termes que le projet d'origine ; ce n'est plus le cas depuis — voir [NOTICE](https://github.com/xkain/ESPSomfy-RTS/blob/main/NOTICE) pour le détail de la licence et de la chaîne d'attribution.*
+Ce projet est un fork du firmware créé par **[rstrouse](https://github.com/rstrouse/ESPSomfy-RTS)**, qui en reste l'auteur d'origine. Cette version est une refonte de l'intégralité de l'interface web et du cœur du firmware.
 
 ---
 
@@ -39,11 +38,12 @@ Ce projet est un fork du firmware créé par **[rstrouse](https://github.com/rst
 <div style="border: 1px solid rgba(255, 255, 255, 0.15); overflow: hidden; width: 100%;">
   <table border="0" style="width: 100%; border-collapse: collapse; border-style: hidden;">
     <tr style="background-color: rgba(31, 111, 235, 0.12);">
-      <td style="padding: 12px 15px; border-style: hidden; width: 99vw;"><b>Configurer ESPSomfy-RTS à votre environnement local</b></td>
+      <td style="padding: 12px 15px; border-style: hidden; width: 99vw;"><b>Installer et Configurer ESPSomfy-RTS</b></td>
     </tr>
     <tr>
       <td style="padding: 15px; border-style: hidden; vertical-align: top;">
         <ul>
+          <li><b><a href="/xkain/ESPSomfy-RTS/wiki/Configurer-le-Réseau">Configurer le Réseau</a></b> : Procedure d'Installation</li>
           <li><b><a href="/xkain/ESPSomfy-RTS/wiki/Configurer-le-Réseau">Configurer le Réseau</a></b> : Procédure pour vous connecter en <a href="/xkain/ESPSomfy-RTS/wiki/Configurer-le-Réseau#utiliser-une-connexion-wifi">Wi-Fi</a> et/ou en<a href="/xkain/ESPSomfy-RTS/wiki/Configurer-le-Réseau#utiliser-une-connexion-ethernet"> Ethernet</a> à votre réseau.</li>
           <li><b><a href="/xkain/ESPSomfy-RTS/wiki/Configurer-le-Système">Configurer le Système</a></b> : Options générales, <a href="/xkain/ESPSomfy-RTS/wiki/Configurer-le-Système#sécurité">Sécurité</a> et <a href="/xkain/ESPSomfy-RTS/wiki/Configurer-le-Système#firmware">Firmware</a>.</li>
           <li><b><a href="/xkain/ESPSomfy-RTS/wiki/Configurer-la-Radio">Configurer la Radio</a></b> : Ajustement des fréquences radio et <a href="/xkain/ESPSomfy-RTS/wiki/Configurer-la-Radio#journaux-logs">Logs</a>.</li>
