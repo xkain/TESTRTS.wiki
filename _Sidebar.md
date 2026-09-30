@@ -4,7 +4,7 @@
 
 ### Matériel
 * [[Installateur Web]]
-* [BOÎTIERS LEBONCOIN](/xkain/ESPSomfy-RTS/wiki/BOÎTIERS-LEBONCOIN)
+* [[Boîtiers Officiels]]
 * [[Composants]]
 * [[Contrôle-des-moteurs-avec-GPIO]]
 
