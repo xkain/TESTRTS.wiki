@@ -11,6 +11,7 @@
 ---
 
 [Factory Reset](/xkain/ESPSomfy-RTS/wiki/Factory-Reset)
+* [[Mode Récupération (Recovery)]]
 
 ---
 

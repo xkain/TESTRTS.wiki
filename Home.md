@@ -99,6 +99,7 @@ Ce projet est un fork du firmware créé par **[rstrouse](https://github.com/rst
 
 ## Maintenance & Reset
 * **[Factory Reset](/xkain/ESPSomfy-RTS/wiki/Factory-Reset)** : Outil de réinitialisation pour restaurer l'appareil à son état "out-of-the-box" à deux paliers.
+* **[Mode Récupération (Recovery)](Mode-Récupération-(Recovery))** : Point d'accès de réparation indépendant, pour un appareil dont la configuration ou l'interface web pose problème.
 
 
 

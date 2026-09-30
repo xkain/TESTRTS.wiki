@@ -71,7 +71,17 @@ Le dernier est recommandé : en cas de déconnexion ou de problème sur le câbl
 
 ### En cas de besoin de remise à zéro
 
-Le firmware dispose d'un véritable système de sauvegarde et de restauration — voir [Installateur Web](Installateur-Web#avant-dinstaller-sauvegardez). Après une restauration, vos réglages régionaux, GPIO et réseau reviennent tels quels : aucun assistant à relancer.
+Le boîtier dispose d'un [mode Récupération](Mode-Récupération-(Recovery)) dédié : trois
+coupures d'alimentation volontaires ouvrent un point d'accès de réparation indépendant, où
+vous choisissez précisément quoi réinitialiser (réseau, équipements, codes tournants,
+jusqu'à la réinitialisation d'usine complète) — rien n'est effacé sans confirmation. Même
+dans ce dernier cas, vos réglages régionaux (langue, fuseau horaire) et l'assignation des
+GPIO radio reviennent automatiquement aux bonnes valeurs : le firmware de ces boîtiers les
+embarque déjà comme réglages par défaut, il n'y a rien à ressaisir.
+
+Avant toute réinitialisation d'usine complète, pensez à faire une
+[sauvegarde](Installateur-Web#avant-dinstaller-sauvegardez) pour pouvoir restaurer votre
+configuration ensuite.
 
 ---
 
