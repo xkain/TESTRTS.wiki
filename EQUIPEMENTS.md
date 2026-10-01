@@ -1,6 +1,6 @@
-Commencez par cliquer sur le Bouton **AJOUTER ÉQUIPEMENT** cela vous permettra d'accéder à la page de création d'une "identité numérique" pour votre appareil. Pour que le système fonctionne parfaitement et reste synchronisé avec vos télécommandes physiques, il a besoin de connaître les caractéristiques techniques de votre moteur (Nom, Type, temps de course, type de protocole, etc.).
+<a href="img/equipements.png"><img src="img/equipements.png" height="500" alt="Configuration de l'équipement"></a>
 
-<img width="1200" alt="Capture d’écran 2026-05-20 à 11 24 23" src="https://github.com/user-attachments/assets/c1731102-23e0-4d06-bc6d-17cfaeede0be" />
+Commencez par cliquer sur le Bouton **AJOUTER ÉQUIPEMENT** cela vous permettra d'accéder à la page de création d'une "identité numérique" pour votre appareil. Pour que le système fonctionne parfaitement et reste synchronisé avec vos télécommandes physiques, il a besoin de connaître les caractéristiques techniques de votre moteur (Nom, Type, temps de course, type de protocole, etc.).
 
 
 ### Caractéristiques Techniques
