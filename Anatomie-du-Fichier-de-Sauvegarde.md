@@ -96,9 +96,11 @@ Un seul enregistrement, toujours en première ligne du fichier, entièrement à 
 > jamais ni l'identifiant **0** (réservé comme valeur sentinelle — pour une pièce, c'est
 > précisément **Accueil**, la pièce par défaut toujours présente) ni le **tout dernier**
 > identifiant de la plage. Deux emplacements sur 16 (ou 32) restent donc toujours hors
-> d'atteinte depuis l'interface, quel que soit le nombre déclaré dans le fichier. C'est ce
-> nombre réduit — **14, 30, 14**, et **30** pour les plannings — qui apparaît partout
-> ailleurs sur ce wiki.
+> d'atteinte depuis l'interface, quel que soit le nombre déclaré dans le fichier. Plutôt que
+> de laisser l'utilisateur buter sur cet échec bas niveau sans explication, l'interface pose
+> elle-même ce plafond réduit en amont, pour pouvoir afficher un message clair indiquant que
+> la limite est atteinte plutôt qu'une erreur. C'est ce nombre réduit — **14, 30, 14**, et
+> **30** pour les plannings — qui apparaît partout ailleurs sur ce wiki.
 
 ## Enregistrement Pièce
 
