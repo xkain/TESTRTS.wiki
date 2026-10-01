@@ -1,4 +1,4 @@
-![Balayage Radio](img/balayage-de-frequence.png)
+[![Balayage Radio](img/balayage-de-frequence.png)](img/balayage-de-frequence.png)
 
 Reprend le titre exact du bouton — *« Vos équipements ne réagissent pas, ou mal ? »*, *« Le
 balayage écoute toute la bande 433 MHz et repère la fréquence à laquelle vos télécommandes
