@@ -75,7 +75,7 @@ valeur :
 > [!NOTE]
 > Cette échelle à deux seuils est différente de la légende à trois zones (-30/-60, -70/-85,
 > -90/-110 dBm) affichée dans l'outil de
-> [balayage manuel](Vos-Équipements-ne-Réagissent-pas,-ou-Mal#comprendre-le-rssi-affiché) : ce
+> [balayage manuel](Balayage-de-Fréquence#comprendre-le-rssi-affiché) : ce
 > sont deux textes indépendants dans l'interface, pas la même échelle redessinée deux fois. Ici,
 > « vert » commence dès -70 dBm plutôt qu'à -60.
 

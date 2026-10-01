@@ -4,7 +4,7 @@ Cet onglet (`Radio`, avec ses deux sous-onglets **Configuration** et **Journaux*
 module CC1101 qui parle à vos télécommandes et moteurs Somfy. Quatre pages complètent
 celle-ci : l'[Assistant de réglages](Assistant-de-Réglages-Radio) (réglage automatique à
 partir de vos télécommandes), le
-[balayage manuel](Vos-Équipements-ne-Réagissent-pas,-ou-Mal) (relevé RSSI brut, à lire et
+[balayage manuel](Balayage-de-Fréquence) (relevé RSSI brut, à lire et
 appliquer vous-même), le [Journal Radio](Journal-Radio) (détail du sous-onglet Journaux), et
 [Dépannage Radio](Dépannage-Radio) (diagnostic pas à pas si rien de tout ça ne suffit).
 
@@ -140,7 +140,7 @@ fenêtre de réception = [fréquence de base − largeur de bande / 2, fréquenc
 | 812,50 kHz *(maximum)* | 433,014 – 433,826 MHz | Couvre presque toute la plage réglable — capte beaucoup plus de bruit |
 
 Et si vous décalez la fréquence de base à **433,220 MHz** (par exemple après un
-[balayage](Vos-Équipements-ne-Réagissent-pas,-ou-Mal)
+[balayage](Balayage-de-Fréquence)
 ayant révélé qu'une télécommande émet là plutôt qu'à 433,420) avec la largeur d'usine, la
 fenêtre devient 433,170 – 433,270 MHz : une télécommande d'usine à 433,420 MHz sortirait alors
 **elle-même** de la fenêtre — d'où l'intérêt de
@@ -177,7 +177,7 @@ pour le détail du format.
 ### Vos équipements ne répondent pas malgré tout ça ?
 
 Un bouton dédié, en bas du volet Manuel, ouvre le
-[balayage de fréquences](Vos-Équipements-ne-Réagissent-pas,-ou-Mal) — voir cette page pour le
+[balayage de fréquences](Balayage-de-Fréquence) — voir cette page pour le
 détail de l'outil, ou [Dépannage Radio](Dépannage-Radio) pour la suite du diagnostic.
 
 ## Enregistrement

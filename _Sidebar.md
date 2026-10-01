@@ -43,7 +43,7 @@
   * [[TÉLÉCOMMANDE VIRTUELLE (Virtual Remote)]]
 * **[[Configurer la Radio]]**
   * [[Assistant de Réglages Radio]]
-  * [[Vos Équipements ne Réagissent pas, ou Mal]]
+  * [[Balayage de Fréquence]]
   * [[Journal Radio]]
   * [[Dépannage Radio]]
 

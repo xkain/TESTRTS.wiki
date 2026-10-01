@@ -1,7 +1,7 @@
 Le point de départ quand des équipements n'obéissent pas, ou mal — cette page rassemble le
 diagnostic radio, dans l'ordre où le mener. Pour le réglage automatique de la fréquence, voir
 l'[Assistant de réglages](Assistant-de-Réglages-Radio) ; pour l'outil de balayage manuel,
-voir [Vos équipements ne réagissent pas, ou mal ?](Vos-Équipements-ne-Réagissent-pas,-ou-Mal).
+voir [Balayage de Fréquence](Balayage-de-Fréquence).
 
 ## 1. Vérifier d'abord que la radio tourne
 
@@ -57,7 +57,7 @@ dérive un peu de la valeur nominale de 433,42 MHz — rien d'anormal, le standa
 * L'[Assistant de réglages](Assistant-de-Réglages-Radio) (recommandé) : mesure chaque
   télécommande et calcule lui-même la fréquence centrale et la largeur de bande qui les couvre
   toutes.
-* Le [balayage manuel](Vos-Équipements-ne-Réagissent-pas,-ou-Mal) (bouton en bas du volet
+* Le [balayage manuel](Balayage-de-Fréquence) (bouton en bas du volet
   Manuel) : affiche en direct le RSSI sur toute la bande 433 MHz pendant que vous maintenez un
   bouton enfoncé, et vous laisse relever vous-même la fréquence la plus forte pour l'injecter
   dans le champ **Fréquence de base**. Plus brut, utile si vous voulez comprendre ce qui se
