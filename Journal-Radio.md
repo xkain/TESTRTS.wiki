@@ -1,3 +1,5 @@
+![Radio → Journaux](img/journal-radio.png)
+
 Le second sous-onglet de **Radio**, intitulé **Journaux** dans le menu et **« Journal Radio »**
 en tête de page — *« Visualisez en temps réel les trames interceptées depuis vos
 télécommandes »*. Chaque trame radio **décodée** par le CC1101 (RTS, RTW ou RTV, valide ou
