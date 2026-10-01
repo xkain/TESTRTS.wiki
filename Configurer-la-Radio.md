@@ -1,10 +1,10 @@
 Cet onglet (`Radio`, avec ses deux sous-onglets **Configuration** et **Journaux**) pilote le
-module CC1101 qui parle à vos télécommandes et moteurs Somfy. Trois pages complètent
+module CC1101 qui parle à vos télécommandes et moteurs Somfy. Quatre pages complètent
 celle-ci : l'[Assistant de réglages](Assistant-de-Réglages-Radio) (réglage automatique à
 partir de vos télécommandes), le
 [balayage manuel](Vos-Équipements-ne-Réagissent-pas,-ou-Mal) (relevé RSSI brut, à lire et
-appliquer vous-même), et [Dépannage Radio](Dépannage-Radio) (diagnostic pas à pas si rien de
-tout ça ne suffit).
+appliquer vous-même), le [Journal Radio](Journal-Radio) (détail du sous-onglet Journaux), et
+[Dépannage Radio](Dépannage-Radio) (diagnostic pas à pas si rien de tout ça ne suffit).
 
 > [!NOTE]
 > Sur un [boîtier officiel](Boîtiers-Officiels), la radio est déjà câblée et préréglée — le
@@ -188,17 +188,7 @@ de fréquence.
 
 ## Journaux (Logs)
 
-Le second sous-onglet affiche en direct chaque trame radio décodée, la plus récente en haut :
-heure, commande (avec icône), adresse (avec le nom de l'équipement ou du groupe si elle lui
-est déjà associée), RSSI, clé d'obfuscation, code tournant, et nombre de bits avec son
-protocole (RTS/RTW/RTV) en exposant. Cliquer une ligne déplie le détail complet — protocole,
-synchronisation, durée totale et largeurs d'impulsion brutes.
-
-Une barre d'état en tête affiche le nombre total de trames, leur cadence, et le RSSI courant ;
-une recherche filtre sur l'adresse, la commande, le code ou la clé, et un bouton isole les
-seules trames valides. **COPIER** récupère l'intégralité du journal dans le presse-papiers —
-pratique pour un signalement sur le forum ou GitHub — et **EFFACER** repart d'une liste vide
-pour une nouvelle session de test.
-
-Voir [Dépannage Radio](Dépannage-Radio#5-lire-le-journal-pour-comprendre-ce-qui-se-passe)
-pour interpréter ce que vous y voyez.
+Le second sous-onglet affiche en direct chaque trame radio décodée, la plus récente en haut —
+voir [Journal Radio](Journal-Radio) pour le détail de chaque colonne, le code couleur du RSSI,
+et l'usage des boutons **COPIER** / **EFFACER** / **Pause**. Pour l'utiliser dans un
+diagnostic, voir [Dépannage Radio](Dépannage-Radio#5-lire-le-journal-pour-comprendre-ce-qui-se-passe).

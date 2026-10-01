@@ -45,6 +45,7 @@
 * **[[Configurer la Radio]]**
   * [[Assistant de Réglages Radio]]
   * [[Vos Équipements ne Réagissent pas, ou Mal]]
+  * [[Journal Radio]]
   * [[Dépannage Radio]]
 
 ---

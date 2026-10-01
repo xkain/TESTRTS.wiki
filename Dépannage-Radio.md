@@ -86,21 +86,19 @@ le problème n'est plus la réception :
 
 ## 5. Lire le journal pour comprendre ce qui se passe
 
-**Radio → Journaux** affiche chaque trame décodée en temps réel, la plus récente en haut :
-heure, commande, adresse (avec le nom de l'équipement/groupe si elle lui est déjà associée),
-RSSI, clé, code tournant, et nombre de bits avec son protocole (RTS/RTW/RTV) en exposant.
-Cliquer sur une ligne déplie le détail : protocole complet, synchronisation et durée totale de
-la trame, jusqu'aux largeurs d'impulsion brutes — utile pour un diagnostic fin ou pour
-illustrer un signalement de bug.
+**Radio → Journaux** affiche chaque trame décodée en temps réel, la plus récente en haut —
+voir [Journal Radio](Journal-Radio) pour le détail complet de chaque colonne et des boutons.
+Pour un diagnostic rapide :
 
 * Une trame marquée **invalide** (badge rouge) a été reçue mais ne respecte pas le format
   attendu — le symptôme typique d'un réglage encore limite, pas forcément d'un échec total.
-* **RSSI** : plus la valeur est proche de 0, meilleure est la réception.
-  * 🟢 **-30 à -60 dBm** : signal excellent, connexion parfaite.
-  * 🟡 **-70 à -85 dBm** : signal faible, risque de pertes de commandes.
-  * 🔴 **-90 dBm et en dessous** : bruit, signal instable ou hors de portée.
-* **COPIER** récupère l'intégralité du journal dans le presse-papiers — indispensable pour
-  demander de l'aide sur le forum ou GitHub.
+  Voir [Journal Radio](Journal-Radio#reconnaître-une-trame-invalide) pour les causes exactes.
+* **RSSI** : plus la valeur est proche de 0, meilleure est la réception — 🟢 vert au-dessus de
+  -70 dBm, 🟡 jaune entre -70 et -85 dBm, 🔴 rouge en dessous de -85 dBm (voir
+  [le détail des seuils](Journal-Radio#code-couleur-du-rssi)).
+* **COPIER** récupère les trames actuellement affichées (recherche et filtre **Valides**
+  appliqués) dans le presse-papiers — indispensable pour demander de l'aide sur le forum ou
+  GitHub.
 
 > [!IMPORTANT]
 > Évitez de placer l'appareil près d'un micro-ondes ou d'un routeur Wi-Fi : ces deux sources
