@@ -7,19 +7,28 @@ Le bouton **LIER TÉLÉCOMMANDE** apparaît dans la fiche équipement une fois c
 
 ## Procédure de liaison
 
-1.  **Ouvrez l'assistant** : Dans la fenêtre d'édition de l'équipement, cliquez sur le bouton **LIER TÉLÉCOMMANDE**.
-2.  **Mise en écoute** : L'interface passe en mode "écoute" et attend un signal radio.
+1.  **Ouvrez la liste** : Dans la fenêtre d'édition de l'équipement, cliquez sur le bouton **LIER TÉLÉCOMMANDE**. Une liste des télécommandes déjà liées s'ouvre, avec un bouton **Rechercher** en bas pour en lier une nouvelle.
+2.  **Mise en écoute** : Cliquez sur **Rechercher** — l'interface passe en mode "écoute" et attend un signal radio.
 3.  **Action physique** : Appuyez simplement sur un bouton de votre télécommande réelle (le bouton **MONTER** est le plus simple).
-4.  **Détection automatique** : Dès que l'ESPSomfy-RTS entend le signal, il capture l'adresse de la télécommande et ferme l'assistant automatiquement.
+4.  **Détection automatique** : Dès que l'ESPSomfy-RTS entend le signal, il capture l'adresse de la télécommande et l'ajoute à la liste.
 
 
 <img width="828" alt="Copie d&#39;écran_20260520_113543" src="https://github.com/user-attachments/assets/f520a33b-047b-447d-9888-6ad002d8d7a4" />
 
+## La liste des télécommandes liées
 
-Une fois l'assistant fermé un bloc s'affiche indiquant l'adresse et le code de votre télécommande.
+Chaque télécommande liée apparaît sous forme de carte (*« Émetteur 1 »*, *« Émetteur 2 »*…),
+avec deux lignes d'information :
+
+- **ADDR** / **CODE** : l'adresse radio de la télécommande et son dernier code tournant reçu.
+- **Signal** : la force du signal de la dernière trame reçue de cette télécommande précise, en
+  dBm — pratique pour repérer une télécommande mal placée ou à portée limite, sans attendre un
+  problème de commande. Cette valeur vit en mémoire (pas persistée), mais reste affichée après
+  un redémarrage grâce à une sauvegarde locale dans le navigateur.
+
+Une icône **poubelle** sur chaque carte retire la télécommande de la liste.
 
 > [!NOTE]
-> Pour supprimer l'appairage de votre télécommande il suffit simplement de cliquer sur la croix rouge dans la liste des télécommandes liées pour la supprimer.
 > Vous pouvez lier autant de télécommandes ou de capteurs que vous le souhaitez à un même équipement.
 
 <img width="877" alt="Copie d&#39;écran_20260520_113114" src="https://github.com/user-attachments/assets/86ea8168-6f24-478f-8095-2c9a0458b089" />

@@ -24,7 +24,12 @@ Le bouton **APPAIRER** apparaît dans la fiche équipement une fois celle-ci cr�
 ## Le Mode Expert
 
 Si vous avez de nombreux équipements à configurer et que vous maîtrisez le principe du "Jog", le suivi pas à pas de l'assistant classique peut s'avérer répétitif.
-Le Mode Expert, activable d'un simple clic via le commutateur (switch) en haut de l'assistant, résout ce problème. Il supprime les étapes intermédiaires et regroupe toutes les commandes essentielles sur une seule et unique page.
+
+Un bouton à trois points, en haut de l'assistant, ouvre un petit menu à deux entrées :
+**Mode Guidé** (l'assistant pas à pas par défaut) et **Mode Expert**, qui regroupe toutes les
+commandes essentielles sur une seule page, sans étapes intermédiaires. Vous pouvez basculer de
+l'un à l'autre à tout moment pendant l'appairage, sans perdre votre progression — le mode
+choisi est mémorisé pour les fois suivantes.
 
 > [!TIP]
 > Ce mode est idéal pour les installations denses : il fait gagner un temps précieux en évitant les allers-retours dans les menus de l'assistant standard.
