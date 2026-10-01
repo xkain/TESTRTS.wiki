@@ -5,7 +5,10 @@ simultanément par tous les moteurs membres.
 
 ## Caractéristiques techniques
 
-* **Capacité** : jusqu'à **14 groupes**, avec jusqu'à **32 équipements** par groupe.
+* **Capacité** : jusqu'à **14 groupes**. Un groupe peut contenir au plus **30 équipements**
+  — ce n'est pas un plafond propre au groupe, mais le nombre maximal d'équipements que
+  l'appareil peut gérer au total (voir [EQUIPEMENTS](EQUIPEMENTS#caractéristiques-techniques)) :
+  un groupe ne peut jamais en contenir plus qu'il n'en existe.
 * **Synchronisation native** : une seule commande radio est diffusée pour Haut/Ma
   Position/Bas. Tous les moteurs la reçoivent au même instant.
 * **Performance radio** : réduit considérablement le trafic sur la fréquence 433,xx MHz,
