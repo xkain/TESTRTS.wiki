@@ -82,27 +82,19 @@ Cette partie vous permet d'observer le comportement de l'équipement directement
 ---
 
 ### Temps de course et Inclinaison (Motor Timing)
-Ces valeurs s'expriment en **secondes** (pas de 0,1 s). C'est le secret d'une synchronisation parfaite.
+Ces valeurs s'expriment en **secondes** (pas de 0,1 s), de 0,1 à 180 s (3 minutes maximum).
+C'est le secret d'une synchronisation parfaite.
 
-* **Temps montée / descente (s)** : Temps total pour une course complète (de 0,1 s à 180 s, soit 3 minutes maximum).
-    * *Exemple :* 9,5 secondes s'inscrit directement `9.5`.
-    * *Conseil :* Prenez une minute pour chronométrer réellement chaque sens. Le poids du tablier rend souvent la montée plus lente que la descente. Un réglage précis garantit que l'interface reste toujours synchrone avec l'équipement.
-
-* **Mode Assistant / Manuel** : Un commutateur en haut de cette section choisit comment régler ces temps.
-    * **Assistant** : propose un petit calibrage guidé (bouton dédié) plutôt que de saisir les secondes à la main. C'est le mode proposé par défaut pour un équipement déjà créé.
-    * **Manuel** : affiche directement les champs de saisie (montée, descente, et inclinaison le cas échéant). C'est le mode proposé par défaut à la création d'un nouvel équipement.
-
-* **Compenser une zone morte** : à activer si le moteur continue de tourner quelques secondes en
-  fin de fermeture sans que l'équipement bouge réellement (jeu mécanique), et rattrape ce temps
-  au début de l'ouverture suivante. Une fois cochée, deux champs apparaissent — **Zone morte
-  montée (s)** et **Zone morte descente (s)**, mêmes bornes que les temps de course (0 à 180 s),
-  avec une seule contrainte : la zone morte doit rester inférieure au temps de course
-  correspondant, moins une demi-seconde de course utile minimum.
-    * En mode **Assistant**, l'outil de calibrage pose des repères intermédiaires
-      ("L'équipement commence à bouger" / "L'équipement est ouvert") pour mesurer cette zone
-      morte automatiquement, plutôt que de la saisir à la main.
-    * Un équipement sans jeu mécanique n'a pas besoin de cette case — c'est d'ailleurs le cas le
-      plus courant.
+* **Temps montée / descente (s)** : Temps total pour une course complète.
+* **Mode Assistant / Manuel** : Un commutateur en haut de cette section choisit comment régler
+  ces temps — Manuel (saisie directe, par défaut à la création) ou Assistant (chronométrage
+  guidé, par défaut sur un équipement existant). Voir
+  [Assistant de Calibration](Assistant-de-Calibration) pour le détail complet de la procédure.
+* **Compenser une zone morte** : à activer si le moteur continue de tourner quelques secondes à
+  vide (jeu mécanique) sans que l'équipement bouge réellement. Révèle deux champs, **Zone morte
+  montée (s)** et **Zone morte descente (s)**, mêmes bornes que les temps de course. L'assistant
+  de calibration sait la mesurer automatiquement plutôt que de la saisir à la main — un
+  équipement sans jeu mécanique n'en a pas besoin, c'est le cas le plus courant.
 
 * **Type d’inclinaison** : Cette option apparaît uniquement si le type choisi est **Store Vénitien**.
     * **Aucun** : Aucun mécanisme d'inclinaison n'existe sur le store.
@@ -149,14 +141,10 @@ Ces valeurs s'expriment en **secondes** (pas de 0,1 s). C'est le secret d'une sy
 
 Une fois les réglages validés et l'équipement créé via le bouton **CRÉER**, de nouvelles options apparaissent :
 
-* **APPAIRER** : Lance la procédure pour lier numériquement l'ESP au moteur (le moteur doit être en mode "Prog").
-* **DÉFINIR CODE** : Lance la procédure pour lier numériquement l'ESP au moteur (le moteur doit être en mode "Prog")
-* **LIER TÉLÉCOMMANDE** : Permet à l'ESPSomfy-RTS d'écouter vos télécommandes physiques existantes. Vous pouvez lier jusqu'à **7 canaux** par équipement.
-* **Programmations** : Un bloc dédié liste les plannings déjà associés à cet équipement et propose
-  un bouton **Ajouter une programmation**, qui ouvre l'éditeur de planning directement par-dessus
-  la fiche équipement, sans la fermer — plus besoin d'aller-retour vers la page des plannings pour
-  en créer un.
-
+* **APPAIRER** : Voir [Appairage (Pairing)](Appairage-(Pairing)).
+* **DÉFINIR CODE** : Voir [Définir Code (Rolling Code)](#définir-code-rolling-code) plus bas sur cette page.
+* **LIER TÉLÉCOMMANDE** : Voir [Liaison Télécommande (Link Remote)](Liaison-Télécommande-(Link-Remote)).
+* **Programmations** : Voir [Plannification](Plannification).
 * **ENREGISTRER** : Enregistre vos modifications.
 
 ### 💡 Conseils
@@ -174,100 +162,16 @@ Une fois les réglages validés et l'équipement créé via le bouton **CRÉER**
 ---
 
 
-## 2. Appairage (Pairing)
+## Procédures liées
 
-L'appairage consiste à enregistrer l'adresse de votre ESPSomfy-RTS dans la mémoire du moteur. Cette procédure est identique à l'ajout d'une nouvelle télécommande physique.
+Trois actions de la fiche équipement ont désormais leur propre page, chacune réutilisable
+en dehors du contexte de création :
 
-> [!IMPORTANT]
-> **Le "Jog" est votre seul indicateur :** Les moteurs ne renvoient aucune confirmation numérique. La seule façon de savoir si l'opération a réussi est d'observer l'équipement faire un bref mouvement de va-et-vient (le "jog").
+- [Appairage (Pairing)](Appairage-(Pairing)) — enregistrer l'adresse de l'ESPSomfy-RTS dans la mémoire du moteur.
+- [Liaison Télécommande (Link Remote)](Liaison-Télécommande-(Link-Remote)) — faire suivre une télécommande ou un capteur physique.
+- [Plannification](Plannification) — programmer des déclenchements automatiques.
 
-**Procédure étape par étape :**
-
-1.  **Ouvir l'assistant** : Cliquer sur le bouton **APPAIRER** , l'assistant s'affichera et vous indiquera toutes les étapes à suivre
-2.  **Ouvrez la mémoire du moteur** : Prenez votre télécommande d'origine (déjà fonctionnelle) et appuyez sur le bouton **PROG** au dos jusqu'à ce que l'équipement fasse un "jog".
-3.  **Enregistrement** : Cliquez sur le bouton **PROG** de l'assistant. 
-    * Si l'équipement fait à nouveau un "jog", l'appairage est réussi !
-    * S'il ne bouge pas, ne validez pas. Réessayez l'étape 1.
-4.  **Valider Enregistrement** : Cliquez sur le bouton **APPAIRAGE RÉUSSI**, l'assistant se fermera de lui-même, le bouton **APPAIRER** est devenu **DÉSAPPAIRER**
-
-
-<img width="33%" alt="Copie d&#39;écran_20260520_093333" src="https://github.com/user-attachments/assets/4803ab5c-43ac-4d44-a59c-f5ff98635e23" />
-
-<img width="33%" alt="Copie d&#39;écran_20260520_093404" src="https://github.com/user-attachments/assets/ee10d254-ef84-43a4-b610-ca4d0299e0a8" />
-
-<img width="33%" alt="Copie d&#39;écran_20260520_093415" src="https://github.com/user-attachments/assets/db5520ed-7f4c-4954-8820-cf1f7e42f953" />
-
-### Le Mode Expert
-
-Si vous avez de nombreux équipements à configurer et que vous maîtrisez le principe du "Jog", le suivi pas à pas de l'assistant classique peut s'avérer répétitif.
-Le Mode Expert, activable d'un simple clic via le commutateur (switch) en haut de l'assistant, résout ce problème. Il supprime les étapes intermédiaires et regroupe toutes les commandes essentielles sur une seule et unique page.
-
-
-> [!TIP]
->Ce mode est idéal pour les installations denses : il fait gagner un temps précieux en évitant les allers-retours dans les menus de l'assistant standard.
-
-<img width="400" alt="Copie d&#39;écran_20260520_095900" src="https://github.com/user-attachments/assets/27953a13-623b-4488-840b-3b44433dd445" />
-
-
-
-> [!WARNING]
-> **Honnêteté logicielle :** L'application vous demandera de confirmer si l'équipement a bougé. Ne dites pas "Oui" s'il ne l'a pas fait, sinon vous devrez passer par une procédure de désappairage pour recommencer proprement.
-
-> [!NOTE]
-> **Désappairer** : suivre exactement le même processus que l'appairage
->
-> **Fonctionnement en "Bascule" (Toggle)** : L'appairage et le désappairage utilisent la même commande. Si l'équipement fait plus d'un va-et-vient, vous venez probablement de supprimer le lien au lieu de le créer.
->
-> **Portée Radio** : la portée de l'ESPSomfy-RTS est impressionnante (150-200 mètres sans obstacles ni interférences éléctromagnétiques). Si l'appairage échoue, le problème est rarement la distance, mais plutôt le mode programmation du moteur qui s'est refermé trop vite.
-
----
-
-### 3. Liaison de télécommande (Link Remote)
-
-Pour que l'ESPSomfy-RTS puisse suivre précisément la position de vos équipements, il doit "écouter" vos télécommandes physiques. Si vous ne liez pas vos télécommandes, l'interface affichera une position erronée dès que vous utiliserez un bouton réel.
-
-> [!IMPORTANT]
-> **Cas des Groupes :** Si vous avez une télécommande (ex: Telis 4 canaux) qui commande plusieurs équipements en même temps, vous devez lier ce canal à **chaque équipement** défini dans l'interface.
-
-**Procédure de liaison :**
-
-1.  **Ouvrez l'assistant** : Dans la fenêtre d'édition de l'équipement, cliquez sur le bouton **LIER TÉLÉCOMMANDE**.
-2.  **Mise en écoute** : L'interface passe en mode "écoute" et attend un signal radio.
-3.  **Action physique** : Appuyez simplement sur un bouton de votre télécommande réelle (le bouton **MONTER** est le plus simple).
-4.  **Détection automatique** : Dès que l'ESPSomfy-RTS entend le signal, il capture l'adresse de la télécommande et ferme l'assistant automatiquement.
-
-
-<img width="828" alt="Copie d&#39;écran_20260520_113543" src="https://github.com/user-attachments/assets/f520a33b-047b-447d-9888-6ad002d8d7a4" />
-
-
-Une fois l'assistant fermé un bloc s'affiche indiquant l'adresse et le code de votre télécommande.
-
-> [!NOTE]
->Pour supprimer l'apparaige de votre télécommande il suffit simplement de cliquer sur la croix rouge dans la liste des télécommandes liées pour la supprimer. 
->Vous pouvez lier autant de télécommandes ou de capteurs que vous le souhaitez à un même équipement.
-<img width="877" alt="Copie d&#39;écran_20260520_113114" src="https://github.com/user-attachments/assets/86ea8168-6f24-478f-8095-2c9a0458b089" />
-
-
-
-### 4. Liaison des Capteurs (Linking Sensors)
-
-Si vous possédez des capteurs automatiques (comme le capteur de soleil/vent **Soliris** ou le capteur de vent **Eolis**), vous devez également les lier à vos équipements, exactement comme s'il s'agissait d'une télécommande manuelle.
-
-Bien que ces capteurs n'envoient pas de commandes "bouton", l'ESPSomfy-RTS intercepte leurs signaux radio et les traduit en actions (ex: "Le vent souffle trop fort, le store remonte"). Sans cette liaison, votre interface ne saura pas que le store s'est replié par sécurité.
-
-**Procédure pour les capteurs :**
-
-La méthode est identique à celle d'une télécommande (**LIER TÉLÉCOMMANDE**), mais vous devez forcer le capteur à émettre un signal pendant que l'assistant est en écoute.
-
-* **Options pour déclencher le signal :**
-    * Faire tourner l'anémomètre (le "moulinet") rapidement (un sèche-cheveux ou un souffleur de feuilles font l'affaire).
-    * Couvrir le capteur solaire pour simuler un changement de luminosité.
-    * Appuyer brièvement sur le bouton **PROG** du capteur s'il en possède un.
-    * *L'astuce de l'auteur :* Agiter un os de poulet cru en l'air jusqu'à ce que la fenêtre disparaisse. Ça n'aide pas techniquement, mais ça fera parler vos voisins et vous donnera une idée pour le dîner.
-
-Une fois que l'ESPSomfy-RTS entend le signal du capteur, l'assistant se ferme et le capteur apparaît dans la liste des appareils liés.
-
-### 5. Définir Code (Rolling Code)
+### Définir Code (Rolling Code)
 
 L'ESPSomfy-RTS vous permet de modifier manuellement le "Rolling Code" d'un équipement. Cependant, cette fonctionnalité est à utiliser avec une **extrême prudence**.
 
