@@ -1,3 +1,5 @@
+![Radio → Configuration](img/radio-configuration.png)
+
 Cet onglet (`Radio`, avec ses deux sous-onglets **Configuration** et **Journaux**) pilote le
 module CC1101 qui parle à vos télécommandes et moteurs Somfy. Quatre pages complètent
 celle-ci : l'[Assistant de réglages](Assistant-de-Réglages-Radio) (réglage automatique à
