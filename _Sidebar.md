@@ -10,7 +10,6 @@
 
 ---
 
-* [[Factory Reset]]
 * [[Mode Récupération (Recovery)]]
 
 ---

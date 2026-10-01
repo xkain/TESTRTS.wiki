@@ -20,13 +20,26 @@ Deux façons, une volontaire et une automatique :
   votre part n'est nécessaire — l'appareil bascule seul en mode Récupération plutôt que de
   démarrer une interface cassée.
 
+<p align="center">
+  <img alt="Séquence des trois coupures d'alimentation" src="https://github.com/user-attachments/assets/d221ced3-128f-4867-9af4-e1b0ac29965c" />
+  <br />
+  <em>Les trois coupures doivent s'enchaîner rapidement, chacune dans la fenêtre de 5 secondes qui suit le redémarrage précédent.</em>
+</p>
+
 ### Signal visuel
 
-Le voyant LED de l'appareil confirme la progression :
-- pendant la fenêtre des 5 secondes du 3e cycle, il **clignote rapidement** (150 ms) pour
-  signaler que le seuil est sur le point d'être atteint ;
-- une fois le mode Récupération actif, il **clignote lentement** en continu (~800 ms)
-  tant que vous y êtes.
+Le voyant LED de l'appareil confirme la progression, dès le tout début de chaque fenêtre de
+5 secondes (pas de délai avant que l'état ne s'affiche) :
+
+| Démarrage | Comportement de la LED pendant les 5 secondes |
+|---|---|
+| 1er et 2e | **Allumée fixe** — rien ne distingue encore un cycle normal d'un début de séquence |
+| 3e (seuil atteint) | **Clignotement rapide** (150 ms) — la coupure suivante, ou l'absence de coupure, décide de la suite |
+
+Si vous laissez l'appareil alimenté plus de 5 secondes à n'importe quelle étape, le compteur
+revient à zéro : il faut reprendre la séquence depuis le début. Une fois le mode Récupération
+actif (à l'issue du 3e cycle), la LED **clignote lentement** en continu (~800 ms) tant que
+vous y êtes.
 
 Sur les [boîtiers officiels](Boîtiers-Officiels), ce signal est **natif** : la LED est déjà
 câblée et reconnue par le firmware, rien à faire. Sur une carte générique, si son ESP32
@@ -79,6 +92,11 @@ vous n'avez pas cliqué sur Appliquer**.
 |---|---|
 | Codes tournants Somfy | Efface les compteurs de codes tournants. **Vos moteurs déjà appairés ignoreront l'appareil** tant qu'ils n'auront pas été ré-appairés physiquement. |
 | Réinitialisation d'usine complète | Efface **toute** la configuration, codes tournants compris. Équivalent d'un appareil neuf. |
+
+> [!TIP]
+> Si l'appareil redémarre encore normalement par ailleurs, préférez une
+> [sauvegarde](Firmware#maintenance) avant de cocher l'une de ces deux cases — c'est le seul
+> moyen de ne pas avoir à réappairer tous vos équipements ensuite.
 
 ### Diagnostic
 
