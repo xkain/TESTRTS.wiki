@@ -32,7 +32,7 @@ simultanément par tous les moteurs membres.
 ### Paramètres du groupe
 
 * **Nom** : Identifiant du groupe (ex: *Groupe Salon*). Limité à **20 caractères**.
-* **Pièce** : Permet d'assigner le groupe à une zone (par défaut : **Accueil**).
+* **Pièce** : Permet d'assigner le groupe à une zone (par défaut : **Accueil**) — voir [Pièces (Rooms)](Pièces-(Rooms)). Le bouton **+** juste à côté du sélecteur permet d'en créer une nouvelle sans quitter cette fiche.
 * **Protocole** : `RTS`, `RTW` ou `RTV` — pas de protocole GPIO (`IO-Relay`/`IO_Remote`)
   pour un groupe, voir [EQUIPEMENTS](EQUIPEMENTS#identification-et-type) pour le détail de
   ces protocoles.

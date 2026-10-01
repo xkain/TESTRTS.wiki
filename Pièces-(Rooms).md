@@ -33,7 +33,16 @@ confus. Créer des pièces offre plusieurs avantages :
    pour une installation standard.
 
 3. Une fois créées, ces pièces sont disponibles dans les menus déroulants lors de la
-   configuration de vos équipements ou de vos groupes.
+   configuration de vos [équipements](EQUIPEMENTS#identification-et-type) ou de vos
+   [groupes](GROUPES-(Groups)).
+
+> [!TIP]
+> **Créer une pièce sans quitter la fiche en cours :** un petit bouton **+** juste à côté du
+> sélecteur **Pièce**, dans la fiche d'un équipement ou d'un groupe, ouvre directement
+> l'écran "Ajouter une pièce" — exactement le même que celui de l'onglet Pièces. La fiche en
+> cours d'édition reste ouverte derrière, vos modifications en attente ne sont pas perdues,
+> et la pièce fraîchement créée se retrouve automatiquement sélectionnée dans le menu
+> déroulant une fois l'opération terminée.
 
 > [!TIP]
 > **Réorganiser l'ordre d'affichage** : la liste des pièces se glisse-dépose directement

@@ -18,7 +18,7 @@ Chaque équipement possède des paramètres spécifiques qui permettent d'ajuste
 
 ### Identification et Type
 * **Nom** : Identifiant de l'équipement (ex: *volet Salon*). Limité à **20 caractères**. Vous pouvez utiliser n'importe quel caractère imprimable.
-* **Pièce** : Permet d'assigner l'équipement à une zone (par défaut : **Accueil**). Voir [Pièces (Rooms)](Pièces-(Rooms)) pour la gestion des pièces elles-mêmes.
+* **Pièce** : Permet d'assigner l'équipement à une zone (par défaut : **Accueil**). Voir [Pièces (Rooms)](Pièces-(Rooms)) pour la gestion des pièces elles-mêmes. Le bouton **+** juste à côté du sélecteur permet d'en créer une nouvelle sans quitter cette fiche.
 * **Type** : Définit l'icône et les boutons de contrôle. Le type identifie aussi les fonctions disponibles (ex: seuls les stores ont une gestion d'inclinaison/Tilt).
 
 
