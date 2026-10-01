@@ -7,18 +7,9 @@ intégration dédiée reste préférable à MQTT nu quand c'est votre seule cibl
 
 ## Activer la connexion
 
-Depuis **Réseau → MQTT** :
-
-| Champ | Détail |
-|---|---|
-| Activer MQTT | Interrupteur principal — rien n'est publié ni écouté tant qu'il est désactivé |
-| Hôte | Adresse ou nom du courtier — `ESPSomfyRTS` par défaut (à remplacer) |
-| Port | `1883` par défaut |
-| Identifiant / Mot de passe | Si votre courtier exige une authentification (32 caractères max chacun) |
-| Sujet racine | Préfixe sous lequel **tout** ce qui suit est publié — voir ci-dessous |
-| Publier découverte | Active l'auto-découverte Home Assistant — voir plus bas |
-| Sujet de découverte | `homeassistant` par défaut (ignoré si la case précédente est décochée) |
-| Identifiant client | Facultatif — par défaut, un identifiant dérivé de l'adresse MAC de l'appareil |
+Se configure depuis **Réseau → MQTT** — voir [Paramètres MQTT](Paramètres-MQTT) pour le détail
+de chaque champ (hôte, port, identifiants, sujet de découverte…). Cette page-ci documente ce
+qui se passe une fois connecté : ce que l'appareil publie, et comment le piloter en retour.
 
 > [!CAUTION]
 > **La connexion n'est jamais chiffrée.** ESPSomfy-RTS ne sait parler qu'en MQTT en clair : il

@@ -3,7 +3,9 @@ Ethernet. Trois réglages annexes vivent sur leur propre page :
 [Assistant de Connexion](Assistant-de-Connexion) (parcours guidé),
 [DHCP / IP Statique](DHCP-et-IP-Statique) et
 [Mot de passe du point d'accès](Mot-de-passe-du-Point-d'Accès) (le point d'accès de secours
-de l'appareil, pas votre Wi-Fi domestique).
+de l'appareil, pas votre Wi-Fi domestique). L'onglet voisin **Réseau → MQTT** est documenté à
+part — voir [Paramètres MQTT](Paramètres-MQTT) pour sa configuration et [MQTT](MQTT) pour ce
+qui se publie une fois connecté.
 
 > [!NOTE]
 > Tant que vous êtes connecté au point d'accès temporaire de l'appareil (`192.168.4.1`),

@@ -31,6 +31,7 @@
   * [[Assistant de Connexion]]
   * [[DHCP et IP Statique]]
   * [[Mot de passe du Point d'Accès]]
+  * [[Paramètres MQTT]]
 * **Configurer Somfy**
   * [[Pièces (Rooms)]]
   * [[EQUIPEMENTS]]
