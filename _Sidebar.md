@@ -26,6 +26,7 @@
   * [[Mises à jour du Firmware]]
   * [[Témoin LED de statut]]
   * [[Restaurer le système]]
+    * [[Anatomie du Fichier de Sauvegarde]]
 * **[[Configurer le Réseau]]**
   * [WI-FI](Configurer-le-Réseau#utiliser-une-connexion-wifi)
   * [Ethernet](Configurer-le-Réseau#utiliser-une-connexion-ethernet)

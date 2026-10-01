@@ -30,6 +30,14 @@ Au moins une case doit être cochée pour que le bouton **Téléverser** accepte
 > manuellement. Restaurer sur un **nouveau matériel** ignore également les réglages
 > Ethernet d'origine (broches EMAC propres à la carte précédente).
 
+> [!WARNING]
+> Cocher **Équipements, groupes, pièces et plannings** efface d'abord systématiquement tous
+> les plannings actuellement sur l'appareil, puis ne les recharge que si le fichier en
+> contient effectivement. Une sauvegarde faite avant que vos plannings n'existent (ou un
+> fichier tronqué) les supprime donc, même si vous ne cherchiez qu'à récupérer vos
+> équipements — voir [Anatomie du fichier de sauvegarde](Anatomie-du-Fichier-de-Sauvegarde#bloc-plannings)
+> pour le détail technique.
+
 ## Fichier accepté
 
 Un fichier `.backup` de moins de 32 Ko — au-delà, il est automatiquement refusé comme

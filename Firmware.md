@@ -61,7 +61,9 @@ voir [Témoin LED de statut](Témoin-LED-de-statut).
 * **Sauvegarder** : génère un fichier `.backup` contenant l'intégralité de la configuration
   actuelle.
 * **Restaurer le système** : réinstalle tout ou partie d'une configuration depuis un fichier
-  `.backup` — voir [Restaurer le système](Restaurer-le-système).
+  `.backup` — voir [Restaurer le système](Restaurer-le-système). Le détail technique du
+  format de ce fichier est documenté sur sa propre page,
+  [Anatomie du fichier de sauvegarde](Anatomie-du-Fichier-de-Sauvegarde).
 * **Vider le cache** : force le navigateur à recharger l'interface si des bugs d'affichage
   persistent après une mise à jour.
 * **Logs de debug** : affiche des informations détaillées sur le port série et la console du
