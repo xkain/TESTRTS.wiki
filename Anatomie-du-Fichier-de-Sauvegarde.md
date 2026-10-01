@@ -14,11 +14,6 @@ s'ajoutent — un champ apparu après coup est simplement absent d'un vieux fich
 lecteur lui laisse sa valeur par défaut plutôt que de décaler tout le reste. Chaque champ documenté
 plus bas porte la version d'en-tête à partir de laquelle il est présent.
 
-> [!NOTE]
-> Le format actuel (version d'en-tête **26**) est celui du développement courant vers la
-> v3.0.0. La dernière version effectivement publiée au moment de la rédaction est la **25**
-> — c'est elle qui borne la compatibilité ascendante garantie. Les champs marqués **26+**
-> ci-dessous existent dans le dépôt mais n'ont encore accompagné aucune version publiée.
 
 > [!NOTE]
 > Ce format sert aussi, sous une forme réduite, au fichier interne `/shades.cfg` que
