@@ -1,0 +1,51 @@
+# Général
+
+Cet onglet (`Système → Général`) regroupe l'identité de l'appareil, ses services réseau et
+ses préférences — en trois blocs. Plusieurs réglages plus détaillés (sécurité, langues,
+retours tactiles & visuels, tableau de bord, géolocalisation) s'ouvrent depuis des boutons
+dédiés, dans des fenêtres séparées documentées sur leur propre page.
+
+> [!NOTE]
+> Une tuile de promotion de l'intégration **Home Assistant** apparaît en haut de la page —
+> purement informative, elle ne configure rien ici.
+
+## Services Réseau
+
+* **Nom d'hôte** : donnez un nom unique à votre appareil (ex: `espsomfy-salon`), jusqu'à
+  **31 caractères**. Si vous possédez plusieurs boîtiers sur le même réseau, chaque nom doit
+  être différent pour éviter les conflits DNS.
+* **Serveur NTP** : synchronisation automatique de l'heure via Internet. Par défaut,
+  l'appareil utilise `pool.ntp.org`, mais vous pouvez indiquer votre propre serveur local.
+* **Diffusion uPnP (SSDP)** : si activée, l'appareil s'annonce sur le réseau local et
+  apparaît automatiquement dans les périphériques réseau de systèmes comme l'Explorateur de
+  fichiers Windows.
+
+## Sécurité & Vérification
+
+* **Sécurité de l'appareil** : ouvre la fenêtre de configuration de l'accès à l'interface,
+  avec un badge indiquant l'état actuel — voir [Sécurité de l'appareil](Sécurité-de-l'appareil).
+* **Mises à jour** : active la vérification automatique de nouvelle version. ESPSomfy-RTS
+  consulte alors périodiquement GitHub et affiche une alerte dans l'interface (et dans Home
+  Assistant) si une mise à jour est disponible.
+
+## Préférences
+
+* **Gérer les langues** : ouvre le gestionnaire de packs de langue — voir
+  [Gérer les langues](Gérer-les-langues).
+* **Fuseau horaire** : sélection dans une liste de zones nommées — détermine l'heure locale
+  utilisée par vos [programmations](Plannification).
+* **Position géographique** : ouvre la fenêtre de réglage des coordonnées GPS — voir
+  [Géolocalisation](Géolocalisation).
+* **Retours tactiles & visuels** : ouvre les réglages de confirmation d'interaction — voir
+  [Retours tactiles & visuels](Retours-tactiles-et-visuels).
+* **Mode d'affichage** : **Dépend du navigateur** (suit vos préférences système),
+  **Mode sombre** ou **Mode clair** forcé.
+* **Couleur d'accentuation** : personnalise la couleur des boutons et menus via un
+  sélecteur de couleur natif.
+* **Tableau de bord** : ouvre les préférences d'affichage du tableau de bord — voir
+  [Tableau de bord](Tableau-de-bord).
+
+> [!IMPORTANT]
+> N'oubliez pas de cliquer sur **Enregistrer** en bas de page une fois vos réglages
+> terminés — y compris pour la couleur d'accentuation, qui reviendrait sinon à sa valeur par
+> défaut au prochain chargement. Un bouton **Redémarrer** est également disponible à côté.

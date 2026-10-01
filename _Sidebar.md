@@ -16,8 +16,13 @@
 ---
 
 ### 💻 Configuration Interface
-* **[[Configurer le Système]]**
-  * [Options](Configurer-le-Système#options) | [Sécurité](Configurer-le-Système#sécurité) | [Firmware](Configurer-le-Système#firmware)
+* **[[Général]]**
+  * [[Sécurité de l'appareil]]
+  * [[Gérer les langues]]
+  * [[Retours tactiles et visuels]]
+  * [[Tableau de bord]]
+  * [[Géolocalisation]]
+* **[[Firmware]]**
 * **[[Configurer le Réseau]]**
   * [WI-FI](/xkain/ESPSomfy-RTS/wiki/Configurer-le-R%C3%A9seau#utiliser-une-connexion-wifi)
   * [Ethernet](/xkain/ESPSomfy-RTS/wiki/Configurer-le-R%C3%A9seau#utiliser-une-connexion-ethernet)
