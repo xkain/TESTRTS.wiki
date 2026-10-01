@@ -30,9 +30,9 @@ Le voyant LED de l'appareil confirme la progression :
 
 Sur les [boîtiers officiels](Boîtiers-Officiels), ce signal est **natif** : la LED est déjà
 câblée et reconnue par le firmware, rien à faire. Sur une carte générique, si son ESP32
-dispose d'une LED intégrée, vous pouvez l'activer vous-même dans **Configurer le Système →
-Firmware → Périphériques matériels → Témoin LED de statut** : il suffit d'y indiquer la
-broche et sa polarité pour que ce même signal s'affiche aussi chez vous.
+dispose d'une LED intégrée, vous pouvez l'activer vous-même — voir
+[Témoin LED de statut](Témoin-LED-de-statut) : il suffit d'y indiquer la broche et sa
+polarité pour que ce même signal s'affiche aussi chez vous.
 
 ## Comment s'y connecter
 

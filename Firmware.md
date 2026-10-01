@@ -1,50 +1,74 @@
-> [!WARNING]
-> **Page non encore vérifiée pour la v3.0.0.** Ce contenu vient tel quel de l'ancienne page
-> "Configurer le Système" (section Firmware), lors de la scission vers
-> [Général](Général) — à retravailler avec la même rigueur que les autres pages (vérification
-> du code) avant de la considérer fiable.
+Cet onglet (`Système → Firmware`) surveille la santé matérielle de l'appareil, et regroupe
+mise à jour, témoin LED et sauvegarde/restauration — chacune documentée sur sa propre page.
 
-Cet onglet (`Système → Firmware`) permet de surveiller l'état de santé de votre ESP32, de
-gérer les mises à jour, de consulter les crédits du projet et de sauvegarder & restaurer vos
-configurations.
+## Informations Matériel
 
-* **Puce & Processeur** : Modèle d'ESP32 et fréquence de fonctionnement (généralement
-  Dual-Core @ 240 MHz).
-* **Mémoire Vive (RAM)** : Affiche la mémoire disponible.
-    * *Niveau Min / Bloc Max* : Informations techniques sur la fragmentation pour
-      diagnostiquer la stabilité.
-* **Mémoire Flash** : Affiche l'espace total, disponible et utilisé du stockage de votre
-  appareil ainsi que la vitesse d'horloge du système en MHz.
-* **État de mise à jour** : L'interface informe de l'état du système via un bandeau de
-  statut coloré ; lorsqu'une mise à jour est disponible, le bandeau prend une couleur rouge
-  et indique quelle version est disponible.
-* **GitHub Mise à jour** : Permet de lancer la mise à jour automatique (Firmware +
-  Application) directement depuis le dépôt du projet.
+* **Puce** : le modèle exact d'ESP32 détecté (ESP32, ESP32-S3, ESP32-C3, ESP32-C6…).
+* **Processeur** : mono ou double cœur, et sa fréquence de fonctionnement — généralement
+  Dual-Core @ 240 MHz sur la plupart des cartes compatibles.
+* **Profil Matériel** : d'où vient votre carte, au sens où le firmware la reconnaît :
 
-  | Type | Tag / Nom | État | Utilisation recommandée |
-  | :--- | :--- | :--- | :--- |
-  | **Stable** | `vX.Y.Z` | 🟢 Release | Officielle, testée pour un usage quotidien. |
-  | **Bêta** | `vX.Y.Z-PRE` | 🟡 Pre-release | Pour essayer les correctifs avant la sortie officielle. |
-  | **Alpha** | `Main-Experimental` | 🔴 Experimental | Code en cours d'écriture, potentiellement instable. |
+  | Profil | Signifie |
+  |---|---|
+  | **Générique** | N'importe quelle carte ESP32 qui n'est pas un de mes boîtiers — dev board du commerce, module nu, carte avec Ethernet PoE… Le firmware ne présume rien de son câblage : radio, LED et sorties GPIO se configurent entièrement à la main (voir [Configurer la Radio](Configurer-la-Radio) et [Témoin LED de statut](Témoin-LED-de-statut)). C'est le profil de l'écrasante majorité des installations. |
+  | **BOX Édition Wi-Fi** | Un de mes [boîtiers officiels](Boîtiers-Officiels), variante Wi-Fi seul. Radio et LED sont câblées en dur et déjà reconnues — rien à configurer de ce côté. |
+  | **BOX Édition Ethernet & Wi-Fi** | Même chose, variante avec port Ethernet (et son repli Wi-Fi). |
 
-* **Mise à jour Firmware** : Sélectionner et flasher manuellement le fichier cœur du système
-  (`.bin`) en local.
-* **Mise à jour Application** : Sélectionner et mettre à jour uniquement la partition
-  LittleFS, utilisée pour l'interface web. Idéal pour les corrections graphiques rapides.
-* **Vider le cache** : Après une mise à jour, force le navigateur à charger la nouvelle
-  interface si des bugs d'affichage persistent.
-* **Mainteneur du projet**, **Documentation**, **Crédits** : liens annexes.
+  Ce profil n'est **pas un réglage** : il est décidé une fois pour toutes par le firmware
+  installé (chaque boîtier a son propre binaire dédié, cf.
+  [Mises à jour du Firmware](Mises-à-jour-du-Firmware)) — on ne « bascule » pas une carte
+  générique en boîtier depuis l'interface.
+* **Dernier redémarrage** : la raison technique du démarrage en cours, utile en cas
+  d'instabilité répétée :
 
-## Périphériques matériels
+  | Raison affichée | Signifie |
+  |---|---|
+  | Coupure d'alimentation | Démarrage normal après mise sous tension |
+  | Bouton de réinitialisation | Le bouton physique RESET de la carte a été pressé |
+  | Redémarrage demandé (interface ou mise à jour) | Un redémarrage volontaire, déclenché depuis l'interface ou après une mise à jour |
+  | Erreur interne | Le firmware a rencontré une exception logicielle et a redémarré pour s'en protéger |
+  | Redémarrage de sécurité (interruptions / tâche bloquée) | Le chien de garde (watchdog) a dû intervenir : une partie du code est restée bloquée trop longtemps |
+  | Sortie de veille | Réveil après une mise en veille profonde |
+  | Tension d'alimentation insuffisante | L'alimentation fournie était trop faible ou instable |
 
-Le témoin LED de statut se configure ici — voir
-[Mode Récupération (Recovery)](Mode-Récupération-(Recovery)#signal-visuel) pour le contexte
-de ce réglage.
+  Une coupure d'alimentation ou un redémarrage demandé sont normaux. Les autres raisons,
+  surtout si elles reviennent souvent, méritent d'activer les **logs de debug** (voir
+  Maintenance ci-dessous) pour en comprendre la cause.
+* **Mémoire Vive (RAM)** : libre actuellement, avec le plancher (**Min**) et le plus grand
+  bloc contigu (**Max**) observés depuis le démarrage — ce dernier compte plus que la RAM
+  libre totale pour la stabilité : une mémoire fragmentée peut refuser une grosse allocation
+  même avec beaucoup de libre au total.
+* **Mémoire Flash** : espace total et vitesse d'horloge de la puce flash, puis l'espace
+  libre sur le système de fichiers qui héberge l'interface web (la partition que
+  [Mise à jour Application/Filesystem](Mises-à-jour-du-Firmware) remplace).
+* **Uptime** : durée de fonctionnement de l'appareil depuis son dernier démarrage, et
+  séparément celle de sa connexion réseau actuelle (remise à zéro si le Wi-Fi ou l'Ethernet
+  se reconnecte sans que l'appareil lui-même redémarre — les deux durées peuvent donc
+  diverger).
 
-## Sauvegarde et restauration
+## Mise à jour
 
-* **Sauvegarder** : génère un fichier contenant l'intégralité de la configuration actuelle.
-* **Restaurer** : une fenêtre permet de sélectionner un fichier de sauvegarde et de choisir
-  précisément quels éléments restaurer (réseau, MQTT, équipements, etc.) — voir aussi
-  [Mode Récupération (Recovery)](Mode-Récupération-(Recovery)) pour le mécanisme de
-  réinitialisation associé.
+Un bandeau de statut (coloré si une mise à jour est disponible) et deux méthodes
+d'installation — voir [Mises à jour du Firmware](Mises-à-jour-du-Firmware).
+
+## Témoin LED de statut
+
+Configure le voyant d'état matériel (broche, polarité, clignotement sur activité radio) —
+voir [Témoin LED de statut](Témoin-LED-de-statut).
+
+## Maintenance
+
+* **Sauvegarder** : génère un fichier `.backup` contenant l'intégralité de la configuration
+  actuelle.
+* **Restaurer le système** : réinstalle tout ou partie d'une configuration depuis un fichier
+  `.backup` — voir [Restaurer le système](Restaurer-le-système).
+* **Vider le cache** : force le navigateur à recharger l'interface si des bugs d'affichage
+  persistent après une mise à jour.
+* **Logs de debug** : affiche des informations détaillées sur le port série et la console du
+  navigateur (trames radio, requêtes réseau…). À activer uniquement en cas de dépannage —
+  ralentit légèrement l'appareil.
+
+## À propos & Aide
+
+* **Documentation** : ouvre le wiki du projet.
+* **Signaler un problème** : ouvre un formulaire de rapport de bug pré-rempli sur GitHub.

@@ -10,7 +10,7 @@
 
 ---
 
-[Factory Reset](/xkain/ESPSomfy-RTS/wiki/Factory-Reset)
+* [[Factory Reset]]
 * [[Mode Récupération (Recovery)]]
 
 ---
@@ -23,9 +23,12 @@
   * [[Tableau de bord]]
   * [[Géolocalisation]]
 * **[[Firmware]]**
+  * [[Mises à jour du Firmware]]
+  * [[Témoin LED de statut]]
+  * [[Restaurer le système]]
 * **[[Configurer le Réseau]]**
-  * [WI-FI](/xkain/ESPSomfy-RTS/wiki/Configurer-le-R%C3%A9seau#utiliser-une-connexion-wifi)
-  * [Ethernet](/xkain/ESPSomfy-RTS/wiki/Configurer-le-R%C3%A9seau#utiliser-une-connexion-ethernet)
+  * [WI-FI](Configurer-le-Réseau#utiliser-une-connexion-wifi)
+  * [Ethernet](Configurer-le-Réseau#utiliser-une-connexion-ethernet)
 * **Configurer Somfy**
   * [[Pièces (Rooms)]]
   * [[EQUIPEMENTS]]
