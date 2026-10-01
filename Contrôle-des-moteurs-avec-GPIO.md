@@ -22,7 +22,17 @@ En sélectionnant IO-Relay comme protocole de moteur, ESPSomfy RTS alimentera la
 Sélectionnez le protocole IO-Relay pour l'équipement (Shade). Deux menus déroulants apparaîtront pour choisir les broches des relais Haut et Bas.
 
 * **Timing** : N'oubliez pas de régler vos temps de course afin que le moteur sache quand s'arrêter, surtout si vous n'avez pas de commutateurs de fin de course.
-* **Contact Sec (Dry Contact)** : Si le type est "Dry Contact", ESPSomfy RTS basculera simplement le relais (On/Off). Utile pour ajouter des interrupteurs simples (une seule broche utilisée).
+* **Interrupteur** : pour un simple On/Off plutôt qu'un équipement motorisé, choisissez le
+  type **Interrupteur (1 bouton)** ou **Interrupteur (2 boutons)** — une seule broche
+  (bascule) pour le premier, les broches Haut et Bas pour le second. Un réglage **Mode de
+  sortie** choisit alors si la broche reste activée (**maintenu**) ou se relâche d'elle-même
+  après un délai réglable (**impulsion**, 50 à 10 000 ms). Un réglage **Vocabulaire d'état**
+  permet d'afficher autre chose que On/Off (Allumé/Éteint, Ouvert/Fermé, Actif/Inactif) selon
+  ce que l'interrupteur commande réellement.
+
+> [!NOTE]
+> Ce type d'équipement n'est pas réservé au protocole IO-Relay : il fonctionne aussi en RTS
+> radio, en liant un canal de télécommande comme pour tout autre équipement.
 
 <img alt="Capture d’écran 2026-03-18 à 11 01 38" src="https://github.com/user-attachments/assets/373a3f69-18ce-452e-b4f6-da3293c6d534" />
    
@@ -44,7 +54,7 @@ Si vous possédez un protocole radio non supporté, vous pouvez ajouter votre pr
 Comme pour le protocole IO-Relay, toutes les fonctions restent disponibles. Cependant, comme vous ne recevez pas de retour d'état du moteur pendant son fonctionnement, vous ne pouvez contrôler le moteur que via l'interface ESPSomfy-RTS pour garantir la précision.
 
 ## Configuration
-Sélectionnez IO-Remote. Selon le nombre de boutons de la télécommande que vous émulez, vous aurez entre 1 et 3 sélections de broches. Par exemple, un contact sec ou une porte de garage à un seul bouton n'affichera que la broche "Down".
+Sélectionnez IO-Remote. Selon le nombre de boutons de la télécommande que vous émulez, vous aurez entre 1 et 3 sélections de broches. Par exemple, un interrupteur (1 bouton) ou une porte de garage à un seul bouton n'affichera que la broche "Down".
 
 <img alt="Capture d’écran 2026-03-18 à 10 58 39" src="https://github.com/user-attachments/assets/47fbb1df-1a67-400e-90c4-0e71d03af875" />
 
