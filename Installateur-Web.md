@@ -1,3 +1,5 @@
+[![Installateur web](img/installateur-web.png)](img/installateur-web.png)
+
 Écrit le firmware sur la puce **par le câble USB, depuis le navigateur**. Il remplace
 esptool, l'IDE Arduino et tout autre outil à installer : la page ouvre elle-même le port
 série et pilote la puce.
