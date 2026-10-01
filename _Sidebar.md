@@ -43,7 +43,9 @@
   * [[RÉPÉTEUR (Repeaters)]]
   * [[TÉLÉCOMMANDE VIRTUELLE (Virtual Remote)]]
 * **[[Configurer la Radio]]**
-  * [Radio](Configurer-la-Radio#radio) | [Logs](Configurer-la-Radio#journaux-logs)
+  * [[Assistant de Réglages Radio]]
+  * [[Vos Équipements ne Réagissent pas, ou Mal]]
+  * [[Dépannage Radio]]
 
 ---
 
