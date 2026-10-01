@@ -155,7 +155,7 @@ depuis l'interface — voir la note plus haut).
 | Temps de descente inclinaison | 10 | | 26+ |
 | Inclinaison d'abord à l'ouverture | 5 | `true`/`false` — voir [Assistant de Calibration](Assistant-de-Calibration) | 26+ |
 | Inclinaison d'abord à la fermeture | 5 | `true`/`false` | 26+ |
-| Zone morte (montée) | 10 | En ms — voir [EQUIPEMENTS](EQUIPEMENTS#temps-de-course-et-inclinaison-motor-timing) | 26+ |
+| Zone morte (montée) | 10 | En ms — voir [EQUIPEMENTS](EQUIPEMENTS#assistant-ou-manuel) | 26+ |
 | Zone morte (descente) | 10 | En ms | 26+ |
 | Mode de sortie | 3 | 0=Maintien (latching), 1=Impulsion (pulse) — équipements de type Interrupteur uniquement | 26+ |
 | Durée d'impulsion | 5 | En ms, mode Impulsion uniquement | 26+ |

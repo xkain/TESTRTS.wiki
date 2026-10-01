@@ -35,7 +35,7 @@ devient **Refaire**.
 ### 1. Introduction
 
 Si l'équipement a une inclinaison, l'assistant demande d'abord son type de mécanisme —
-exactement les 5 options déjà décrites dans [EQUIPEMENTS](EQUIPEMENTS#temps-de-course-et-inclinaison-motor-timing) :
+exactement les 5 options déjà décrites dans [EQUIPEMENTS](EQUIPEMENTS#assistant-ou-manuel) :
 Course uniquement, Moteur d'orientation séparé, Moteur unique (intégré), Orientation seule,
 Mode Euro. La réponse détermine les étapes suivantes.
 
@@ -54,7 +54,7 @@ Le bouton Stop porte alors le nom du repère qu'il pose plutôt qu'un simple "St
   encore de tourner un instant.
 
 C'est précisément de l'écart entre ces deux repères que vient la **zone morte** décrite dans
-[EQUIPEMENTS](EQUIPEMENTS#temps-de-course-et-inclinaison-motor-timing) : en montée, la zone
+[EQUIPEMENTS](EQUIPEMENTS#assistant-ou-manuel) : en montée, la zone
 morte est en tête de course (avant que l'équipement ne bouge) ; en descente, elle est en fin
 de course (après que l'équipement s'est arrêté mais que le moteur tourne encore). Si vous ne
 posez jamais le repère intermédiaire, il reste *« repère non posé »* et la zone morte
@@ -95,4 +95,4 @@ n'a été mesuré du tout, un message le signale explicitement et rien n'est mod
 ## Calibration de l'inclinaison 80-bit (Step Size)
 
 Le curseur **Pas (Step Size)**, pour les moteurs 80-bit, est un réglage manuel indépendant de
-cet assistant — voir [EQUIPEMENTS](EQUIPEMENTS#temps-de-course-et-inclinaison-motor-timing).
+cet assistant — voir [EQUIPEMENTS](EQUIPEMENTS#assistant-ou-manuel).

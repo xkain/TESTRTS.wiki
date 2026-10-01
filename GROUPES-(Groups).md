@@ -7,7 +7,7 @@ simultanément par tous les moteurs membres.
 
 * **Capacité** : jusqu'à **14 groupes**. Un groupe peut contenir au plus **30 équipements**
   — ce n'est pas un plafond propre au groupe, mais le nombre maximal d'équipements que
-  l'appareil peut gérer au total (voir [EQUIPEMENTS](EQUIPEMENTS#caractéristiques-techniques)) :
+  l'appareil peut gérer au total (voir [EQUIPEMENTS](EQUIPEMENTS#capacité)) :
   un groupe ne peut jamais en contenir plus qu'il n'en existe.
 * **Synchronisation native** : une seule commande radio est diffusée pour Haut/Ma
   Position/Bas. Tous les moteurs la reçoivent au même instant.
@@ -34,7 +34,7 @@ simultanément par tous les moteurs membres.
 * **Nom** : Identifiant du groupe (ex: *Groupe Salon*). Limité à **20 caractères**.
 * **Pièce** : Permet d'assigner le groupe à une zone (par défaut : **Accueil**) — voir [Pièces (Rooms)](Pièces-(Rooms)). Le bouton **+** juste à côté du sélecteur permet d'en créer une nouvelle sans quitter cette fiche.
 * **Protocole** : `RTS`, `RTW` ou `RTV` — pas de protocole GPIO (`IO-Relay`/`IO_Remote`)
-  pour un groupe, voir [EQUIPEMENTS](EQUIPEMENTS#identification-et-type) pour le détail de
+  pour un groupe, voir [EQUIPEMENTS](EQUIPEMENTS#communication) pour le détail de
   ces protocoles.
 * **Bits** : **56-bit** ou **80-bit**, même logique de préréglage que pour un équipement.
 * **ID Équipement (Adresse)** : identifiant unique de 24 bits, généré par défaut à partir de

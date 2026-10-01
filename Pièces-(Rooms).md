@@ -35,7 +35,7 @@ confus. Créer des pièces offre plusieurs avantages :
    pour une installation standard.
 
 3. Une fois créées, ces pièces sont disponibles dans les menus déroulants lors de la
-   configuration de vos [équipements](EQUIPEMENTS#identification-et-type) ou de vos
+   configuration de vos [équipements](EQUIPEMENTS#informations-générales) ou de vos
    [groupes](GROUPES-(Groups)).
 
 > [!TIP]
