@@ -43,7 +43,15 @@ Deux filets de secours, dans l'ordre :
 **Importer un fichier de langue (.json, .json.gz)** accepte un fichier que vous avez
 téléchargé vous-même — utile en dernier recours, ou si vous préférez ne pas dépendre du
 téléchargement automatique.
-Cette méthode vous permet aussi de créer facilement votre propre fichier de langue, utile si vous voulez soumettre à terme l'ajout de votre langue.
+
+> [!TIP]
+> **Créer et proposer une nouvelle langue** : cette même méthode d'import permet de tester
+> votre propre traduction avant de la proposer au projet. Partez d'un fichier de langue
+> existant comme modèle (même structure de clés, seules les valeurs changent), traduisez-le,
+> puis importez-le ici pour vérifier le rendu directement dans l'interface — aucun besoin de
+> reflasher ou de recompiler. Une fois satisfait du résultat, vous pouvez soumettre votre
+> fichier pour qu'il soit intégré officiellement au projet et proposé à tous les
+> utilisateurs.
 
 ## Supprimer une langue installée
 
