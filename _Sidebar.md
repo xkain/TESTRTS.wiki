@@ -27,9 +27,10 @@
   * [[Témoin LED de statut]]
   * [[Restaurer le système]]
     * [[Anatomie du Fichier de Sauvegarde]]
-* **[[Configurer le Réseau]]**
-  * [WI-FI](Configurer-le-Réseau#utiliser-une-connexion-wifi)
-  * [Ethernet](Configurer-le-Réseau#utiliser-une-connexion-ethernet)
+* **[[Connexion Réseau]]**
+  * [[Assistant de Connexion]]
+  * [[DHCP et IP Statique]]
+  * [[Mot de passe du Point d'Accès]]
 * **Configurer Somfy**
   * [[Pièces (Rooms)]]
   * [[EQUIPEMENTS]]
