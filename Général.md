@@ -5,9 +5,23 @@ ses préférences — en trois blocs. Plusieurs réglages plus détaillés (séc
 retours tactiles & visuels, tableau de bord, géolocalisation) s'ouvrent depuis des boutons
 dédiés, dans des fenêtres séparées documentées sur leur propre page.
 
-> [!NOTE]
-> Une tuile de promotion de l'intégration **Home Assistant** apparaît en haut de la page —
-> purement informative, elle ne configure rien ici.
+## Intégration Home Assistant
+
+Une tuile **Home Assistant** en haut de la page ouvre une fenêtre de présentation — elle ne
+configure rien ici, mais explique l'intégration **ESPSomfy-RTS Enhanced** et comment
+l'installer.
+
+Votre appareil fonctionne de façon totalement autonome : cette intégration est optionnelle,
+réservée à ceux qui possèdent déjà un serveur Home Assistant. Une fois installée, elle
+remonte automatiquement tous vos équipements (volets, stores, portails…) sous forme
+d'entités `cover` standard — position suivie en temps réel même pilotés par une télécommande
+physique, contrôle à la voix, intégration dans vos propres automatisations.
+
+Elle s'installe via [HACS](https://hacs.xyz) (la boutique communautaire de Home Assistant,
+prérequis) en cherchant « ESPSomfy-RTS Enhanced », ou directement depuis son
+[dépôt GitHub](https://github.com/xkain/ESPSomfy-RTS-enhanced). Une fois téléchargée et Home
+Assistant redémarré, votre appareil est découvert automatiquement dans **Paramètres →
+Appareils et services**.
 
 ## Services Réseau
 

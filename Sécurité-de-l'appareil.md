@@ -20,7 +20,7 @@ Un commutateur à trois positions :
 
 Autorise l'accès libre au tableau de bord (contrôle des équipements/groupes), mais exige une
 authentification pour modifier les paramètres. Pratique pour laisser toute la famille
-piloter les volets au quotidien, tout en protégeant la configuration elle-même.
+piloter les équipements au quotidien, tout en protégeant la configuration elle-même.
 
 ## Saisie selon le mode
 
@@ -28,6 +28,14 @@ piloter les volets au quotidien, tout en protégeant la configuration elle-même
   rappel l'indique sans jamais l'afficher en clair.
 * **Mot de Passe** : identifiant (32 caractères max) et mot de passe, avec confirmation. Même
   logique de rappel si un mot de passe est déjà enregistré.
+
+## Une fois authentifié
+
+Le code PIN ou le mot de passe n'est pas redemandé à chaque action : une fois saisi, il reste
+valable pour **cet onglet du navigateur**, tant qu'il reste ouvert — y compris après avoir
+rechargé la page. L'authentification n'est redemandée que si vous fermez l'onglet, ou en
+ouvrez un nouveau. Deux onglets ouverts côte à côte sur la même interface devront donc
+chacun s'authentifier séparément.
 
 ## Validation
 

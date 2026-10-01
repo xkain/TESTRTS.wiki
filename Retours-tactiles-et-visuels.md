@@ -32,12 +32,6 @@ Particulièrement utile si l'indicateur d'activité radio est désactivé dans l
 Ces deux réglages partagent le même choix de style (**Enfoncement** / **Flash / Lueur**) que
 les boutons de commande.
 
-## Mode d'affichage et couleur
-
-Deux réglages voisins, accessibles directement depuis **Général** (pas depuis cette fenêtre,
-mais thématiquement proches) :
-
-* **Mode d'affichage** : **Dépend du navigateur**, **Mode sombre** ou **Mode clair** forcé.
-* **Couleur d'accentuation** : personnalise la couleur des boutons et menus via un
-  sélecteur de couleur natif. N'oubliez pas d'**Enregistrer** depuis la page Général, sinon
-  la couleur revient à sa valeur par défaut au prochain chargement.
+> [!NOTE]
+> Le mode d'affichage (sombre/clair) et la couleur d'accentuation sont des réglages
+> voisins mais distincts, enregistrés sur l'appareil — voir [Général](Général#préférences).

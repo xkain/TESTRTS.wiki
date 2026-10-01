@@ -43,7 +43,7 @@ Deux filets de secours, dans l'ordre :
 **Importer un fichier de langue (.json, .json.gz)** accepte un fichier que vous avez
 téléchargé vous-même — utile en dernier recours, ou si vous préférez ne pas dépendre du
 téléchargement automatique.
-Cette méthode vous permet aussi de creer facilement votre propre fichier de langue, utile si vous voulez soumèttre a terme l'ajout de votre langue.
+Cette méthode vous permet aussi de créer facilement votre propre fichier de langue, utile si vous voulez soumettre à terme l'ajout de votre langue.
 
 ## Supprimer une langue installée
 
