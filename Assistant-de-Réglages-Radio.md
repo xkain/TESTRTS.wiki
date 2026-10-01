@@ -1,3 +1,5 @@
+![Assistant de réglage](img/assistant-de-reglages-radio.png)
+
 Mesure vos télécommandes une par une et calcule lui-même la fréquence de base et la largeur
 de bande RX qui les couvre toutes — sans demander la moindre connaissance technique. Depuis
 **Radio → Configuration → Assisté**, il s'ouvre automatiquement si le
