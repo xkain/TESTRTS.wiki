@@ -48,7 +48,7 @@
 
 ### Intégration
 
-* [Options d'intégrations](Intégrations#options-dintégrations-disponibles) | [MQTT](Intégrations#mqtt) | [Home Assistant](Intégrations#home-assistant)
+* [Options d'intégrations](Intégrations#options-dintégrations-disponibles) | [[MQTT]] | [Home Assistant](Intégrations#home-assistant)
 
 ---
 
