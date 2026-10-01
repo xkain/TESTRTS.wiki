@@ -86,24 +86,40 @@ Un seul enregistrement, toujours en première ligne du fichier, entièrement à 
 > la sauvegarde ignore volontairement les réglages Ethernet (câblage EMAC propre à la carte
 > d'origine) — voir [Restaurer le système](Restaurer-le-système).
 
+> [!NOTE]
+> **Pourquoi 14 pièces et non 16, 30 équipements et non 32, 14 groupes et non 16 ?** Le
+> format de fichier réserve bien 16 emplacements pour les pièces et les groupes, et 32 pour
+> les équipements — ce sont les capacités *brutes* que portent les champs d'en-tête et les
+> identifiants ci-dessous. Mais l'algorithme qui attribue un nouvel identifiant côté firmware
+> (`getNextRoomId()` / `getNextShadeId()` / `getNextGroupId()`, et de la même façon
+> `getNextScheduleId()` pour les plannings — `SomfyRegistry.cpp`/`Schedule.cpp`) ne distribue
+> jamais ni l'identifiant **0** (réservé comme valeur sentinelle — pour une pièce, c'est
+> précisément **Accueil**, la pièce par défaut toujours présente) ni le **tout dernier**
+> identifiant de la plage. Deux emplacements sur 16 (ou 32) restent donc toujours hors
+> d'atteinte depuis l'interface, quel que soit le nombre déclaré dans le fichier. C'est ce
+> nombre réduit — **14, 30, 14**, et **30** pour les plannings — qui apparaît partout
+> ailleurs sur ce wiki.
+
 ## Enregistrement Pièce
 
-Un enregistrement par pièce déclarée (jusqu'à 16). Entièrement à largeur fixe, inchangé
-depuis le format d'origine.
+Un enregistrement par pièce déclarée (jusqu'à 16, dont 14 réellement atteignables depuis
+l'interface — voir la note ci-dessus). Entièrement à largeur fixe, inchangé depuis le format
+d'origine.
 
 | Nom | Longueur | Commentaire | Depuis la version |
 | --- | --- | --- | --- |
-| Id Pièce | 3 | 1 à 16 | 19+ |
+| Id Pièce | 3 | 1 à 16, mais seuls 1 à 14 sont attribués automatiquement par l'interface | 19+ |
 | Nom | 20 | | 19+ |
 | Ordre d'affichage | 3 | | 19+ |
 
 ## Enregistrement Équipement
 
-Un enregistrement par équipement configuré (jusqu'à 32).
+Un enregistrement par équipement configuré (jusqu'à 32, dont 30 réellement atteignables
+depuis l'interface — voir la note plus haut).
 
 | Nom | Longueur | Commentaire | Depuis la version |
 | --- | --- | --- | --- |
-| Id Équipement | 3 | 1 à 32 | 1+ |
+| Id Équipement | 3 | 1 à 32, mais seuls 1 à 30 sont attribués automatiquement par l'interface | 1+ |
 | Appairé | 5 | `true`/`false` | 1+ |
 | Type d'équipement | 3 | Voir la table des types ci-dessous | 1+ |
 | Adresse | 10 | L'adresse Somfy (24 bits) attribuée à l'équipement | 1+ |
@@ -145,7 +161,7 @@ Un enregistrement par équipement configuré (jusqu'à 32).
 
 ### Types d'équipement
 
-Le format d'origine n'en comptait que 10 (0 à 9). La v3.0.0 en ajoute 7, pour un total de 17 :
+Un total de 17 type d'équipements :
 
 | Code | Type |
 | --- | --- |
@@ -175,11 +191,12 @@ Le format d'origine n'en comptait que 10 (0 à 9). La v3.0.0 en ajoute 7, pour u
 
 ## Enregistrement Groupe
 
-Un enregistrement par groupe (jusqu'à 16), absent des fichiers antérieurs à la version 11.
+Un enregistrement par groupe (jusqu'à 16, dont 14 réellement atteignables depuis l'interface
+— voir la note plus haut), absent des fichiers antérieurs à la version 11.
 
 | Nom | Longueur | Commentaire | Depuis la version |
 | --- | --- | --- | --- |
-| Id Groupe | 3 | 0 à 16 | 11+ |
+| Id Groupe | 3 | 0 à 16, mais seuls 1 à 14 sont attribués automatiquement par l'interface (0 n'est, comme pour les pièces, jamais distribué) | 11+ |
 | Type de groupe | 3 | Toujours 0 actuellement | 11+ |
 | Adresse | 10 | L'adresse Somfy attribuée au groupe | 11+ |
 | Nom | 20 | | 11+ |
@@ -194,9 +211,10 @@ Un enregistrement par groupe (jusqu'à 16), absent des fichiers antérieurs à l
 | Retour lumineux | 5 | `true`/`false`, un seul éclat par commande de groupe | 26+ |
 
 > [!NOTE]
-> Capacité réelle : le nombre maximum d'équipements au total sur l'appareil étant inférieur
-> au nombre d'emplacements membre du format (32), tous ne sont jamais réellement occupés —
-> voir [GROUPES](GROUPES-(Groups)#caractéristiques-techniques) pour la limite effective.
+> Capacité réelle : le nombre maximum d'équipements sur l'appareil (30, voir la note
+> plus haut) étant inférieur au nombre d'emplacements membre du format (32), au moins deux de
+> ces 32 emplacements sont toujours vides — voir
+> [GROUPES](GROUPES-(Groups)#caractéristiques-techniques) pour la limite effective.
 
 ## Enregistrement Répéteurs
 
@@ -310,7 +328,7 @@ de l'en-tête principal. Il porte son propre mini en-tête auto-descriptif :
 | --- | --- | --- |
 | Version du bloc | 3 | Actuellement 1 |
 | Longueur d'un enregistrement | 5 | Actuellement 79 |
-| Nombre d'enregistrements | 3 | Jusqu'à 32 |
+| Nombre d'enregistrements | 3 | Jusqu'à 32, dont 30 réellement atteignables depuis l'interface — même mécanisme que pièces/équipements/groupes, voir la note plus haut |
 
 Suivi d'un enregistrement par planning :
 
