@@ -1,4 +1,4 @@
-<a href="img/pieces-rooms.png"><img src="img/pieces-rooms.png" height="500" alt="Ajouter une pièce"></a>
+<a href="img/pieces-rooms.png"><img src="img/pieces-rooms.png" alt="Ajouter une pièce"></a>
 
 L'onglet **Pièces** est l'outil d'organisation principal de l'ESPSomfy-RTS. Il permet de
 segmenter vos équipements par zones pour une navigation plus claire.
