@@ -1,21 +1,13 @@
-<a href="img/equipements.png"><img src="img/equipements.png" alt="Configuration de l'équipement"></a>
+L'onglet **Somfy → Équipements** regroupe deux écrans distincts : la liste de vos
+équipements, et la fiche qui sert à en créer ou en modifier un.
 
-Depuis **Somfy → Équipements**, le bouton **AJOUTER ÉQUIPEMENT** ouvre cette fiche pour
-créer l'« identité numérique » d'un moteur — nom, type, temps de course, protocole… tout ce
-dont ESPSomfy-RTS a besoin pour rester synchronisé avec vos télécommandes physiques. La
-fiche s'organise en blocs, dans cet ordre exact :
+# Liste des équipements
 
-> [!NOTE]
-> Deux blocs — **Contrôle de l'équipement** et **Plannings** — restent **masqués tant que
-> l'équipement n'a pas été enregistré une première fois** : impossible d'appairer ou de
-> programmer un équipement qui n'a pas encore d'identifiant. Ils n'apparaissent qu'en
-> rouvrant la fiche après coup, comme dans la capture ci-dessus (équipement déjà créé).
-
-## Liste des équipements
+<a href="img/equipements-1.png"><img src="img/equipements-1.png" alt="Liste des équipements"></a>
 
 Tant qu'aucun équipement n'existe, un message *« Aucun équipements n'a été configuré »*
 invite à cliquer sur **AJOUTER ÉQUIPEMENT**. Une fois plusieurs créés, chacun s'affiche en
-carte cliquable (ouvre son édition), composée de gauche à droite :
+carte cliquable (ouvre sa fiche d'édition), composée de gauche à droite :
 
 * une **poignée** ⠿ pour réordonner la liste par glisser-déposer (souris ou tactile) — le
   nouvel ordre est enregistré **immédiatement** au relâchement, sans bouton de validation
@@ -26,6 +18,21 @@ carte cliquable (ouvre son édition), composée de gauche à droite :
   [télécommande virtuelle](TÉLÉCOMMANDE-VIRTUELLE-(Virtual-Remote)) de cet équipement, et
   une icône **poubelle** qui le supprime — ces trois zones de droite interceptent leur
   propre clic, sans ouvrir l'édition.
+
+# Page d'édition
+
+<a href="img/equipements-2.png"><img src="img/equipements-2.png" alt="Configuration de l'équipement"></a>
+
+Cliquer sur **AJOUTER ÉQUIPEMENT**, ou sur une carte existante dans la liste, ouvre cette
+fiche pour créer ou modifier l'« identité numérique » d'un moteur — nom, type, temps de
+course, protocole… tout ce dont ESPSomfy-RTS a besoin pour rester synchronisé avec vos
+télécommandes physiques. La fiche s'organise en blocs, dans cet ordre exact :
+
+> [!NOTE]
+> Deux blocs — **Contrôle de l'équipement** et **Plannings** — restent **masqués tant que
+> l'équipement n'a pas été enregistré une première fois** : impossible d'appairer ou de
+> programmer un équipement qui n'a pas encore d'identifiant. Ils n'apparaissent qu'en
+> rouvrant la fiche après coup, comme dans la capture ci-dessus (équipement déjà créé).
 
 ## Informations générales
 
