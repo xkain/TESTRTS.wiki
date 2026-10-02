@@ -14,10 +14,9 @@ carte cliquable (ouvre sa fiche d'édition), composée de gauche à droite :
   séparé ;
 * l'**icône du type** choisi ;
 * le **nom**, avec la **pièce** assignée juste en dessous si elle est définie ;
-* à droite : l'**ID** (adresse radio), une icône **télécommande** qui ouvre directement la
+* à droite : l'**ID** de l'équipement, une icône **télécommande** qui ouvre directement la
   [télécommande virtuelle](TÉLÉCOMMANDE-VIRTUELLE-(Virtual-Remote)) de cet équipement, et
-  une icône **poubelle** qui le supprime — ces trois zones de droite interceptent leur
-  propre clic, sans ouvrir l'édition.
+  une icône **poubelle** qui le supprime.
 
 # Page d'édition
 
@@ -30,9 +29,9 @@ télécommandes physiques. La fiche s'organise en blocs, dans cet ordre exact :
 
 > [!NOTE]
 > Deux blocs — **Contrôle de l'équipement** et **Plannings** — restent **masqués tant que
-> l'équipement n'a pas été enregistré une première fois** : impossible d'appairer ou de
-> programmer un équipement qui n'a pas encore d'identifiant. Ils n'apparaissent qu'en
-> rouvrant la fiche après coup, comme dans la capture ci-dessus (équipement déjà créé).
+> l'équipement n'a pas été créé** : impossible d'appairer ou de
+> programmer un équipement qui n'a pas encore d'identifiant. Une fois l'équipement créé ils apparaissent
+> comme dans la capture ci-dessus (équipement déjà créé).
 
 ## Informations générales
 
@@ -40,7 +39,7 @@ télécommandes physiques. La fiche s'organise en blocs, dans cet ordre exact :
 * **Type** : détermine l'icône, les boutons de contrôle disponibles et les champs qui
   apparaissent plus bas sur cette même fiche (inclinaison, GPIO, contact sec…). Valeur par
   défaut d'un nouvel équipement : **Volet**.
-* **Pièce** : zone d'affichage (défaut : **Accueil**). Le bouton **+** juste à côté crée une
+* **Pièce** : zone d'affichage (défaut : **Accueil**). Le bouton **+** juste à côté permet de créer si besoin une
   nouvelle pièce sans quitter cette fiche — voir [Pièces (Rooms)](Pièces-(Rooms)) pour leur
   gestion complète.
 
