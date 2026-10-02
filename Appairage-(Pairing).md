@@ -15,11 +15,10 @@ Le bouton **APPAIRER** apparaît dans la fiche équipement une fois celle-ci cr�
 4.  **Valider Enregistrement** : Cliquez sur le bouton **APPAIRAGE RÉUSSI**, l'assistant se fermera de lui-même, le bouton **APPAIRER** est devenu **DÉSAPPAIRER**.
 
 
-<img width="33%" alt="Copie d&#39;écran_20260520_093333" src="https://github.com/user-attachments/assets/4803ab5c-43ac-4d44-a59c-f5ff98635e23" />
-
-<img width="33%" alt="Copie d&#39;écran_20260520_093404" src="https://github.com/user-attachments/assets/ee10d254-ef84-43a4-b610-ca4d0299e0a8" />
-
-<img width="33%" alt="Copie d&#39;écran_20260520_093415" src="https://github.com/user-attachments/assets/db5520ed-7f4c-4954-8820-cf1f7e42f953" />
+<a href="img/appairage-1.png"><img width="24%" alt="Ouvrir l'assistant" src="img/appairage-1.png" /></a>
+<a href="img/appairage-2.png"><img width="24%" alt="Ouvrez la mémoire du moteur" src="img/appairage-2.png" /></a>
+<a href="img/appairage-3.png"><img width="24%" alt="Enregistrement" src="img/appairage-3.png" /></a>
+<a href="img/appairage-4.png"><img width="24%" alt="Le bouton APPAIRER est devenu DÉSAPPAIRER" src="img/appairage-4.png" /></a>
 
 ## Le Mode Expert
 
