@@ -3,6 +3,24 @@ séquentielle (un équipement après l'autre), un groupe utilise une **adresse r
 partagée : la commande Haut/Ma Position/Bas part en **une seule trame**, reçue
 simultanément par tous les moteurs membres.
 
+# Liste des groupes
+
+<a href="img/groupes-groups-1.png"><img src="img/groupes-groups-1.png" alt="Liste des groupes"></a>
+
+
+* une **poignée** ⠿ pour réordonner la liste par glisser-déposer (souris ou tactile) — le
+  nouvel ordre est enregistré **immédiatement** au relâchement, sans bouton de validation
+  séparé ;
+* le **nom** du groupe, avec la **pièce** assignée juste en dessous si elle est définie ;
+* à droite : l'**ID** du groupe, une icône **télécommande** qui ouvre directement la
+  [télécommande virtuelle](TÉLÉCOMMANDE-VIRTUELLE-(Virtual-Remote)) de ce groupe, et
+  une icône **poubelle** qui le supprime.
+
+
+> [!NOTE]
+> Le nombre d'équipements membres ne s'affiche **pas** sur cette carte de liste.
+
+
 ## Caractéristiques techniques
 
 * **Capacité** : jusqu'à **14 groupes**. Un groupe peut contenir au plus **30 équipements**
@@ -14,26 +32,13 @@ simultanément par tous les moteurs membres.
 * **Performance radio** : réduit considérablement le trafic sur la fréquence 433,xx MHz,
   comparé à l'envoi d'une commande par équipement.
 * **Positionnement en pourcentage** : le tableau de bord d'un groupe n'offre que Haut, Ma
-  Position et Bas — pas de curseur de position, les différences de timing entre moteurs ne
+  Position (My) et Bas — pas de curseur de position, les différences de timing entre moteurs ne
   permettant pas une seule trame de position valable pour tous. Un groupe reste néanmoins
   une **cible valide pour une [programmation](Plannification)** visant un pourcentage
   précis : dans ce cas, chaque équipement membre reçoit alors sa propre commande de
   positionnement et rejoint la cible indépendamment des autres — ce n'est plus une seule
   trame partagée, mais le résultat reste pratique à programmer.
 
-# Liste des groupes
-
-<a href="img/groupes-groups-1.png"><img src="img/groupes-groups-1.png" alt="Liste des groupes"></a>
-
-Même présentation que celle des
-[équipements](EQUIPEMENTS#liste-des-équipements) : poignée de glisser-déposer, icône
-(fixe pour un groupe, pas de variante par type), nom avec la pièce assignée en dessous si
-elle est définie, puis à droite l'ID, l'icône télécommande virtuelle et la poubelle. Tant
-qu'aucun groupe n'existe, un message *« Il n'y a pas encore de groupe créé »* invite à
-cliquer sur **Ajouter Groupe**.
-
-> [!NOTE]
-> Le nombre d'équipements membres ne s'affiche **pas** sur cette carte de liste.
 
 # Page d'édition
 
