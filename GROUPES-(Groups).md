@@ -7,6 +7,9 @@ simultanément par tous les moteurs membres.
 
 <a href="img/groupes-groups-1.png"><img src="img/groupes-groups-1.png" alt="Liste des groupes"></a>
 
+Tant qu'aucun groupe n'existe, un message *« Il n'y a pas encore de groupe créé »*
+invite à cliquer sur **AJOUTER GROUPE**. Une fois plusieurs créés, chacun s'affiche en
+carte cliquable (ouvre sa fiche d'édition), composée de gauche à droite :
 
 * une **poignée** ⠿ pour réordonner la liste par glisser-déposer (souris ou tactile) — le
   nouvel ordre est enregistré **immédiatement** au relâchement, sans bouton de validation
