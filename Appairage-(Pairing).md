@@ -15,10 +15,13 @@ Le bouton **APPAIRER** apparaît dans la fiche équipement une fois celle-ci cr�
 4.  **Valider Enregistrement** : Cliquez sur le bouton **APPAIRAGE RÉUSSI**, l'assistant se fermera de lui-même, le bouton **APPAIRER** est devenu **DÉSAPPAIRER**.
 
 
-<a href="img/appairage-1.png"><img width="24%" alt="Ouvrir l'assistant" src="img/appairage-1.png" /></a>
-<a href="img/appairage-2.png"><img width="24%" alt="Ouvrez la mémoire du moteur" src="img/appairage-2.png" /></a>
-<a href="img/appairage-3.png"><img width="24%" alt="Enregistrement" src="img/appairage-3.png" /></a>
-<a href="img/appairage-4.png"><img width="24%" alt="Le bouton APPAIRER est devenu DÉSAPPAIRER" src="img/appairage-4.png" /></a>
+<a href="img/appairage-1.png"><img width="33%" alt="Ouvrir l'assistant" src="img/appairage-1.png" /></a>
+<a href="img/appairage-2.png"><img width="33%" alt="Ouvrez la mémoire du moteur" src="img/appairage-2.png" /></a>
+<a href="img/appairage-3.png"><img width="33%" alt="Enregistrement" src="img/appairage-3.png" /></a>
+
+Le bouton **APPAIRER** est devenu **DÉSAPPAIRER** :
+
+<a href="img/appairage-4.png"><img src="img/appairage-4.png" alt="Le bouton APPAIRER est devenu DÉSAPPAIRER"></a>
 
 ## Le Mode Expert
 
@@ -33,7 +36,7 @@ choisi est mémorisé pour les fois suivantes.
 > [!TIP]
 > Ce mode est idéal pour les installations denses : il fait gagner un temps précieux en évitant les allers-retours dans les menus de l'assistant standard.
 
-<img width="400" alt="Copie d&#39;écran_20260520_095900" src="https://github.com/user-attachments/assets/27953a13-623b-4488-840b-3b44433dd445" />
+<a href="img/appairage-6.png"><img src="img/appairage-6.png" alt="Mode Expert"></a>
 
 > [!WARNING]
 > **Honnêteté logicielle :** L'application vous demandera de confirmer si l'équipement a bougé. Ne dites pas "Oui" s'il ne l'a pas fait, sinon vous devrez passer par une procédure de désappairage pour recommencer proprement.
