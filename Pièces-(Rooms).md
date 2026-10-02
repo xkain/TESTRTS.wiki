@@ -3,6 +3,20 @@
 L'onglet **Pièces** est l'outil d'organisation principal de l'ESPSomfy-RTS. Il permet de
 segmenter vos équipements par zones pour une navigation plus claire.
 
+## Liste des pièces
+
+Tant qu'aucune pièce personnalisée n'existe, un message *« Aucune pièce personnalisée n'a
+été créée »* invite à cliquer sur **Ajouter Pièce**. Une fois créées, chaque pièce
+s'affiche dans une carte plus simple que celle d'un équipement ou d'un groupe : une
+**poignée** ⠿ pour la réordonner par glisser-déposer (souris ou tactile, ordre enregistré
+immédiatement au relâchement), une icône fixe, puis seulement le **nom** — pas d'ID ni de
+télécommande virtuelle, une pièce n'en a pas — et une icône **poubelle**.
+
+> [!NOTE]
+> Le nombre d'équipements/groupes qu'une pièce contient ne s'affiche pas sur cette carte :
+> il apparaît en pastille chiffrée sur les sélecteurs de pièces en haut des pages
+> Équipements et Groupes.
+
 ### Pourquoi organiser votre installation ?
 
 Si vous possédez de nombreux équipements, l'affichage sur une seule page peut vite devenir
@@ -45,11 +59,6 @@ confus. Créer des pièces offre plusieurs avantages :
 > cours d'édition reste ouverte derrière, vos modifications en attente ne sont pas perdues,
 > et la pièce fraîchement créée se retrouve automatiquement sélectionnée dans le menu
 > déroulant une fois l'opération terminée.
-
-> [!TIP]
-> **Réorganiser l'ordre d'affichage** : la liste des pièces se glisse-dépose directement
-> (souris ou tactile) pour changer l'ordre dans lequel elles apparaissent sur l'écran
-> d'accueil.
 
 ### Supprimer une pièce
 

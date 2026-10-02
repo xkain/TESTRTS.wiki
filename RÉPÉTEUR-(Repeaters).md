@@ -50,7 +50,18 @@ La procédure est automatisée grâce à la fonction de scan :
    l'adresse de la télécommande rejoint la liste des répéteurs actifs — tous ses signaux
    seront désormais répétés.
 
-### Retirer un répéteur
+### Liste des répéteurs
 
-Une icône de suppression sur chaque ligne de la liste retire l'adresse — une confirmation
-est demandée avant d'arrêter la répétition.
+Tant qu'aucun répéteur n'est configuré, un message *« Aucune télécommande n'est
+actuellement répétée »* invite à utiliser **Chercher Télécommande** pour en capturer un.
+
+> [!NOTE]
+> Contrairement aux listes Équipements/Groupes/Pièces, celle-ci n'a **pas** de poignée de
+> glisser-déposer : aucune réorganisation n'est possible. L'ordre d'affichage suit celui de
+> la liaison (premier emplacement libre), et se resserre automatiquement après une
+> suppression pour ne jamais laisser de trou.
+
+Chaque ligne affiche une icône fixe, le libellé **« Adresse télécommande »** suivi de
+l'adresse radio elle-même — un répéteur n'a pas de nom personnalisé, seule son adresse est
+connue — et une icône **poubelle** qui le retire, confirmation demandée avant d'arrêter la
+répétition. La ligne elle-même n'est pas cliquable, seule la poubelle a une action.

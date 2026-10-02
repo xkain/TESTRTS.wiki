@@ -11,6 +11,22 @@ fiche s'organise en blocs, dans cet ordre exact :
 > programmer un équipement qui n'a pas encore d'identifiant. Ils n'apparaissent qu'en
 > rouvrant la fiche après coup, comme dans la capture ci-dessus (équipement déjà créé).
 
+## Liste des équipements
+
+Tant qu'aucun équipement n'existe, un message *« Aucun équipements n'a été configuré »*
+invite à cliquer sur **AJOUTER ÉQUIPEMENT**. Une fois plusieurs créés, chacun s'affiche en
+carte cliquable (ouvre son édition), composée de gauche à droite :
+
+* une **poignée** ⠿ pour réordonner la liste par glisser-déposer (souris ou tactile) — le
+  nouvel ordre est enregistré **immédiatement** au relâchement, sans bouton de validation
+  séparé ;
+* l'**icône du type** choisi ;
+* le **nom**, avec la **pièce** assignée juste en dessous si elle est définie ;
+* à droite : l'**ID** (adresse radio), une icône **télécommande** qui ouvre directement la
+  [télécommande virtuelle](TÉLÉCOMMANDE-VIRTUELLE-(Virtual-Remote)) de cet équipement, et
+  une icône **poubelle** qui le supprime — ces trois zones de droite interceptent leur
+  propre clic, sans ouvrir l'édition.
+
 ## Informations générales
 
 * **Nom** : limité à **20 caractères**, n'importe quel caractère imprimable.

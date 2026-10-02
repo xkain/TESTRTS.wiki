@@ -3,6 +3,19 @@ séquentielle (un équipement après l'autre), un groupe utilise une **adresse r
 partagée : la commande Haut/Ma Position/Bas part en **une seule trame**, reçue
 simultanément par tous les moteurs membres.
 
+## Liste des groupes
+
+Même présentation que celle des
+[équipements](EQUIPEMENTS#liste-des-équipements) : poignée de glisser-déposer, icône
+(fixe pour un groupe, pas de variante par type), nom avec la pièce assignée en dessous si
+elle est définie, puis à droite l'ID, l'icône télécommande virtuelle et la poubelle. Tant
+qu'aucun groupe n'existe, un message *« Il n'y a pas encore de groupe créé »* invite à
+cliquer sur **Ajouter Groupe**.
+
+> [!NOTE]
+> Le nombre d'équipements membres ne s'affiche **pas** sur cette carte de liste — il
+> apparaît uniquement sur la carte de contrôle du groupe, au tableau de bord.
+
 ## Caractéristiques techniques
 
 * **Capacité** : jusqu'à **14 groupes**. Un groupe peut contenir au plus **30 équipements**
