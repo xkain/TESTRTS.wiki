@@ -60,7 +60,7 @@ extrêmes de la plage interne (0 et 31) étant réservés en coulisses et jamais
 | ![Drapery Center](img/type-drapery-center.png) | **Rideau (centre)** | Rideau à deux panneaux s'ouvrant depuis le centre vers les côtés. | Haut, Bas, My, Soleil |
 | ![Awning](img/type-awning.png) | **Store banne** | Mécanisme horizontal qui se déploie pour couvrir une zone (terrasse). | Haut, Bas, My, Soleil |
 | ![Garage 1](img/type-garage1.png) | **Garage (1 bouton)** | Une seule fonction cyclique (Toggle), sans position mémorisable. | Cycle |
-| ![Garage 3](img/type-garage3.png) | **Garage (3 boutons)** | Commandes distinctes : Ouvrir, Fermer, Stop. | Haut, Bas, My |
+| ![Garage 3](img/type-garage1.png) | **Garage (3 boutons)** | Commandes distinctes : Ouvrir, Fermer, Stop. | Haut, Bas, My |
 | ![Switch 1](img/type-switch1.png) | **Interrupteur (1 bouton)** | Contact sec : simple bascule On/Off sur une seule broche. | Cycle |
 | ![Switch 2](img/type-switch2.png) | **Interrupteur (2 boutons)** | Contact sec : une broche pour l'activation, une pour la désactivation. | Haut, Bas |
 | ![Gate Left](img/type-gate-left.png) | **Portail (gauche)** | Trois commandes distinctes : Ouvrir, Fermer, Stop. | Haut, Bas, My |
@@ -200,18 +200,18 @@ Le bouton **Ajouter une programmation** affiche un compteur d'horaires restants 
 [Plannification](Plannification) pour leur création et leur gestion.
 
 > [!NOTE]
-> Ce quota est **global à l'appareil**, partagé entre tous les équipements et groupes
-> (30 plannings au total) — pas une allocation propre à cette fiche. Le même nombre
+> 30 plannings au total : ce quota est **global à l'appareil**, partagé entre tous les équipements et groupes
+> — pas une allocation propre à cette fiche. Le même nombre
 > s'affiche donc, à l'instant T, sur la fiche de n'importe quel autre équipement ou
 > groupe.
 
 ## Procédures liées
 
-Trois actions de cette fiche ont leur propre page, réutilisable en dehors du contexte de
-création ou d'édition d'un équipement :
+D'autres notions touchées par cette fiche ont leur propre page :
 
-- [Appairage (Pairing)](Appairage-(Pairing)) — enregistrer l'adresse de l'ESPSomfy-RTS
-  dans la mémoire du moteur.
+- [Pièces (Rooms)](Pièces-(Rooms)) — contrairement aux deux liens suivants, la gestion des
+  pièces a son propre onglet dans la navigation, indépendant de cette fiche.
 - [Liaison Télécommande (Link Remote)](Liaison-Télécommande-(Link-Remote)) — faire suivre
-  une télécommande ou un capteur physique.
-- [Plannification](Plannification) — programmer des déclenchements automatiques.
+  une télécommande ou un capteur physique ; uniquement accessible depuis cette fiche.
+- [Plannification](Plannification) — programmer des déclenchements automatiques ;
+  également accessible depuis son propre onglet **Plannings**.
