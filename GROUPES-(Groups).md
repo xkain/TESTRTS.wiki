@@ -3,19 +3,6 @@ séquentielle (un équipement après l'autre), un groupe utilise une **adresse r
 partagée : la commande Haut/Ma Position/Bas part en **une seule trame**, reçue
 simultanément par tous les moteurs membres.
 
-## Liste des groupes
-
-Même présentation que celle des
-[équipements](EQUIPEMENTS#liste-des-équipements) : poignée de glisser-déposer, icône
-(fixe pour un groupe, pas de variante par type), nom avec la pièce assignée en dessous si
-elle est définie, puis à droite l'ID, l'icône télécommande virtuelle et la poubelle. Tant
-qu'aucun groupe n'existe, un message *« Il n'y a pas encore de groupe créé »* invite à
-cliquer sur **Ajouter Groupe**.
-
-> [!NOTE]
-> Le nombre d'équipements membres ne s'affiche **pas** sur cette carte de liste — il
-> apparaît uniquement sur la carte de contrôle du groupe, au tableau de bord.
-
 ## Caractéristiques techniques
 
 * **Capacité** : jusqu'à **14 groupes**. Un groupe peut contenir au plus **30 équipements**
@@ -34,73 +21,120 @@ cliquer sur **Ajouter Groupe**.
   positionnement et rejoint la cible indépendamment des autres — ce n'est plus une seule
   trame partagée, mais le résultat reste pratique à programmer.
 
-## Ajouter et éditer un groupe
+# Liste des groupes
 
-1. **Accès** : onglet **Somfy** → **Groupes**.
-2. **Création** : cliquez sur **Créer**. Le bouton devient **Enregistrer** une fois le
-   groupe créé, pour y revenir modifier les réglages plus tard.
-   > Les boutons Haut/Ma Position/Bas restent grisés et inactifs tant qu'aucun équipement
-   > n'a été associé au groupe.
+<a href="img/groupes-groups-1.png"><img src="img/groupes-groups-1.png" alt="Liste des groupes"></a>
 
-### Paramètres du groupe
+Même présentation que celle des
+[équipements](EQUIPEMENTS#liste-des-équipements) : poignée de glisser-déposer, icône
+(fixe pour un groupe, pas de variante par type), nom avec la pièce assignée en dessous si
+elle est définie, puis à droite l'ID, l'icône télécommande virtuelle et la poubelle. Tant
+qu'aucun groupe n'existe, un message *« Il n'y a pas encore de groupe créé »* invite à
+cliquer sur **Ajouter Groupe**.
 
-* **Nom** : Identifiant du groupe (ex: *Groupe Salon*). Limité à **20 caractères**.
-* **Pièce** : Permet d'assigner le groupe à une zone (par défaut : **Accueil**) — voir [Pièces (Rooms)](Pièces-(Rooms)). Le bouton **+** juste à côté du sélecteur permet d'en créer une nouvelle sans quitter cette fiche.
+> [!NOTE]
+> Le nombre d'équipements membres ne s'affiche **pas** sur cette carte de liste.
+
+# Page d'édition
+
+<a href="img/groupes-groups-2.png"><img src="img/groupes-groups-2.png" alt="Configuration du groupe"></a>
+
+Cliquer sur **Ajouter Groupe**, ou sur une carte existante dans la liste, ouvre cette
+fiche. La fiche s'organise en blocs, dans cet ordre exact :
+
+> [!NOTE]
+> Deux blocs — **Contrôle du Groupe** et **Plannings** — restent **masqués tant que le
+> groupe n'a pas été enregistré une première fois**. Le bloc **Options**, lui, reste
+> visible dès la création — contrairement aux deux autres, il ne dépend pas d'un
+> identifiant déjà attribué.
+
+## Informations générales
+
+* **Nom** : identifiant du groupe (ex : *Groupe Salon*). Limité à **20 caractères**.
+* **Pièce** : assigne le groupe à une zone (par défaut : **Accueil**) — voir
+  [Pièces (Rooms)](Pièces-(Rooms)). Le bouton **+** juste à côté du sélecteur permet d'en
+  créer une nouvelle sans quitter cette fiche.
+
+## Communication
+
 * **Protocole** : `RTS`, `RTW` ou `RTV` — pas de protocole GPIO (`IO-Relay`/`IO_Remote`)
-  pour un groupe, voir [EQUIPEMENTS](EQUIPEMENTS#communication) pour le détail de
-  ces protocoles.
-* **Bits** : **56-bit** ou **80-bit**, même logique de préréglage que pour un équipement.
-* **ID Équipement (Adresse)** : identifiant unique de 24 bits, généré par défaut à partir de
+  pour un groupe, voir [EQUIPEMENTS](EQUIPEMENTS#communication) pour le détail de ces
+  protocoles.
+* **Bit** : **56-bit** ou **80-bit**, même logique de préréglage que pour un équipement.
+* **ID Équipement** : identifiant unique de 24 bits, généré par défaut à partir de
   l'adresse MAC de votre ESP32. Ne le modifiez jamais après avoir associé des équipements.
-* **Commandes (Inverser)** : à utiliser si les équipements descendent quand vous appuyez sur
-  "Monter" — même logique que pour un équipement individuel.
-* **Répéter commandes** : de 0 à **7 répétitions** — une limite plus basse que pour un
-  équipement seul (20), cohérente avec le fait qu'un groupe émet déjà une seule trame pour
-  plusieurs moteurs.
-* **Retour lumineux** : fait clignoter la LED de statut **une fois par commande de groupe**
-  envoyée — elle ne clignote pas séparément pour chaque équipement membre.
-* **Programmations** : comme pour un équipement, un bloc dédié liste les plannings déjà
-  associés à ce groupe avec un bouton **Ajouter une programmation** — voir
-  [Plannification](Plannification).
 
-### Visualisation
+## Contrôle du Groupe
 
-Le bloc de contrôle (Haut/Ma Position/Bas) reste grisé et inactif tant qu'aucun équipement
-n'a été associé au groupe — exactement comme à la création.
+*Visible uniquement une fois le groupe enregistré une première fois.*
 
-## Associer un équipement au groupe
+Les boutons Haut/Ma Position/Bas restent grisés et inactifs tant qu'aucun équipement n'est
+associé. La carte **Lier l'équipement** lance la procédure décrite
+[plus bas](#lier-ou-délier-un-équipement) ; la liste **Équipements associés au groupe**
+qui suit n'a pas d'état vide dédié — elle reste simplement masquée tant qu'elle est vide.
+
+## Options
+
+* **Commandes** : inverse le sens Haut/Bas envoyé — même logique que pour un équipement
+  individuel.
+* **Répéter commandes** : de **0** à **7** — une borne plus basse que pour un équipement
+  seul (0 à 20), volontaire : un groupe de 8 membres répété plusieurs fois produirait
+  autant d'éclats radio supplémentaires pour une seule action.
+* **Retour lumineux** : fait clignoter la LED de statut **une fois par commande de
+  groupe** envoyée, pas séparément pour chaque équipement membre. N'apparaît que si une
+  LED de statut est configurée sur votre appareil — même condition que pour un équipement.
+
+## Plannings
+
+*Visible uniquement une fois le groupe enregistré une première fois.*
+
+Comme pour un équipement, un bloc dédié liste les plannings déjà associés à ce groupe
+avec un bouton **Ajouter une programmation** — voir [Plannification](Plannification).
+
+## Lier ou délier un équipement
 
 Pour qu'un moteur réponde au groupe, il doit enregistrer l'adresse du groupe dans sa
 mémoire, en plus de sa propre adresse individuelle. Répétez cette procédure pour chaque
 équipement membre.
 
-Le bouton **Associer un Équipement** lance l'assistant. Comme pour
-[l'appairage d'un équipement](Appairage-(Pairing)), un menu **Mode Expert / Mode Guidé** en
-haut de l'assistant permet de basculer entre le suivi pas à pas et une page unique
-regroupant toutes les commandes.
+> [!NOTE]
+> Les boutons portent les mêmes libellés courts que l'appairage d'un équipement seul
+> (**Appairer**/**Désappairer**) par choix de vocabulaire, mais il s'agit d'une procédure
+> **différente** en coulisses, avec son propre nombre d'étapes et ses propres appels
+> réseau — ce n'est pas la même fonction qui s'exécute.
 
-**Procédure (mode Guidé) :**
+**Lier** (4 étapes) :
 
 1. **Introduction** : l'équipement va devoir effectuer exactement **deux va-et-vient** — un
-   pour ouvrir la mémoire du moteur, un second pour valider l'ajout au groupe. Cliquez sur
-   **Suivant**.
-2. **Sélection** : choisissez l'équipement à associer dans la liste déroulante — seuls les
+   pour ouvrir la mémoire du moteur, un second pour valider l'ajout au groupe.
+2. **Sélection** : choisissez l'équipement à lier dans la liste déroulante — seuls les
    équipements pas encore membres de **ce** groupe apparaissent (un équipement peut
-   appartenir à plusieurs groupes différents). Cliquez sur **Suivant**.
+   appartenir à plusieurs groupes différents).
 3. **Ouverture de la mémoire** : cliquez sur **Ouvrir Mémoire**. L'équipement doit faire un
-   bref va-et-vient pour confirmer. Une fenêtre demande alors de confirmer : **Oui** si le
-   mouvement a eu lieu, **Non** pour réessayer. S'il fait plus d'un va-et-vient, la mémoire
-   s'est refermée par erreur — recommencez.
-4. **Association** : cliquez sur **Appairer**. Si le moteur fait un nouveau va-et-vient,
-   confirmez par **Oui** — l'assistant se ferme alors de lui-même, l'association est
-   terminée.
+   bref va-et-vient pour confirmer. S'il en fait plus d'un, la mémoire s'est refermée par
+   erreur — recommencez.
+4. **Association** : cliquez sur **Appairer**. Un nouveau va-et-vient du moteur confirme
+   l'association — l'assistant se ferme alors de lui-même.
 
-## Retirer un équipement du groupe
+**Délier** (3 étapes, icône lien brisé rouge sur chaque ligne de la liste) : introduction,
+ouverture de la mémoire, puis désappairage — mêmes deux va-et-vient, dans le même esprit.
 
-Puisque l'adresse du groupe est physiquement enregistrée dans la mémoire du moteur, la
-retirer de la liste dans l'interface ne suffit pas à faire "oublier" cette adresse au
-moteur — une procédure radio de désassociation est nécessaire.
+> [!IMPORTANT]
+> Délier n'est pas une simple suppression côté logiciel : l'étape de désappairage envoie
+> une véritable commande radio au groupe, avec confirmation du mouvement moteur, avant de
+> retirer le membre côté serveur. Si la procédure échoue, une télécommande physique du
+> groupe peut aussi ouvrir la mémoire du moteur en maintenant le bouton **PROG** enfoncé.
 
-Dans la liste des équipements associés, une icône rouge de **dissociation** (un lien brisé,
-pas une corbeille) lance cette procédure, qui suit les mêmes étapes que l'association
-ci-dessus.
+## Procédures liées
+
+Index des procédures déclenchables depuis cette page et documentées sur leur propre page :
+
+- [Lier ou délier un équipement](#lier-ou-délier-un-équipement) — ci-dessus ; uniquement
+  accessible depuis cette fiche.
+- [Pièces (Rooms)](Pièces-(Rooms)) — créer une pièce à la volée via le bouton **+** du
+  champ Pièce ; a aussi son propre onglet, indépendant de cette fiche.
+- [Plannification](Plannification) — programmer des déclenchements automatiques, bouton
+  **Ajouter une programmation** ; a aussi son propre onglet **Plannings**.
+- [Télécommande Virtuelle (Virtual Remote)](TÉLÉCOMMANDE-VIRTUELLE-(Virtual-Remote)) —
+  icône sur chaque carte de la [liste](#liste-des-groupes) ; **absente de cette fiche
+  d'édition**, accessible uniquement depuis la liste et le tableau de bord.
