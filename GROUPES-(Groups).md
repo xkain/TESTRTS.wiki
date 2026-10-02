@@ -80,6 +80,12 @@ Les boutons Haut/Ma Position/Bas restent grisés et inactifs tant qu'aucun équi
 associé. La carte **Lier l'équipement** lance la procédure décrite
 [plus bas](#lier-ou-délier-un-équipement) ; la liste **Équipements associés au groupe**
 qui suit n'a pas d'état vide dédié — elle reste simplement masquée tant qu'elle est vide.
+Chaque ligne de cette liste affiche :
+
+* une **icône** représentant le type de l'équipement ;
+* le **nom** de l'équipement ;
+* son **ID** ;
+* un bouton **délier** pour le retirer du groupe sans passer par l'assistant complet.
 
 ## Options
 
