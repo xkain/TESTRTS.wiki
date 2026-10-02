@@ -207,11 +207,21 @@ Le bouton **Ajouter une programmation** affiche un compteur d'horaires restants 
 
 ## Procédures liées
 
-D'autres notions touchées par cette fiche ont leur propre page :
+Index des procédures déclenchables depuis cette page et documentées sur leur propre page :
 
-- [Pièces (Rooms)](Pièces-(Rooms)) — contrairement aux deux liens suivants, la gestion des
-  pièces a son propre onglet dans la navigation, indépendant de cette fiche.
+- [Assistant de Calibration](Assistant-de-Calibration) — chronométrage guidé des temps de
+  course, depuis le commutateur **Assistant** du bloc Contrôle de l'équipement ;
+  uniquement accessible depuis cette fiche.
+- [Appairage (Pairing)](Appairage-(Pairing)) — enregistrer (ou retirer) l'adresse de
+  l'ESPSomfy-RTS dans la mémoire du moteur, boutons **APPAIRER**/**DÉSAPPAIRER** ;
+  uniquement accessible depuis cette fiche.
 - [Liaison Télécommande (Link Remote)](Liaison-Télécommande-(Link-Remote)) — faire suivre
-  une télécommande ou un capteur physique ; uniquement accessible depuis cette fiche.
-- [Plannification](Plannification) — programmer des déclenchements automatiques ;
-  également accessible depuis son propre onglet **Plannings**.
+  une télécommande ou un capteur physique, bouton **LIER TÉLÉCOMMANDE** ; uniquement
+  accessible depuis cette fiche.
+- [Pièces (Rooms)](Pièces-(Rooms)) — créer une pièce à la volée via le bouton **+** du
+  champ Pièce ; a aussi son propre onglet, indépendant de cette fiche.
+- [Plannification](Plannification) — programmer des déclenchements automatiques, bouton
+  **Ajouter une programmation** ; a aussi son propre onglet **Plannings**.
+- [Télécommande Virtuelle (Virtual Remote)](TÉLÉCOMMANDE-VIRTUELLE-(Virtual-Remote)) —
+  icône sur chaque carte de la [liste](#liste-des-équipements) ; le même bouton existe
+  aussi sur les cartes de la liste des [groupes](GROUPES-(Groups)).
