@@ -24,6 +24,19 @@ voir [GROUPES (Groups)](GROUPES-(Groups)#contrôle-du-groupe).
 4. **Association** : cliquez sur **Appairer**. Un nouveau va-et-vient du moteur confirme
    l'association — l'assistant se ferme alors de lui-même.
 
+<a href="img/groupes-ajouter-au-groupe-1.png"><img width="33%" alt="Introduction" src="img/groupes-ajouter-au-groupe-1.png" /></a>
+
+<a href="img/groupes-ajouter-au-groupe-2.png"><img width="33%" alt="Sélection" src="img/groupes-ajouter-au-groupe-2.png" /></a>
+
+<a href="img/groupes-ajouter-au-groupe-3.png"><img width="33%" alt="Ouverture de la mémoire" src="img/groupes-ajouter-au-groupe-3.png" /></a>
+
+<a href="img/groupes-ajouter-au-groupe-4.png"><img width="33%" alt="Association" src="img/groupes-ajouter-au-groupe-4.png" /></a>
+
+Une fois l'association confirmée, l'équipement apparaît dans la liste **Équipements
+associés au groupe** :
+
+<a href="img/groupes-ajouter-au-groupe-5.png"><img src="img/groupes-ajouter-au-groupe-5.png" alt="Équipement lié dans la liste"></a>
+
 ## Délier un équipement
 
 Icône lien brisé rouge sur chaque ligne de la liste **Équipements associés au groupe**.

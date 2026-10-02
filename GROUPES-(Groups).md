@@ -79,7 +79,7 @@ fiche. La fiche s'organise en blocs, dans cet ordre exact :
 Les boutons de contôle Haut/Ma Position(My)/Bas restent grisés et inactifs tant qu'aucun équipement n'est
 associé. 
 La carte **Lier l'équipement** lance la procédure décrite dans
-[Liaison de Groupe (Group Link)](Liaison-de-Groupe-(Group-Link)).
+[Lier un Équipement au Groupe](Lier-un-Équipement-au-Groupe).
 La liste **Équipements associés au groupe**
 qui suit n'a pas d'état vide dédié — elle reste simplement masquée tant qu'elle est vide.
 Chaque ligne de cette liste affiche :
@@ -111,7 +111,7 @@ avec un bouton **Ajouter une programmation** — voir [Plannification](Plannific
 
 Index des procédures déclenchables depuis cette page et documentées sur leur propre page :
 
-- [Liaison de Groupe (Group Link)](Liaison-de-Groupe-(Group-Link)) — lier ou délier un
+- [Lier un Équipement au Groupe](Lier-un-Équipement-au-Groupe) — lier ou délier un
   équipement via la carte **Lier l'équipement** ; uniquement accessible depuis cette
   fiche.
 - [Pièces (Rooms)](Pièces-(Rooms)) — créer une pièce à la volée via le bouton **+** du
