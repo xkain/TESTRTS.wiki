@@ -25,11 +25,8 @@ voir [GROUPES (Groups)](GROUPES-(Groups)#contrôle-du-groupe).
    l'association — l'assistant se ferme alors de lui-même.
 
 <a href="img/groupes-ajouter-au-groupe-1.png"><img width="24%" alt="Introduction" src="img/groupes-ajouter-au-groupe-1.png" /></a>
-
 <a href="img/groupes-ajouter-au-groupe-2.png"><img width="24%" alt="Sélection" src="img/groupes-ajouter-au-groupe-2.png" /></a>
-
 <a href="img/groupes-ajouter-au-groupe-3.png"><img width="24%" alt="Ouverture de la mémoire" src="img/groupes-ajouter-au-groupe-3.png" /></a>
-
 <a href="img/groupes-ajouter-au-groupe-4.png"><img width="24%" alt="Association" src="img/groupes-ajouter-au-groupe-4.png" /></a>
 
 Une fois l'association confirmée, l'équipement apparaît dans la liste **Équipements
