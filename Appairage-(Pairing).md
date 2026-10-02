@@ -12,8 +12,7 @@ Le bouton **APPAIRER** apparaît dans la fiche équipement une fois celle-ci cr�
 3.  **Enregistrement** : Cliquez sur le bouton **PROG** de l'assistant.
     * Si l'équipement fait à nouveau un "jog", l'appairage est réussi !
     * S'il ne bouge pas, ne validez pas. Réessayez l'étape 1.
-4.  **Valider Enregistrement** : Cliquez sur le bouton **APPAIRAGE RÉUSSI**, l'assistant se fermera de lui-même, le bouton **APPAIRER** est devenu **DÉSAPPAIRER**.
-
+4.  **Valider Enregistrement** : Cliquez sur le bouton **APPAIRAGE RÉUSSI**, l'assistant se fermera de lui-même.
 
 <a href="img/appairage-1.png"><img width="33%" alt="Ouvrir l'assistant" src="img/appairage-1.png" /></a>
 <a href="img/appairage-2.png"><img width="33%" alt="Ouvrez la mémoire du moteur" src="img/appairage-2.png" /></a>
