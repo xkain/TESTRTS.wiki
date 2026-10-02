@@ -38,7 +38,8 @@
     * [[Appairage (Pairing)]]
     * [[Liaison Télécommande (Link Remote)]]
     * [[Plannification]]
-  * [[GROUPES (Groups)]] 
+  * [[GROUPES (Groups)]]
+    * [[Liaison de Groupe (Group Link)]]
   * [[RÉPÉTEUR (Repeaters)]]
   * [[TÉLÉCOMMANDE VIRTUELLE (Virtual Remote)]]
 * **[[Configurer la Radio]]**

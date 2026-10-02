@@ -76,9 +76,11 @@ fiche. La fiche s'organise en blocs, dans cet ordre exact :
 
 *Visible uniquement une fois le groupe enregistré une première fois.*
 
-Les boutons Haut/Ma Position/Bas restent grisés et inactifs tant qu'aucun équipement n'est
-associé. La carte **Lier l'équipement** lance la procédure décrite
-[plus bas](#lier-ou-délier-un-équipement) ; la liste **Équipements associés au groupe**
+Les boutons de contôle Haut/Ma Position(My)/Bas restent grisés et inactifs tant qu'aucun équipement n'est
+associé. 
+La carte **Lier l'équipement** lance la procédure décrite dans
+[Liaison de Groupe (Group Link)](Liaison-de-Groupe-(Group-Link)).
+La liste **Équipements associés au groupe**
 qui suit n'a pas d'état vide dédié — elle reste simplement masquée tant qu'elle est vide.
 Chaque ligne de cette liste affiche :
 
@@ -105,46 +107,13 @@ Chaque ligne de cette liste affiche :
 Comme pour un équipement, un bloc dédié liste les plannings déjà associés à ce groupe
 avec un bouton **Ajouter une programmation** — voir [Plannification](Plannification).
 
-## Lier ou délier un équipement
-
-Pour qu'un moteur réponde au groupe, il doit enregistrer l'adresse du groupe dans sa
-mémoire, en plus de sa propre adresse individuelle. Répétez cette procédure pour chaque
-équipement membre.
-
-> [!NOTE]
-> Les boutons portent les mêmes libellés courts que l'appairage d'un équipement seul
-> (**Appairer**/**Désappairer**) par choix de vocabulaire, mais il s'agit d'une procédure
-> **différente** en coulisses, avec son propre nombre d'étapes et ses propres appels
-> réseau — ce n'est pas la même fonction qui s'exécute.
-
-**Lier** (4 étapes) :
-
-1. **Introduction** : l'équipement va devoir effectuer exactement **deux va-et-vient** — un
-   pour ouvrir la mémoire du moteur, un second pour valider l'ajout au groupe.
-2. **Sélection** : choisissez l'équipement à lier dans la liste déroulante — seuls les
-   équipements pas encore membres de **ce** groupe apparaissent (un équipement peut
-   appartenir à plusieurs groupes différents).
-3. **Ouverture de la mémoire** : cliquez sur **Ouvrir Mémoire**. L'équipement doit faire un
-   bref va-et-vient pour confirmer. S'il en fait plus d'un, la mémoire s'est refermée par
-   erreur — recommencez.
-4. **Association** : cliquez sur **Appairer**. Un nouveau va-et-vient du moteur confirme
-   l'association — l'assistant se ferme alors de lui-même.
-
-**Délier** (3 étapes, icône lien brisé rouge sur chaque ligne de la liste) : introduction,
-ouverture de la mémoire, puis désappairage — mêmes deux va-et-vient, dans le même esprit.
-
-> [!IMPORTANT]
-> Délier n'est pas une simple suppression côté logiciel : l'étape de désappairage envoie
-> une véritable commande radio au groupe, avec confirmation du mouvement moteur, avant de
-> retirer le membre côté serveur. Si la procédure échoue, une télécommande physique du
-> groupe peut aussi ouvrir la mémoire du moteur en maintenant le bouton **PROG** enfoncé.
-
 ## Procédures liées
 
 Index des procédures déclenchables depuis cette page et documentées sur leur propre page :
 
-- [Lier ou délier un équipement](#lier-ou-délier-un-équipement) — ci-dessus ; uniquement
-  accessible depuis cette fiche.
+- [Liaison de Groupe (Group Link)](Liaison-de-Groupe-(Group-Link)) — lier ou délier un
+  équipement via la carte **Lier l'équipement** ; uniquement accessible depuis cette
+  fiche.
 - [Pièces (Rooms)](Pièces-(Rooms)) — créer une pièce à la volée via le bouton **+** du
   champ Pièce ; a aussi son propre onglet, indépendant de cette fiche.
 - [Plannification](Plannification) — programmer des déclenchements automatiques, bouton
