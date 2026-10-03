@@ -1,5 +1,7 @@
 # Géolocalisation
 
+<a href="img/geolocalisation-1-apercu.png"><img src="img/geolocalisation-1-apercu.png" alt="Page de géolocalisation"></a>
+
 Page web indépendante, hébergée en HTTPS sur GitHub Pages
 (`https://xkain.github.io/TESTRTS/geolocalisation.html`) — distincte de l'interface de
 l'appareil, qui elle est généralement servie en HTTP simple sur votre réseau local.
@@ -29,6 +31,8 @@ reste dans la page jusqu'à sa transmission vers l'appareil.
 Selon la machine, la précision vient du GPS, du Wi-Fi environnant ou de l'adresse réseau —
 largement suffisant dans tous les cas.
 
+<a href="img/geolocalisation-2-detection.png"><img src="img/geolocalisation-2-detection.png" alt="Demande d'autorisation du navigateur"></a>
+
 ## Recherche par ville
 
 Un filtre **Pays** optionnel, puis un champ **Ville ou code postal** : tapez, choisissez une
@@ -38,11 +42,15 @@ Cette recherche interroge **OpenStreetMap** : le nom que vous tapez sort de votr
 C'est le seul endroit de tout le parcours où cela se produit. Si cela vous gêne, la
 détection automatique ne l'exige pas.
 
+<a href="img/geolocalisation-3-recherche-ville.png"><img src="img/geolocalisation-3-recherche-ville.png" alt="Recherche par ville"></a>
+
 ## Transmettre la position
 
 Une fois une position choisie (par l'une ou l'autre méthode), les coordonnées s'affichent,
 avec un champ **Adresse de votre ESPSomfy-RTS** prérempli à `espsomfyrts.local` — à ajuster
 si votre appareil répond à une autre adresse.
+
+<a href="img/geolocalisation-4-transmettre.png"><img src="img/geolocalisation-4-transmettre.png" alt="Coordonnées prêtes à transmettre"></a>
 
 * **Transmettre à mon ESPSomfy-RTS** : si cette page a été ouverte depuis l'appareil (cas
   normal, voir ci-dessus), les coordonnées reviennent **automatiquement** remplir la fenêtre
