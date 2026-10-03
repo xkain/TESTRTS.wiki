@@ -1,110 +1,70 @@
 # Géolocalisation
 
-Fournit à l'appareil les **coordonnées GPS de votre domicile**, pour qu'il calcule
-localement le lever et le coucher du soleil.
+Page web indépendante, hébergée en HTTPS sur GitHub Pages
+(`https://xkain.github.io/TESTRTS/geolocalisation.html`) — distincte de l'interface de
+l'appareil, qui elle est généralement servie en HTTP simple sur votre réseau local.
 
-## Pourquoi il existe
+## Pourquoi une page à part
 
-ESPSomfy-RTS sait déclencher une [programmation](Plannification) « au lever du soleil » ou
-« au coucher du soleil » plutôt qu'à une heure fixe — un équipement qui suit la saison sans
-qu'on y touche. Mais ces deux instants ne se calculent pas à partir de l'heure : ils
-dépendent de **l'endroit où vous êtes**, et varient de plus d'une heure entre le nord et le
-sud d'un même pays.
+La géolocalisation native du navigateur (`navigator.geolocation`) exige un **contexte
+sécurisé** (HTTPS, ou `localhost`). L'interface de l'ESPSomfy-RTS ne peut quasiment jamais
+remplir cette condition sur une installation domestique classique : cette page existe donc
+pour porter la détection GPS et la recherche par ville à sa place, puis renvoyer le résultat
+à l'appareil.
 
-L'appareil a donc besoin d'une latitude et d'une longitude. Il n'a aucun moyen de les
-deviner : pas de GPS, pas de service de géolocalisation embarqué, et l'adresse IP d'un
-réseau domestique ne dit pas grand-chose.
+## Comment y accéder
 
-**Vous n'en avez besoin qu'une fois**, sauf déménagement. Et vous n'en avez pas besoin du
-tout si vous ne programmez qu'à heure fixe.
+Le bouton **Localisation via assistant GitHub** de la fenêtre
+[Position Géographique](Position-Géographique#1-localisation-via-assistant-github), dans
+l'interface de l'appareil, l'ouvre automatiquement dans un nouvel onglet — c'est le chemin
+normal. Elle reste toutefois une page web ordinaire, consultable aussi directement à
+l'adresse ci-dessus si besoin.
 
-Une précision suffit largement : quelques centaines de mètres décalent le lever du soleil de
-moins d'une seconde. Le nom de votre commune fait parfaitement l'affaire, inutile de
-chercher votre rue.
-
-## Où la régler
-
-**Configurer le Système → Position géographique** ouvre la fenêtre de réglage, directement
-dans l'interface de l'appareil. Un badge indique l'état actuel (**Non configurée** tant que
-rien n'est enregistré).
-
-> [!NOTE]
-> **Vie privée :** les coordonnées sont arrondies à 2 décimales (environ 1 km) avant d'être
-> enregistrées — largement suffisant pour une précision de calcul à la minute, sans
-> conserver votre adresse exacte.
-
-Trois façons de remplir les champs **Latitude** / **Longitude**, de la plus simple à la plus
-manuelle :
-
-### 1. Localisation via assistant GitHub
-
-Ouvre, dans un nouvel onglet, le même assistant que celui décrit plus bas (détection GPS du
-navigateur **ou** recherche par ville/code postal). C'est l'option proposée en premier :
-contrairement à la page de l'appareil, cet assistant est servi en HTTPS, donc la détection
-GPS du navigateur y fonctionne de façon fiable.
-
-Une fois la position choisie dans cet onglet, elle revient **automatiquement** remplir les
-champs de la fenêtre restée ouverte sur l'appareil, et l'onglet de l'assistant se referme de
-lui-même — rien à copier-coller. Si cette communication directe échoue pour une raison ou
-une autre (bloqueur de fenêtres, onglet ouvert isolément plus tard), l'assistant repasse
-alors par l'adresse de la page elle-même pour transmettre la position ; l'effet pour vous est
-identique, le remplissage reste automatique.
-
-### 2. Localisation via Navigateur
-
-Utilise la géolocalisation de votre propre navigateur, une seule fois, pour préremplir les
-champs directement sur place — rien n'est envoyé ailleurs. Ce bouton n'apparaît que si la
-page de l'appareil elle-même est chargée dans un contexte sécurisé (HTTPS) : sur l'immense
-majorité des installations, l'interface de l'appareil est servie en HTTP simple sur le
-réseau local, et la géolocalisation du navigateur n'y fonctionne pas — c'est précisément
-pour ce cas que l'assistant externe (option 1) existe.
-
-### 3. Saisie manuelle
-
-Les champs Latitude/Longitude acceptent aussi une saisie ou un collage direct. Collez les
-deux valeurs d'un coup au format `latitude, longitude` : elles se répartissent
-automatiquement dans les deux champs. Un bouton de collage assisté est proposé quand le
-navigateur le permet ; sinon, `Ctrl+V` (ou l'appui long sur mobile) fait l'affaire.
-
-## Enregistrer
-
-**Appliquer** enregistre la position. **Effacer** la retire (l'appareil repasse à l'état non
-configuré, et toute programmation au lever/coucher du soleil reste inactive tant qu'aucune
-position n'est renseignée).
-
-## L'assistant externe, en détail
-
-L'assistant ouvert par **Localisation via assistant GitHub** propose deux façons d'obtenir la
-position, qui alimentent ensuite le retour automatique vers l'appareil décrit plus haut.
-
-### Détection automatique
+## Détection automatique
 
 **Détecter ma position** demande la position au navigateur, qui vous demandera votre accord.
 C'est le chemin le plus court, et le plus discret : la position **ne part nulle part**, elle
-reste dans la page jusqu'à son retour vers l'appareil.
+reste dans la page jusqu'à sa transmission vers l'appareil.
 
 Selon la machine, la précision vient du GPS, du Wi-Fi environnant ou de l'adresse réseau —
-largement assez dans tous les cas.
+largement suffisant dans tous les cas.
 
-Si vous refusez l'autorisation, ou si le navigateur ne sait pas répondre, la page vous le dit
-et il reste la saisie manuelle ou la recherche par ville.
+## Recherche par ville
 
-### Recherche par ville
-
-Tapez une **ville ou un code postal**, éventuellement en filtrant par pays, puis choisissez
-une suggestion dans la liste. La position n'est retenue qu'à ce choix.
+Un filtre **Pays** optionnel, puis un champ **Ville ou code postal** : tapez, choisissez une
+suggestion dans la liste, la position n'est retenue qu'à ce choix.
 
 Cette recherche interroge **OpenStreetMap** : le nom que vous tapez sort de votre machine.
-C'est le seul endroit de tout le parcours où cela se produit. Si cela vous gêne, la détection
-automatique ne l'exige pas.
+C'est le seul endroit de tout le parcours où cela se produit. Si cela vous gêne, la
+détection automatique ne l'exige pas.
 
-## En cas de refus ou d'erreur
+## Transmettre la position
+
+Une fois une position choisie (par l'une ou l'autre méthode), les coordonnées s'affichent,
+avec un champ **Adresse de votre ESPSomfy-RTS** prérempli à `espsomfyrts.local` — à ajuster
+si votre appareil répond à une autre adresse.
+
+* **Transmettre à mon ESPSomfy-RTS** : si cette page a été ouverte depuis l'appareil (cas
+  normal, voir ci-dessus), les coordonnées reviennent **automatiquement** remplir la fenêtre
+  restée ouverte là-bas, et cet onglet se referme de lui-même — rien à copier-coller. Si cet
+  échange ne reçoit pas de confirmation après un court délai (page ouverte isolément,
+  ancienne version du firmware en face…), ce même bouton **navigue** alors directement vers
+  l'adresse renseignée pour y transmettre la position par l'URL.
+* **Copier les coordonnées** : les place dans le presse-papiers, pour un collage manuel dans
+  la fenêtre [Position Géographique](Position-Géographique#3-saisie-manuelle) de l'appareil.
+
+## Messages d'erreur
 
 | Message | Ce qu'il veut dire |
 |---|---|
-| *Votre navigateur ne prend pas en charge la géolocalisation* | le navigateur n'a pas l'interface requise |
-| *Accès à la position refusé ou indisponible* | vous avez refusé l'autorisation, ou le système n'a pas su localiser la machine — saisissez les coordonnées manuellement |
-| *La latitude/longitude doit être comprise entre…* | une valeur hors plage a été saisie à la main |
-| *Lecture automatique du presse-papiers indisponible ici* | collez avec `Ctrl+V`, ou appui long puis « Coller » sur mobile |
-| *Aucun résultat* (recherche par ville) | orthographe, ou filtre pays trop restrictif — réessayez sans le filtre |
-| *La recherche a échoué* (recherche par ville) | pas d'accès à Internet, ou OpenStreetMap indisponible |
+| *Géolocalisation non supportée par votre navigateur* | le navigateur n'a pas l'interface requise |
+| *Erreur GPS : …* | position refusée ou indisponible — utilisez la recherche par ville |
+| *Aucun résultat. Essayez avec le pays, ou une autre orthographe* | orthographe, ou filtre pays trop restrictif |
+| *La recherche a échoué (une connexion internet est nécessaire pour cette étape)* | pas d'accès à Internet, ou OpenStreetMap indisponible |
+| *Choisissez d'abord une position ci-dessus* | **Transmettre**/**Copier** cliqué avant toute détection ou recherche |
+| *Adresse d'appareil invalide* | le champ adresse ne ressemble ni à un nom d'hôte ni à une IP |
+
+## Procédures liées
+
+- [Position Géographique](Position-Géographique) — la fenêtre de l'appareil qui ouvre cet
+  assistant et reçoit son résultat.

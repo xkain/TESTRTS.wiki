@@ -20,7 +20,8 @@
   * [[Gérer les langues]]
   * [[Retours tactiles et visuels]]
   * [[Tableau de bord]]
-  * [[Géolocalisation]]
+  * [[Position Géographique]]
+    * [[Géolocalisation]]
 * **[[Firmware]]**
   * [[Mises à jour du Firmware]]
   * [[Témoin LED de statut]]

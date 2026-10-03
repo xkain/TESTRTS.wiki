@@ -49,7 +49,7 @@ Appareils et services**.
 * **Fuseau horaire** : sélection dans une liste de zones nommées — détermine l'heure locale
   utilisée par vos [programmations](Plannification).
 * **Position géographique** : ouvre la fenêtre de réglage des coordonnées GPS — voir
-  [Géolocalisation](Géolocalisation).
+  [Position Géographique](Position-Géographique).
 * **Retours tactiles & visuels** : ouvre les réglages de confirmation d'interaction — voir
   [Retours tactiles & visuels](Retours-tactiles-et-visuels).
 * **Mode d'affichage** : **Dépend du navigateur** (suit vos préférences système),

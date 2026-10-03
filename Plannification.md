@@ -42,7 +42,7 @@ HH:MM. »*
 > Les déclencheurs solaires exigent que la position géographique de l'appareil soit
 > configurée (latitude/longitude). Sans elle, l'interface affiche un avertissement et une
 > mention *« non configuré »* à côté des options concernées — voir
-> [Géolocalisation](Géolocalisation). Un
+> [Position Géographique](Position-Géographique). Un
 > horaire solaire sans position configurée est tout simplement ignoré par le firmware à
 > chaque vérification, sans erreur visible.
 
@@ -84,7 +84,7 @@ Tant qu'aucune programmation n'existe, un message *« Aucune programmation cré�
 > Contrairement aux listes Équipements/Groupes/Pièces, celle-ci ne se réordonne pas par
 > glisser-déposer : l'ordre suit automatiquement l'**heure effective de déclenchement** de
 > chaque programmation (lever/coucher du soleil résolu en heure locale) — une règle solaire
-> sans [position géographique](Géolocalisation) configurée est reléguée en fin de liste.
+> sans [position géographique](Position-Géographique) configurée est reléguée en fin de liste.
 
 ## Modifier ou supprimer une programmation
 
