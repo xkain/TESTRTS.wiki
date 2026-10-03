@@ -2,8 +2,13 @@
 
 ---
 
-### Matériel
+### Outils
 * [[Installateur Web]]
+* [[Géolocalisation]]
+
+---
+
+### Matériel
 * [[Boîtiers Officiels]]
 * [[Composants]]
 * [[Contrôle-des-moteurs-avec-GPIO]]
@@ -21,7 +26,6 @@
   * [[Retours tactiles et visuels]]
   * [[Tableau de bord]]
   * [[Position Géographique]]
-    * [[Géolocalisation]]
 * **[[Firmware]]**
   * [[Mises à jour du Firmware]]
   * [[Témoin LED de statut]]
