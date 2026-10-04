@@ -67,7 +67,7 @@ de dates (pas de "mode vacances") : au moins un jour doit être coché pour pouv
 
 ## Action
 
-<a href="img/plannification-3.png"><img src="img/plannification-3.png" alt="Horaire configuré : déclencheur et action"></a>
+<a href="img/plannification-3.png"><img src="img/plannification-3.png" alt="Configuration d'un horaire : heure de déclenchement, position et options"></a>
 
 Chaque horaire peut :
 - déplacer l'équipement à une **position fixe** (0 à 100 %) ;
