@@ -123,9 +123,8 @@ n'a été mesuré du tout, un message le signale explicitement et rien n'est mod
 
 # Étapes pour un équipement avec inclinaison
 
-Un indicateur d'étapes s'affiche en haut de l'assistant tout au long de la procédure — 6
-étapes dans le cas général, 7 pour un mécanisme à moteur unique (intégré), qui ajoute
-l'étape **Ordre tilt/translation**.
+Un indicateur d'étapes s'affiche en haut de l'assistant tout au long de la procédure — leur
+nombre dépend du type de mécanisme choisi à l'étape 1, voir le détail ci-dessous.
 
 ### 1. Introduction
 
@@ -134,19 +133,24 @@ l'étape **Ordre tilt/translation**.
 Après le rappel du principe Démarrer/Stop, l'assistant demande le type de mécanisme — la
 réponse détermine les étapes suivantes :
 
-* **Course uniquement** : cet équipement n'oriente pas les lames — seule sa course
-  (ouverture/fermeture) sera mesurée. Ramène exactement au parcours
-  [sans inclinaison](#étapes-pour-un-équipement-sans-inclinaison) ci-dessus, sans aucune
-  étape de temps d'inclinaison.
-* **Moteur d'orientation séparé** : un second moteur oriente les lames indépendamment de la
-  course — course et orientation seront mesurées séparément.
-* **Moteur unique (intégré)** : le même moteur oriente les lames puis déplace l'équipement
-  (ou l'inverse) — l'assistant demandera aussi dans quel ordre (étape supplémentaire, voir
-  plus bas).
-* **Orientation seule** : cet équipement n'a pas de course — seule l'orientation des lames
-  sera mesurée.
-* **Mode Euro** : course et orientation gérées ensemble par le même moteur, sans ambiguïté
-  d'ordre à détecter.
+* **Course uniquement** (**4 étapes**) : cet équipement n'oriente pas les lames — seule sa
+  course (ouverture/fermeture) sera mesurée. Ramène exactement au parcours
+  [sans inclinaison](#étapes-pour-un-équipement-sans-inclinaison) ci-dessus : Introduction,
+  Temps de montée, Temps de descente, Résumé — aucune étape de temps d'inclinaison.
+* **Moteur d'orientation séparé** (**6 étapes**) : un second moteur oriente les lames
+  indépendamment de la course — course et orientation seront mesurées séparément.
+  Introduction, Temps de montée, Temps de descente, Temps d'inclinaison (montée), Temps
+  d'inclinaison (descente), Résumé.
+* **Moteur unique (intégré)** (**7 étapes**) : le même moteur oriente les lames puis déplace
+  l'équipement (ou l'inverse) — l'assistant demandera aussi dans quel ordre. Les 6 étapes
+  ci-dessus, plus **Ordre tilt/translation** juste avant le Résumé (voir plus bas).
+* **Orientation seule** (**4 étapes**) : cet équipement n'a pas de course — seule
+  l'orientation des lames sera mesurée. Introduction, Temps d'inclinaison (montée), Temps
+  d'inclinaison (descente), Résumé — **pas d'étape Temps de montée/descente**, cet
+  équipement ne se déplace pas.
+* **Mode Euro** (**6 étapes**) : course et orientation gérées ensemble par le même moteur,
+  sans ambiguïté d'ordre à détecter. Mêmes 6 étapes que « Moteur d'orientation séparé »
+  ci-dessus.
 
 > [!NOTE]
 > Changer cette réponse réinitialise toutes les mesures déjà prises à cette session et
