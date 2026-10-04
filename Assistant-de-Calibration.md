@@ -191,21 +191,25 @@ Même principe, inversé : les lames doivent être complètement à plat avant d
 (bouton de préparation *« Mettre les lames à plat d'abord »*), puis Stop dès qu'elles sont
 complètement fermées.
 
-### Ordre tilt/translation (moteurs intégrés uniquement)
+### 6. Ordre tilt/translation (moteurs intégrés uniquement)
 
-Étape supplémentaire, propre aux mécanismes à moteur unique : certains inclinent les lames
-avant de déplacer l'équipement, d'autres font l'inverse selon le sens. Deux boutons de test
-— **Tester l'ouverture** et **Tester la fermeture** — déclenchent un mouvement réel pendant
-que vous observez ce qui se passe en premier, puis vous cochez le constat pour chaque sens
-(*Incliner avant l'ouverture* / *Incliner avant la fermeture*).
+<a href="img/assistant-de-calibration-incl-6-bis.png"><img src="img/assistant-de-calibration-incl-6-bis.png" alt="Étape 6 (moteurs intégrés) : Ordre tilt/translation"></a>
 
-### 6. Résumé
+Étape supplémentaire, propre aux mécanismes à moteur unique — elle décale le Résumé à
+l'étape 7 lorsqu'elle est présente. Certains moteurs inclinent les lames avant de déplacer
+l'équipement, d'autres font l'inverse selon le sens. Deux boutons de test — **Tester
+l'ouverture** et **Tester la fermeture** — déclenchent un mouvement réel pendant que vous
+observez ce qui se passe en premier ; réglez ensuite l'interrupteur correspondant selon ce
+constat (*Incliner avant l'ouverture* / *Incliner avant la fermeture*).
 
-<a href="img/assistant-de-calibration-incl-6.png"><img src="img/assistant-de-calibration-incl-6.png" alt="Étape 6 : Résumé"></a>
+### 6-7. Résumé
 
-Récapitule les temps mesurés avant d'enregistrer. Les temps que vous n'avez pas mesurés à
-cette session gardent leur valeur actuelle — l'assistant ne les écrase pas à zéro. Si rien
-n'a été mesuré du tout, un message le signale explicitement et rien n'est modifié.
+<a href="img/assistant-de-calibration-incl-6.png"><img src="img/assistant-de-calibration-incl-6.png" alt="Résumé"></a>
+
+Dernière étape (6 en général, 7 avec un moteur intégré). Récapitule les temps mesurés avant
+d'enregistrer. Les temps que vous n'avez pas mesurés à cette session gardent leur valeur
+actuelle — l'assistant ne les écrase pas à zéro. Si rien n'a été mesuré du tout, un message
+le signale explicitement et rien n'est modifié.
 
 ## Calibration de l'inclinaison 80-bit (Step Size)
 
