@@ -10,8 +10,10 @@ plutôt que de vous demander de saisir des secondes au jugé.
 
 Il remplace la saisie manuelle des temps dans la section **Temps de course et Inclinaison**
 de la fiche équipement (voir [EQUIPEMENTS](EQUIPEMENTS)) : un commutateur **Assistant /
-Manuel** bascule entre les deux. L'Assistant est proposé par défaut pour un équipement déjà
-créé, le Manuel pour une création.
+Manuel** bascule entre les deux, réglé sur **Assistant** par défaut. Comme tout le bloc
+**Contrôle de l'équipement** qui le contient, ce commutateur reste masqué tant que
+l'équipement n'a pas été créé une première fois — l'assistant a besoin d'un identifiant
+déjà attribué pour pouvoir envoyer de vraies commandes radio.
 
 Il n'est disponible que pour les équipements qui ont une notion de course ou d'inclinaison —
 store enrouleur, volet, store vénitien, rideaux, store banne, garage, portail. Les
