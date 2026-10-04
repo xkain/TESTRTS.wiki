@@ -3,7 +3,7 @@
 <a href="img/geolocalisation-1-apercu.png"><img src="img/geolocalisation-1-apercu.png" alt="Page de géolocalisation"></a>
 
 Page web indépendante, hébergée en HTTPS sur GitHub Pages
-(`https://xkain.github.io/TESTRTS/geolocalisation.html`) — distincte de l'interface de
+https://xkain.github.io/TESTRTS/geolocalisation — distincte de l'interface de
 l'appareil, qui elle est généralement servie en HTTP simple sur votre réseau local.
 
 ## Pourquoi une page à part
