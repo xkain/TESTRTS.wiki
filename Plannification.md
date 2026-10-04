@@ -113,8 +113,7 @@ dans la programmation mais ne se déclenche plus tant qu'il n'est pas réactivé
 
 ## Limite
 
-**30 horaires au total**, tous équipements et groupes confondus (la limite réelle du firmware
-est 32, dont 2 réservés). La page Plannings affiche le quota global utilisé ; le bloc inline
+**30 horaires au total**, tous équipements et groupes confondus. La page Plannings affiche le quota global utilisé ; le bloc inline
 dans la fiche équipement affiche le nombre d'emplacements restants. Au-delà, l'enregistrement
 est refusé.
 
