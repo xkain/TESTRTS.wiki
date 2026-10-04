@@ -43,6 +43,33 @@ devient **Refaire**.
 Une mesure de moins de 0,5 seconde ou de plus de 180 secondes (3 minutes) est rejetée avec
 un message d'erreur et **n'écrase jamais** une valeur déjà enregistrée — recommencez-la.
 
+### Pourquoi deux repères, parfois ?
+
+Un moteur Somfy ne sait pas « où » se trouve l'équipement : il tourne pendant un temps
+donné, c'est tout. Un petit décalage peut donc exister entre ce que fait le moteur et ce que
+vous voyez — c'est pour capturer ce décalage que deux repères sont proposés à la montée
+comme à la descente, au lieu d'un seul.
+
+- **À la montée, le décalage est au début.** Vous cliquez sur Démarrer, le moteur se met à
+  tourner tout de suite, mais l'équipement, lui, peut mettre un court instant avant de bouger
+  réellement — le temps de rattraper un peu de jeu mécanique dans la sangle, la chaîne ou
+  l'axe. Si vous observez ce délai, cliquez sur **« L'équipement commence à bouger »** dès
+  qu'il s'ébranle, puis continuez à observer jusqu'à ce qu'il soit complètement ouvert pour
+  cliquer sur **« L'équipement est ouvert »**. S'il part sans délai perceptible, ignorez
+  simplement le premier bouton : un seul clic sur « L'équipement est ouvert » suffit.
+
+- **À la descente, le décalage est à la fin — et inversé.** L'équipement peut sembler arrivé
+  en bas et immobile **avant** que le moteur, lui, ne finisse vraiment de tourner : il force
+  encore quelques instants contre la butée de fin de course. Repérez d'abord l'instant où
+  l'équipement **a l'air** fermé avec **« L'équipement est fermé »**, puis le moment où le
+  moteur s'arrête **réellement** — le bruit cesse — avec le bouton principal, **« Le moteur
+  s'est arrêté »**.
+
+Dans les deux cas, cet écart — au début pour la montée, à la fin pour la descente — est la
+**zone morte** : un temps de fonctionnement réel du moteur qui ne correspond à aucun
+déplacement visible de l'équipement. Si vous ne cliquez jamais le repère intermédiaire, la
+zone morte reste à 0 — c'est le cas le plus courant, pour un équipement sans jeu mécanique.
+
 # Étapes pour un équipement sans inclinaison
 
 Un indicateur d'étapes (1-2-3-4) s'affiche en haut de l'assistant tout au long de la
@@ -64,29 +91,22 @@ Un encadré **Remarque** rappelle la marche à suivre : l'équipement doit être
 fermé avant de commencer. Un bouton de **préparation** optionnel, *« Fermer l'équipement
 d'abord »*, remet l'équipement dans cet état si besoin.
 
-Le bouton Stop porte le nom du repère qu'il pose plutôt qu'un simple « Stop » : *« L'équipement
-est ouvert »*. Un bouton optionnel supplémentaire, *« L'équipement commence à bouger »*,
-permet de marquer séparément l'instant où le mouvement démarre réellement — utile si le
-moteur tourne un court instant à vide avant que l'équipement ne s'ébranle.
+Les deux repères **« L'équipement commence à bouger »** (optionnel) et **« L'équipement est
+ouvert »** (Stop) sont expliqués [plus haut](#pourquoi-deux-repères-parfois).
 
 Après un Stop, un réglage fin apparaît en dessous : la liste des repères posés, chacun avec
 un +/- pour corriger de 0,1 s sans refaire toute la mesure, ainsi que le **Temps mesuré** et
-la **Zone morte**. C'est précisément de l'écart entre le repère optionnel et le repère de
-fin que vient cette zone morte, décrite dans
-[EQUIPEMENTS](EQUIPEMENTS#assistant-ou-manuel) : en montée, elle se situe en tête de course,
-avant que l'équipement ne bouge. Si vous ne posez jamais le repère optionnel, il reste
-*« repère non posé »* et la zone morte correspondante vaut 0 — c'est le cas le plus courant,
-pour un équipement sans jeu mécanique.
+la **Zone morte** — voir [EQUIPEMENTS](EQUIPEMENTS#assistant-ou-manuel) pour son usage dans
+le calcul final.
 
 ### 3. Temps de descente
 
 <a href="img/assistant-de-calibration-pos-3.png"><img src="img/assistant-de-calibration-pos-3.png" alt="Étape 3 : Temps de descente"></a>
 
 Même principe que la montée, inversé : l'équipement doit être complètement ouvert avant de
-commencer (bouton de préparation *« Ouvrir l'équipement d'abord »*), le Stop porte le repère
-*« Le moteur s'est arrêté »*, et le repère optionnel *« L'équipement est fermé »* se pose
-quand l'équipement a fini sa course mais que le moteur continue encore de tourner un instant
-— c'est la zone morte en fin de course.
+commencer (bouton de préparation *« Ouvrir l'équipement d'abord »*). Les deux repères
+**« L'équipement est fermé »** (optionnel) et **« Le moteur s'est arrêté »** (Stop) sont
+expliqués [plus haut](#pourquoi-deux-repères-parfois).
 
 ### 4. Résumé
 
@@ -112,21 +132,10 @@ aucune étape de temps d'inclinaison.
 Pour chaque sens, un bouton de **préparation** optionnel (ex. *Fermer l'équipement d'abord*)
 remet l'équipement dans le bon état de départ avant de chronométrer pour de vrai.
 
-Le bouton Stop porte alors le nom du repère qu'il pose plutôt qu'un simple « Stop » :
-- **Montée** : Stop = *« L'équipement est ouvert »*. Un bouton optionnel supplémentaire,
-  *« L'équipement commence à bouger »*, permet de marquer séparément l'instant où le mouvement
-  démarre réellement — utile si le moteur tourne un court instant à vide avant que l'équipement
-  ne s'ébranle.
-- **Descente** : Stop = *« Le moteur s'est arrêté »*. Le repère optionnel est *« L'équipement
-  est fermé »*, à poser quand l'équipement a fini sa course mais que le moteur continue
-  encore de tourner un instant.
-
-C'est précisément de l'écart entre ces deux repères que vient la **zone morte** décrite dans
-[EQUIPEMENTS](EQUIPEMENTS#assistant-ou-manuel) : en montée, la zone
-morte est en tête de course (avant que l'équipement ne bouge) ; en descente, elle est en fin
-de course (après que l'équipement s'est arrêté mais que le moteur tourne encore). Si vous ne
-posez jamais le repère intermédiaire, il reste *« repère non posé »* et la zone morte
-correspondante vaut 0 — c'est le cas le plus courant, pour un équipement sans jeu mécanique.
+Les repères posés à chaque sens — *« L'équipement commence à bouger »* / *« L'équipement
+est ouvert »* à la montée, *« L'équipement est fermé »* / *« Le moteur s'est arrêté »* à la
+descente — sont expliqués [plus haut](#pourquoi-deux-repères-parfois), avec la **zone
+morte** qu'ils permettent de mesurer.
 
 Après un Stop, un réglage fin apparaît : **Trop tôt** (ajoute 0,1 s) / **Trop tard** (retire
 0,1 s) pour les étapes simples, ou directement la liste des repères posés avec un +/- par
