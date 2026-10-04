@@ -32,11 +32,11 @@ vénitien, rideaux — voir la liste des [types d'équipement](EQUIPEMENTS#types
 
 À chaque étape de mesure, le bouton **Démarrer** envoie la commande de mouvement réelle à
 l'équipement et lance un chronomètre affiché en continu (dixièmes de seconde). Vous observez
-l'équipement et cliquez au bon moment — le bouton **Stop** arrête à la fois le moteur et le
+l'équipement et cliquez au bon moment — le bouton **Arrêter** arrête à la fois le moteur et le
 chronomètre. Pendant qu'un chronométrage est en cours, impossible de fermer l'assistant ou de
 changer d'étape : on ne peut pas abandonner un moteur en plein mouvement par erreur.
 
-Un bouton **Annuler**, à côté de Stop, permet d'arrêter le moteur sans enregistrer la mesure
+Un bouton **Annuler**, en dessous de **Arrêter**, permet d'arrêter le moteur sans enregistrer la mesure
 si vous vous êtes trompé de moment. Après toute tentative (valide ou annulée), **Démarrer**
 devient **Refaire**.
 
@@ -83,7 +83,7 @@ procédure.
 <a href="img/assistant-de-calibration-pos-1.png"><img src="img/assistant-de-calibration-pos-1.png" alt="Étape 1 : Introduction"></a>
 
 Rappel du principe avant de commencer : cliquer sur **Démarrer** juste avant que l'équipement
-ne commence à bouger, puis sur **Stop** dès qu'il a terminé son mouvement — le chronométrage
+ne commence à bouger, puis sur **Arrêter** dès qu'il a terminé son mouvement — le chronométrage
 se fait automatiquement pendant que vous l'observez.
 
 ### 2. Temps de montée
@@ -96,9 +96,9 @@ fermé avant de commencer. Un bouton de **préparation** optionnel, *« Fermer l
 d'abord »*, remet l'équipement dans cet état si besoin.
 
 Les deux repères **« L'équipement commence à bouger »** (optionnel) et **« L'équipement est
-ouvert »** (Stop) sont expliqués [plus haut](#pourquoi-deux-repères-parfois).
+ouvert »** (bouton final) sont expliqués [plus haut](#pourquoi-deux-repères-parfois).
 
-Après un Stop, un réglage fin apparaît en dessous : la liste des repères posés, chacun avec
+Après un arrêt, un réglage fin apparaît en dessous : la liste des repères posés, chacun avec
 un +/- pour corriger de 0,1 s sans refaire toute la mesure, ainsi que le **Temps mesuré** et
 la **Zone morte** — voir [EQUIPEMENTS](EQUIPEMENTS#assistant-ou-manuel) pour son usage dans
 le calcul final.
@@ -110,7 +110,7 @@ le calcul final.
 
 Même principe que la montée, inversé : l'équipement doit être complètement ouvert avant de
 commencer (bouton de préparation *« Ouvrir l'équipement d'abord »*). Les deux repères
-**« L'équipement est fermé »** (optionnel) et **« Le moteur s'est arrêté »** (Stop) sont
+**« L'équipement est fermé »** (optionnel) et **« Le moteur s'est arrêté »** (bouton final) sont
 expliqués [plus haut](#pourquoi-deux-repères-parfois).
 
 ### 4. Résumé
@@ -130,7 +130,7 @@ nombre dépend du type de mécanisme choisi à l'étape 1, voir le détail ci-de
 
 <a href="img/assistant-de-calibration-incl-1.png"><img src="img/assistant-de-calibration-incl-1.png" alt="Étape 1 : choix du type d'orientation"></a>
 
-Après le rappel du principe Démarrer/Stop, l'assistant demande le type de mécanisme — la
+Après le rappel du principe Démarrer/Arrêt, l'assistant demande le type de mécanisme — la
 réponse détermine les étapes suivantes :
 
 * **Course uniquement** (**4 étapes**) : cet équipement n'oriente pas les lames — seule sa
@@ -162,7 +162,7 @@ réponse détermine les étapes suivantes :
 <a href="img/assistant-de-calibration-incl-2-bis.png"><img width="48%" src="img/assistant-de-calibration-incl-2-bis.png" alt="Réglage fin après la montée"></a>
 
 Identique à l'étape équivalente du parcours sans inclinaison : les repères **« L'équipement
-commence à bouger »** (optionnel) et **« L'équipement est ouvert »** (Stop) sont expliqués
+commence à bouger »** (optionnel) et **« L'équipement est ouvert »** (bouton final) sont expliqués
 [plus haut](#pourquoi-deux-repères-parfois).
 
 ### 3. Temps de descente
@@ -171,7 +171,7 @@ commence à bouger »** (optionnel) et **« L'équipement est ouvert »** (Stop)
 <a href="img/assistant-de-calibration-incl-3-bis.png"><img width="48%" src="img/assistant-de-calibration-incl-3-bis.png" alt="Réglage fin après la descente"></a>
 
 Identique à l'étape équivalente du parcours sans inclinaison : les repères **« L'équipement
-est fermé »** (optionnel) et **« Le moteur s'est arrêté »** (Stop) sont expliqués
+est fermé »** (optionnel) et **« Le moteur s'est arrêté »** (bouton final) sont expliqués
 [plus haut](#pourquoi-deux-repères-parfois).
 
 ### 4. Temps d'inclinaison (montée)
@@ -181,8 +181,8 @@ est fermé »** (optionnel) et **« Le moteur s'est arrêté »** (Stop) sont ex
 
 Un seul bouton **Arrêter** (pas de repère intermédiaire ni de zone morte sur l'inclinaison) :
 les lames doivent être complètement fermées avant de commencer (bouton de préparation
-*« Fermer les lames d'abord »*), puis Stop dès qu'elles sont à plat. Pour un mécanisme à
-**moteur unique (intégré)**, l'instruction change : vous cliquez Stop dès que les lames
+*« Fermer les lames d'abord »*), puis **Arrêter** dès qu'elles sont à plat. Pour un mécanisme
+à **moteur unique (intégré)**, l'instruction change : vous cliquez **Arrêter** dès que les lames
 s'arrêtent de s'incliner et que l'équipement commence à se déplacer — c'est la frontière
 entre les deux phases d'un même mouvement moteur.
 
@@ -192,8 +192,8 @@ entre les deux phases d'un même mouvement moteur.
 <a href="img/assistant-de-calibration-incl-5-bis.png"><img width="48%" src="img/assistant-de-calibration-incl-5-bis.png" alt="Réglage fin après l'inclinaison"></a>
 
 Même principe, inversé : les lames doivent être complètement à plat avant de commencer
-(bouton de préparation *« Mettre les lames à plat d'abord »*), puis Stop dès qu'elles sont
-complètement fermées.
+(bouton de préparation *« Mettre les lames à plat d'abord »*), puis **Arrêter** dès qu'elles
+sont complètement fermées.
 
 ### 6. Ordre tilt/translation (moteurs intégrés uniquement)
 
