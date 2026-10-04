@@ -1,5 +1,3 @@
-<a href="img/plannification-1.png"><img src="img/plannification-1.png" alt="Liste des programmations"></a>
-
 Une **programmation** (planning) déclenche automatiquement un mouvement sur un équipement ou
 un groupe, à une heure fixe ou au lever/coucher du soleil, les jours de la semaine de votre
 choix.
@@ -12,6 +10,36 @@ choix.
 > appareils) et ouvre des possibilités bien plus riches. Les programmations de cette page
 > restent la solution la plus simple si vous n'avez pas un tel système, ou pour un
 > déclenchement basique qui ne justifie pas d'en dépendre.
+
+# Liste des programmations
+
+<a href="img/plannification-1.png"><img src="img/plannification-1.png" alt="Liste des programmations"></a>
+
+Tant qu'aucune programmation n'existe, un message *« Aucune programmation créée »* invite à
+cliquer sur **Ajouter une programmation**. Une fois plusieurs créées, chaque programmation
+existante s'affiche sous forme de carte — sur la page Plannings comme dans le bloc inline
+d'un équipement — cliquable pour rouvrir l'éditeur complet, sauf les zones suivantes qui
+interceptent leur propre clic :
+
+* **En-tête** : l'icône de la cible (celle du groupe, ou celle du type d'équipement visé),
+  le **nom** de la programmation — ou, si aucun nom n'est défini, l'heure de son premier
+  horaire — avec la **cible** (équipement ou groupe) en sous-titre sur la page Plannings
+  globale ; un badge **Désactivée** si toute la programmation est coupée ; un
+  **interrupteur** qui bascule l'état actif/inactif sans ouvrir l'éditeur ; une icône
+  **poubelle** (confirmation demandée).
+* **Corps** : une ligne par horaire — heure effective, action, suffixe d'inclinaison le cas
+  échéant, indicateur lever/coucher du soleil si c'est le déclencheur, et son propre badge
+  **Désactivée** si seul cet horaire précis est coupé au sein d'une programmation par
+  ailleurs active.
+* **Pied** : la liste des jours de la semaine, ceux actifs mis en évidence.
+
+> [!NOTE]
+> Contrairement aux listes Équipements/Groupes/Pièces, celle-ci ne se réordonne pas par
+> glisser-déposer : l'ordre suit automatiquement l'**heure effective de déclenchement** de
+> chaque programmation (lever/coucher du soleil résolu en heure locale) — une règle solaire
+> sans [position géographique](Position-Géographique) configurée est reléguée en fin de liste.
+
+# Éditeur de programmation
 
 ## Où créer une programmation
 
@@ -90,31 +118,3 @@ est 32, dont 2 réservés). La page Plannings affiche le quota global utilisé ;
 dans la fiche équipement affiche le nombre d'emplacements restants. Au-delà, l'enregistrement
 est refusé.
 
-## Liste des programmations
-
-Tant qu'aucune programmation n'existe, un message *« Aucune programmation créée »* invite
-à cliquer sur **Ajouter une programmation**.
-
-> [!NOTE]
-> Contrairement aux listes Équipements/Groupes/Pièces, celle-ci ne se réordonne pas par
-> glisser-déposer : l'ordre suit automatiquement l'**heure effective de déclenchement** de
-> chaque programmation (lever/coucher du soleil résolu en heure locale) — une règle solaire
-> sans [position géographique](Position-Géographique) configurée est reléguée en fin de liste.
-
-## Modifier ou supprimer une programmation
-
-Chaque programmation existante s'affiche sous forme de carte — sur la page Plannings comme
-dans le bloc inline d'un équipement — cliquable pour rouvrir l'éditeur complet, sauf les
-zones suivantes qui interceptent leur propre clic :
-
-- **En-tête** : l'icône de la cible (celle du groupe, ou celle du type d'équipement visé),
-  le **nom** de la programmation — ou, si aucun nom n'est défini, l'heure de son premier
-  horaire — avec la **cible** (équipement ou groupe) en sous-titre sur la page Plannings
-  globale ; un badge **Désactivée** si toute la programmation est coupée ; un
-  **interrupteur** qui bascule l'état actif/inactif sans ouvrir l'éditeur ; une icône
-  **poubelle** (confirmation demandée).
-- **Corps** : une ligne par horaire — heure effective, action, suffixe d'inclinaison le cas
-  échéant, indicateur lever/coucher du soleil si c'est le déclencheur, et son propre badge
-  **Désactivée** si seul cet horaire précis est coupé au sein d'une programmation par
-  ailleurs active.
-- **Pied** : la liste des jours de la semaine, ceux actifs mis en évidence.
