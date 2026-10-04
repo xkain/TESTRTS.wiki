@@ -1,3 +1,5 @@
+<a href="img/position-géographique.png"><img src="img/position-géographique.png" alt="Fenêtre Position géographique"></a>
+
 Fournit à l'appareil les **coordonnées GPS de votre domicile**, pour qu'il calcule
 localement le lever et le coucher du soleil.
 
