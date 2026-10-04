@@ -1,9 +1,17 @@
-
-<img width="100%" alt="Capture d&#39;écran_20261004_112830" src="https://github.com/user-attachments/assets/cba99c51-210e-4824-b0d9-b8a857bd1b44" />
+<a href="img/plannification-1.png"><img src="img/plannification-1.png" alt="Liste des programmations"></a>
 
 Une **programmation** (planning) déclenche automatiquement un mouvement sur un équipement ou
 un groupe, à une heure fixe ou au lever/coucher du soleil, les jours de la semaine de votre
-choix. Utile si vous n'avez aucun système domotique, dans le cas contraire préférez utiliser votre sysème domotique (Home Assistant,etc..) vous ne serez pas limité et vous pourrez aller beaucoup plus loin dans vos automatisations  
+choix.
+
+> [!TIP]
+> Si vous disposez déjà d'un système domotique (Home Assistant via l'intégration
+> **ESPSomfy-RTS Enhanced** — voir [Général](Général#intégration-home-assistant) — ou
+> équivalent), préférez-lui vos automatisations : il n'a aucune des limites décrites plus
+> bas (30 horaires au total, pas de condition supplémentaire, pas de scène croisant plusieurs
+> appareils) et ouvre des possibilités bien plus riches. Les programmations de cette page
+> restent la solution la plus simple si vous n'avez pas un tel système, ou pour un
+> déclenchement basique qui ne justifie pas d'en dépendre.
 
 ## Où créer une programmation
 
@@ -19,7 +27,8 @@ Deux chemins mènent au même éditeur :
   présélectionnée.
 
 ## Ce qu'une programmation déclenche
-<img width="631" height="713" alt="Capture d&#39;écran_20261004_112959" src="https://github.com/user-attachments/assets/d63565e7-f41a-4920-b831-516439109de5" />
+
+<a href="img/plannification-2.png"><img src="img/plannification-2.png" alt="Fenêtre de création d'une programmation"></a>
 
 Une programmation vise **un seul équipement ou un seul groupe** — jamais plusieurs cibles
 différentes à la fois. Pour viser un groupe, déclarez le groupe en question (voir
@@ -57,7 +66,8 @@ avec un raccourci **Tout sélectionner**. Il n'existe pas de mode "une seule foi
 de dates (pas de "mode vacances") : au moins un jour doit être coché pour pouvoir enregistrer.
 
 ## Action
-<img height="500" alt="Capture d&#39;écran_20261004_113043" src="https://github.com/user-attachments/assets/d0939088-fb48-4e3b-bc66-335a331fd7ae" />
+
+<a href="img/plannification-3.png"><img src="img/plannification-3.png" alt="Horaire configuré : déclencheur et action"></a>
 
 Chaque horaire peut :
 - déplacer l'équipement à une **position fixe** (0 à 100 %) ;
