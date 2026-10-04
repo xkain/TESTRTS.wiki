@@ -1,6 +1,9 @@
+
+<img width="100%" alt="Capture d&#39;écran_20261004_112830" src="https://github.com/user-attachments/assets/cba99c51-210e-4824-b0d9-b8a857bd1b44" />
+
 Une **programmation** (planning) déclenche automatiquement un mouvement sur un équipement ou
 un groupe, à une heure fixe ou au lever/coucher du soleil, les jours de la semaine de votre
-choix.
+choix. Utile si vous n'avez aucun système domotique, dans le cas contraire préférez utiliser votre sysème domotique (Home Assistant,etc..) vous ne serez pas limité et vous pourrez aller beaucoup plus loin dans vos automatisations  
 
 ## Où créer une programmation
 
@@ -16,6 +19,7 @@ Deux chemins mènent au même éditeur :
   présélectionnée.
 
 ## Ce qu'une programmation déclenche
+<img width="631" height="713" alt="Capture d&#39;écran_20261004_112959" src="https://github.com/user-attachments/assets/d63565e7-f41a-4920-b831-516439109de5" />
 
 Une programmation vise **un seul équipement ou un seul groupe** — jamais plusieurs cibles
 différentes à la fois. Pour viser un groupe, déclarez le groupe en question (voir
@@ -53,6 +57,7 @@ avec un raccourci **Tout sélectionner**. Il n'existe pas de mode "une seule foi
 de dates (pas de "mode vacances") : au moins un jour doit être coché pour pouvoir enregistrer.
 
 ## Action
+<img height="500" alt="Capture d&#39;écran_20261004_113043" src="https://github.com/user-attachments/assets/d0939088-fb48-4e3b-bc66-335a331fd7ae" />
 
 Chaque horaire peut :
 - déplacer l'équipement à une **position fixe** (0 à 100 %) ;
