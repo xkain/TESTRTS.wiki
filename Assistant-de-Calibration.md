@@ -123,53 +123,89 @@ n'a été mesuré du tout, un message le signale explicitement et rien n'est mod
 
 # Étapes pour un équipement avec inclinaison
 
+Un indicateur d'étapes s'affiche en haut de l'assistant tout au long de la procédure — 6
+étapes dans le cas général, 7 pour un mécanisme à moteur unique (intégré), qui ajoute
+l'étape **Ordre tilt/translation**.
+
 ### 1. Introduction
 
-L'assistant demande d'abord le type de mécanisme — exactement les 5 options déjà décrites
-dans [EQUIPEMENTS](EQUIPEMENTS#assistant-ou-manuel) : Course uniquement, Moteur
-d'orientation séparé, Moteur unique (intégré), Orientation seule, Mode Euro. La réponse
-détermine les étapes suivantes — répondre **Course uniquement** ramène au même déroulé que
-la section [sans inclinaison](#étapes-pour-un-équipement-sans-inclinaison) ci-dessus, sans
-aucune étape de temps d'inclinaison.
+<a href="img/assistant-de-calibration-incl-1.png"><img src="img/assistant-de-calibration-incl-1.png" alt="Étape 1 : choix du type d'orientation"></a>
 
-### 2. Temps de montée / descente
+Après le rappel du principe Démarrer/Stop, l'assistant demande le type de mécanisme — la
+réponse détermine les étapes suivantes :
 
-Pour chaque sens, un bouton de **préparation** optionnel (ex. *Fermer l'équipement d'abord*)
-remet l'équipement dans le bon état de départ avant de chronométrer pour de vrai.
+* **Course uniquement** : cet équipement n'oriente pas les lames — seule sa course
+  (ouverture/fermeture) sera mesurée. Ramène exactement au parcours
+  [sans inclinaison](#étapes-pour-un-équipement-sans-inclinaison) ci-dessus, sans aucune
+  étape de temps d'inclinaison.
+* **Moteur d'orientation séparé** : un second moteur oriente les lames indépendamment de la
+  course — course et orientation seront mesurées séparément.
+* **Moteur unique (intégré)** : le même moteur oriente les lames puis déplace l'équipement
+  (ou l'inverse) — l'assistant demandera aussi dans quel ordre (étape supplémentaire, voir
+  plus bas).
+* **Orientation seule** : cet équipement n'a pas de course — seule l'orientation des lames
+  sera mesurée.
+* **Mode Euro** : course et orientation gérées ensemble par le même moteur, sans ambiguïté
+  d'ordre à détecter.
 
-Les repères posés à chaque sens — *« L'équipement commence à bouger »* / *« L'équipement
-est ouvert »* à la montée, *« L'équipement est fermé »* / *« Le moteur s'est arrêté »* à la
-descente — sont expliqués [plus haut](#pourquoi-deux-repères-parfois), avec la **zone
-morte** qu'ils permettent de mesurer.
+> [!NOTE]
+> Changer cette réponse réinitialise toutes les mesures déjà prises à cette session et
+> reconstruit les étapes suivantes en conséquence.
 
-Après un Stop, un réglage fin apparaît : **Trop tôt** (ajoute 0,1 s) / **Trop tard** (retire
-0,1 s) pour les étapes simples, ou directement la liste des repères posés avec un +/- par
-repère pour les étapes à zone morte — sans avoir à refaire toute la mesure.
+### 2. Temps de montée
 
-### 3. Temps d'inclinaison (montée / descente)
+<a href="img/assistant-de-calibration-incl-2.png"><img width="48%" src="img/assistant-de-calibration-incl-2.png" alt="Chronométrage de la montée en cours"></a>
+<a href="img/assistant-de-calibration-incl-2-bis.png"><img width="48%" src="img/assistant-de-calibration-incl-2-bis.png" alt="Réglage fin après la montée"></a>
 
-Même principe, mais avec un seul bouton Stop (pas de repère intermédiaire ni de zone morte sur
-l'inclinaison). Pour un mécanisme à **moteur unique (intégré)**, l'instruction change : vous
-cliquez Stop dès que les lames s'arrêtent de s'incliner et que l'équipement commence à se
-déplacer — c'est la frontière entre les deux phases d'un même mouvement moteur.
+Identique à l'étape équivalente du parcours sans inclinaison : les repères **« L'équipement
+commence à bouger »** (optionnel) et **« L'équipement est ouvert »** (Stop) sont expliqués
+[plus haut](#pourquoi-deux-repères-parfois).
 
-### 4. Ordre tilt/translation (moteurs intégrés uniquement)
+### 3. Temps de descente
 
-Propre aux mécanismes à moteur unique : certains inclinent les lames avant de déplacer
-l'équipement, d'autres font l'inverse selon le sens. Deux boutons de test — **Tester
-l'ouverture** et **Tester la fermeture** — déclenchent un mouvement réel pendant que vous
-observez ce qui se passe en premier, puis vous cochez le constat pour chaque sens
+<a href="img/assistant-de-calibration-incl-3.png"><img width="48%" src="img/assistant-de-calibration-incl-3.png" alt="Chronométrage de la descente en cours"></a>
+<a href="img/assistant-de-calibration-incl-3-bis.png"><img width="48%" src="img/assistant-de-calibration-incl-3-bis.png" alt="Réglage fin après la descente"></a>
+
+Identique à l'étape équivalente du parcours sans inclinaison : les repères **« L'équipement
+est fermé »** (optionnel) et **« Le moteur s'est arrêté »** (Stop) sont expliqués
+[plus haut](#pourquoi-deux-repères-parfois).
+
+### 4. Temps d'inclinaison (montée)
+
+<a href="img/assistant-de-calibration-incl-4.png"><img width="48%" src="img/assistant-de-calibration-incl-4.png" alt="Chronométrage de l'inclinaison en cours"></a>
+<a href="img/assistant-de-calibration-incl-4-bis.png"><img width="48%" src="img/assistant-de-calibration-incl-4-bis.png" alt="Réglage fin après l'inclinaison"></a>
+
+Un seul bouton **Arrêter** (pas de repère intermédiaire ni de zone morte sur l'inclinaison) :
+les lames doivent être complètement fermées avant de commencer (bouton de préparation
+*« Fermer les lames d'abord »*), puis Stop dès qu'elles sont à plat. Pour un mécanisme à
+**moteur unique (intégré)**, l'instruction change : vous cliquez Stop dès que les lames
+s'arrêtent de s'incliner et que l'équipement commence à se déplacer — c'est la frontière
+entre les deux phases d'un même mouvement moteur.
+
+### 5. Temps d'inclinaison (descente)
+
+<a href="img/assistant-de-calibration-incl-5.png"><img width="48%" src="img/assistant-de-calibration-incl-5.png" alt="Chronométrage de l'inclinaison en cours"></a>
+<a href="img/assistant-de-calibration-incl-5-bis.png"><img width="48%" src="img/assistant-de-calibration-incl-5-bis.png" alt="Réglage fin après l'inclinaison"></a>
+
+Même principe, inversé : les lames doivent être complètement à plat avant de commencer
+(bouton de préparation *« Mettre les lames à plat d'abord »*), puis Stop dès qu'elles sont
+complètement fermées.
+
+### Ordre tilt/translation (moteurs intégrés uniquement)
+
+Étape supplémentaire, propre aux mécanismes à moteur unique : certains inclinent les lames
+avant de déplacer l'équipement, d'autres font l'inverse selon le sens. Deux boutons de test
+— **Tester l'ouverture** et **Tester la fermeture** — déclenchent un mouvement réel pendant
+que vous observez ce qui se passe en premier, puis vous cochez le constat pour chaque sens
 (*Incliner avant l'ouverture* / *Incliner avant la fermeture*).
 
-### 5. Résumé
+### 6. Résumé
+
+<a href="img/assistant-de-calibration-incl-6.png"><img src="img/assistant-de-calibration-incl-6.png" alt="Étape 6 : Résumé"></a>
 
 Récapitule les temps mesurés avant d'enregistrer. Les temps que vous n'avez pas mesurés à
 cette session gardent leur valeur actuelle — l'assistant ne les écrase pas à zéro. Si rien
 n'a été mesuré du tout, un message le signale explicitement et rien n'est modifié.
-
-> [!NOTE]
-> Changer la réponse à la question du type d'inclinaison à l'étape 1 réinitialise toutes les
-> mesures déjà prises à cette session et reconstruit les étapes suivantes en conséquence.
 
 ## Calibration de l'inclinaison 80-bit (Step Size)
 
