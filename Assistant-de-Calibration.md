@@ -68,7 +68,10 @@ comme à la descente, au lieu d'un seul.
 Dans les deux cas, cet écart — au début pour la montée, à la fin pour la descente — est la
 **zone morte** : un temps de fonctionnement réel du moteur qui ne correspond à aucun
 déplacement visible de l'équipement. Si vous ne cliquez jamais le repère intermédiaire, la
-zone morte reste à 0 — c'est le cas le plus courant, pour un équipement sans jeu mécanique.
+zone morte reste à 0 — c'est le cas le plus courant, pour un équipement sans jeu mécanique
+perceptible. Une zone morte de plus de 0,5 seconde reste correctement prise en compte par
+ESPSomfy-RTS, mais signale en général un jeu mécanique anormal (sangle, chaîne, coffre mal
+réglé) qu'il vaut la peine de faire vérifier par votre installateur.
 
 # Étapes pour un équipement sans inclinaison
 
@@ -85,7 +88,8 @@ se fait automatiquement pendant que vous l'observez.
 
 ### 2. Temps de montée
 
-<a href="img/assistant-de-calibration-pos-2.png"><img src="img/assistant-de-calibration-pos-2.png" alt="Étape 2 : Temps de montée"></a>
+<a href="img/assistant-de-calibration-pos-2.png"><img width="48%" src="img/assistant-de-calibration-pos-2.png" alt="Chronométrage de la montée en cours"></a>
+<a href="img/assistant-de-calibration-pos-2-bis.png"><img width="48%" src="img/assistant-de-calibration-pos-2-bis.png" alt="Réglage fin après la montée"></a>
 
 Un encadré **Remarque** rappelle la marche à suivre : l'équipement doit être complètement
 fermé avant de commencer. Un bouton de **préparation** optionnel, *« Fermer l'équipement
@@ -101,7 +105,8 @@ le calcul final.
 
 ### 3. Temps de descente
 
-<a href="img/assistant-de-calibration-pos-3.png"><img src="img/assistant-de-calibration-pos-3.png" alt="Étape 3 : Temps de descente"></a>
+<a href="img/assistant-de-calibration-pos-3.png"><img width="48%" src="img/assistant-de-calibration-pos-3.png" alt="Chronométrage de la descente en cours"></a>
+<a href="img/assistant-de-calibration-pos-3-bis.png"><img width="48%" src="img/assistant-de-calibration-pos-3-bis.png" alt="Réglage fin après la descente"></a>
 
 Même principe que la montée, inversé : l'équipement doit être complètement ouvert avant de
 commencer (bouton de préparation *« Ouvrir l'équipement d'abord »*). Les deux repères
