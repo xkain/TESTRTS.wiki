@@ -45,32 +45,52 @@ un message d'erreur et **n'écrase jamais** une valeur déjà enregistrée — r
 
 # Étapes pour un équipement sans inclinaison
 
-### 1. Temps de montée / descente
+Un indicateur d'étapes (1-2-3-4) s'affiche en haut de l'assistant tout au long de la
+procédure.
 
-Pour chaque sens, un bouton de **préparation** optionnel (ex. *Fermer l'équipement d'abord*)
-remet l'équipement dans le bon état de départ avant de chronométrer pour de vrai.
+### 1. Introduction
 
-Le bouton Stop porte alors le nom du repère qu'il pose plutôt qu'un simple « Stop » :
-- **Montée** : Stop = *« L'équipement est ouvert »*. Un bouton optionnel supplémentaire,
-  *« L'équipement commence à bouger »*, permet de marquer séparément l'instant où le mouvement
-  démarre réellement — utile si le moteur tourne un court instant à vide avant que l'équipement
-  ne s'ébranle.
-- **Descente** : Stop = *« Le moteur s'est arrêté »*. Le repère optionnel est *« L'équipement
-  est fermé »*, à poser quand l'équipement a fini sa course mais que le moteur continue
-  encore de tourner un instant.
+<a href="img/assistant-de-calibration-pos-1.png"><img src="img/assistant-de-calibration-pos-1.png" alt="Étape 1 : Introduction"></a>
 
-C'est précisément de l'écart entre ces deux repères que vient la **zone morte** décrite dans
-[EQUIPEMENTS](EQUIPEMENTS#assistant-ou-manuel) : en montée, la zone
-morte est en tête de course (avant que l'équipement ne bouge) ; en descente, elle est en fin
-de course (après que l'équipement s'est arrêté mais que le moteur tourne encore). Si vous ne
-posez jamais le repère intermédiaire, il reste *« repère non posé »* et la zone morte
-correspondante vaut 0 — c'est le cas le plus courant, pour un équipement sans jeu mécanique.
+Rappel du principe avant de commencer : cliquer sur **Démarrer** juste avant que l'équipement
+ne commence à bouger, puis sur **Stop** dès qu'il a terminé son mouvement — le chronométrage
+se fait automatiquement pendant que vous l'observez.
 
-Après un Stop, un réglage fin apparaît : **Trop tôt** (ajoute 0,1 s) / **Trop tard** (retire
-0,1 s) pour les étapes simples, ou directement la liste des repères posés avec un +/- par
-repère pour les étapes à zone morte — sans avoir à refaire toute la mesure.
+### 2. Temps de montée
 
-### 2. Résumé
+<a href="img/assistant-de-calibration-pos-2.png"><img src="img/assistant-de-calibration-pos-2.png" alt="Étape 2 : Temps de montée"></a>
+
+Un encadré **Remarque** rappelle la marche à suivre : l'équipement doit être complètement
+fermé avant de commencer. Un bouton de **préparation** optionnel, *« Fermer l'équipement
+d'abord »*, remet l'équipement dans cet état si besoin.
+
+Le bouton Stop porte le nom du repère qu'il pose plutôt qu'un simple « Stop » : *« L'équipement
+est ouvert »*. Un bouton optionnel supplémentaire, *« L'équipement commence à bouger »*,
+permet de marquer séparément l'instant où le mouvement démarre réellement — utile si le
+moteur tourne un court instant à vide avant que l'équipement ne s'ébranle.
+
+Après un Stop, un réglage fin apparaît en dessous : la liste des repères posés, chacun avec
+un +/- pour corriger de 0,1 s sans refaire toute la mesure, ainsi que le **Temps mesuré** et
+la **Zone morte**. C'est précisément de l'écart entre le repère optionnel et le repère de
+fin que vient cette zone morte, décrite dans
+[EQUIPEMENTS](EQUIPEMENTS#assistant-ou-manuel) : en montée, elle se situe en tête de course,
+avant que l'équipement ne bouge. Si vous ne posez jamais le repère optionnel, il reste
+*« repère non posé »* et la zone morte correspondante vaut 0 — c'est le cas le plus courant,
+pour un équipement sans jeu mécanique.
+
+### 3. Temps de descente
+
+<a href="img/assistant-de-calibration-pos-3.png"><img src="img/assistant-de-calibration-pos-3.png" alt="Étape 3 : Temps de descente"></a>
+
+Même principe que la montée, inversé : l'équipement doit être complètement ouvert avant de
+commencer (bouton de préparation *« Ouvrir l'équipement d'abord »*), le Stop porte le repère
+*« Le moteur s'est arrêté »*, et le repère optionnel *« L'équipement est fermé »* se pose
+quand l'équipement a fini sa course mais que le moteur continue encore de tourner un instant
+— c'est la zone morte en fin de course.
+
+### 4. Résumé
+
+<a href="img/assistant-de-calibration-pos-4.png"><img src="img/assistant-de-calibration-pos-4.png" alt="Étape 4 : Résumé"></a>
 
 Récapitule les temps mesurés avant d'enregistrer. Les temps que vous n'avez pas mesurés à
 cette session gardent leur valeur actuelle — l'assistant ne les écrase pas à zéro. Si rien
