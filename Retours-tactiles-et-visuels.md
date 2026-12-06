@@ -1,37 +1,13 @@
-Ajuste la façon dont l'interface confirme vos interactions — vibration au toucher et effets
-visuels au clic. Depuis **Général**, le bouton **Retours tactiles & visuels** ouvre cette
-fenêtre — voir [Général](Général).
+> [!IMPORTANT]
+> **Cette page a déménagé** sur le site de documentation. Ce wiki n'est plus mis à jour.
+>
+> **This page has moved** to the documentation site, written in French. This wiki is no longer updated.
 
-> [!NOTE]
-> Contrairement à la plupart des réglages de ce projet, ces préférences sont enregistrées
-> dans **votre navigateur** (pas sur l'appareil) : elles ne s'appliquent que sur l'appareil
-> et le navigateur où vous les avez réglées, pas sur tous les écrans qui se connectent à
-> votre ESPSomfy-RTS.
+| Votre appareil<br>Your ESPSomfy-RTS | Nouvelle page<br>New page |
+| :--- | :--- |
+| **3.x.x et plus**<br>**3.x.x and later** | **[Préférences › Retours tactiles et visuels →](https://xkain.github.io/TESTRTS/guide/v3/appareil/preferences/#retours)** |
+| **2.x.x** | *Pas de page dédiée en v2.x.*<br>*No dedicated v2.x page.*<br>[Passer à la v3 · Upgrade to v3](https://xkain.github.io/TESTRTS/guide/v3/migration/) |
 
-## Retour tactile
+Vous ne connaissez pas votre version ? [Trouver ma version](https://xkain.github.io/TESTRTS/guide/faq/quelle-version/) · [Accueil de la documentation](https://xkain.github.io/TESTRTS/guide/)
 
-**Vibration au toucher** : fait vibrer brièvement l'appareil à chaque interaction. Réservé
-aux écrans tactiles — le réglage est grisé avec la mention *« Non pris en charge par cet
-appareil ou ce navigateur »* si ni la vibration ni un écran tactile ne sont détectés.
-
-## Retour visuel
-
-**Boutons de contrôle** : confirme visuellement l'appui sur les boutons de commande (Haut,
-Bas, My, bascule, et la [télécommande virtuelle](TÉLÉCOMMANDE-VIRTUELLE-(Virtual-Remote))).
-Particulièrement utile si l'indicateur d'activité radio est désactivé dans les
-[préférences du tableau de bord](Tableau-de-bord). Un style associé choisit l'effet :
-**Enfoncement** (le bouton se tasse légèrement) ou **Flash / Lueur**.
-
-## Interface
-
-* **Navigation & cartes** : effet au clic sur les boutons généraux, les cartes et les
-  éléments interactifs — hors boutons de commande.
-* **Formulaires & réglages** : met en valeur les champs de saisie, menus déroulants et
-  options lors de leur sélection.
-
-Ces deux réglages partagent le même choix de style (**Enfoncement** / **Flash / Lueur**) que
-les boutons de commande.
-
-> [!NOTE]
-> Le mode d'affichage (sombre/clair) et la couleur d'accentuation sont des réglages
-> voisins mais distincts, enregistrés sur l'appareil — voir [Général](Général#préférences).
+Don't know your version? [Find my version](https://xkain.github.io/TESTRTS/guide/faq/quelle-version/) · [Documentation home](https://xkain.github.io/TESTRTS/guide/)

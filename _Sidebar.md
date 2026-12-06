@@ -1,63 +1,18 @@
-### [[Home]]
+### Documentation
+
+* **[Documentation v3.x](https://xkain.github.io/TESTRTS/guide/v3/)**
+* [Documentation v2.x](https://xkain.github.io/TESTRTS/guide/v2/)
+* [Quelle version ? · Which version?](https://xkain.github.io/TESTRTS/guide/faq/quelle-version/)
 
 ---
 
-### Outils
-* [[Installateur Web]]
-* [[Géolocalisation]]
+* [Démarrer · Getting started](https://xkain.github.io/TESTRTS/guide/)
+* [Home Assistant](https://xkain.github.io/TESTRTS/guide/home-assistant/)
+* [FAQ](https://xkain.github.io/TESTRTS/guide/faq/) · [Aide · Help](https://xkain.github.io/TESTRTS/guide/aide/)
+* [Installateur web · Web installer](https://xkain.github.io/TESTRTS/installer/)
 
 ---
 
-### Matériel
-* [[Boîtiers Officiels]]
-* [[Composants]]
-* [[Contrôle-des-moteurs-avec-GPIO]]
+*Ce wiki n'est plus mis à jour.*
 
----
-
-* [[Mode Récupération (Recovery)]]
-
----
-
-### 💻 Configuration Interface
-* **[[Général]]**
-  * [[Sécurité de l'appareil]]
-  * [[Gérer les langues]]
-  * [[Retours tactiles et visuels]]
-  * [[Tableau de bord]]
-  * [[Position Géographique]]
-* **[[Firmware]]**
-  * [[Mises à jour du Firmware]]
-  * [[Témoin LED de statut]]
-  * [[Restaurer le système]]
-    * [[Anatomie du Fichier de Sauvegarde]]
-* **[[Connexion Réseau]]**
-  * [[Assistant de Connexion]]
-  * [[DHCP et IP Statique]]
-  * [[Mot de passe du Point d'Accès]]
-  * [[Paramètres MQTT]]
-* **Configurer Somfy**
-  * [[Pièces (Rooms)]]
-  * [[EQUIPEMENTS]]
-    * [[Assistant de Calibration]]
-    * [[Appairage (Pairing)]]
-    * [[Liaison Télécommande (Link Remote)]]
-    * [[Plannification]]
-  * [[GROUPES (Groups)]]
-    * [[Lier un Équipement au Groupe]]
-  * [[RÉPÉTEUR (Repeaters)]]
-  * [[TÉLÉCOMMANDE VIRTUELLE (Virtual Remote)]]
-* **[[Configurer la Radio]]**
-  * [[Assistant de Réglages Radio]]
-  * [[Balayage de Fréquence]]
-  * [[Journal Radio]]
-  * [[Dépannage Radio]]
-
----
-
-### Intégration
-
-* [Options d'intégrations](Intégrations#options-dintégrations-disponibles) | [[MQTT]] | [Home Assistant](Intégrations#home-assistant)
-
----
-
+*This wiki is no longer updated.*
