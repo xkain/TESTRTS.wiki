@@ -1,4 +1,4 @@
-<p align="center"><img width="1927" alt="ESPSomfy-RTS" src="https://github.com/user-attachments/assets/5d253b64-b88f-4121-84c9-ea9d288d3e9a" /></p>
+<p align="center"><img alt="ESPSomfy-RTS" src="https://raw.githubusercontent.com/wiki/xkain/TESTRTS/img/banniere.webp"></p>
 
 > [!IMPORTANT]
 > **La documentation a déménagé.** Ce wiki n'est plus mis à jour : tout se trouve désormais sur le **[site de documentation](https://xkain.github.io/TESTRTS/guide/)**, avec une recherche et des captures en thème clair et sombre.
